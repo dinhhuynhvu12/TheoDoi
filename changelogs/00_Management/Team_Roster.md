@@ -1,5 +1,17 @@
 # Lịch sử thay đổi: Team_Roster.xlsx
 
+## 2026-12-03 00:02 - TAO MOI
+
+- **Người đăng:** yu382005@gmail.com
+- **Tên / vị trí:** `00_Management/Team_Roster.xlsx`
+- **Ngày và giờ:** 2026-12-03 00:02
+
+## 2026-12-02 23:58 - TAO MOI
+
+- **Người đăng:** yu382005@gmail.com
+- **Tên / vị trí:** `00_Management/Team_Roster.xlsx`
+- **Ngày và giờ:** 2026-12-02 23:58
+
 ## 2026-11-26 19:11 - TAO MOI
 
 - **Người đăng:** yu382005@gmail.com
