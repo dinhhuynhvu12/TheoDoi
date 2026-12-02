@@ -1,5 +1,11 @@
 # Lịch sử thay đổi: Danh_sach_thuc_the_BCTN_WBS02_CHINH_THUC.xlsx
 
+## 2026-12-03 05:36 - TAO MOI
+
+- **Người đăng:** yu382005@gmail.com
+- **Tên / vị trí:** `02_Requirements/Danh_sach_thuc_the_BCTN_WBS02_CHINH_THUC.xlsx`
+- **Ngày và giờ:** 2026-12-03 05:36
+
 ## 2026-12-03 05:32 - TAO MOI
 
 - **Người đăng:** yu382005@gmail.com
