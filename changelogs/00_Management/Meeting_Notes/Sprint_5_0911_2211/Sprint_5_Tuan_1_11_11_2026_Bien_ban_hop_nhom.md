@@ -1,5 +1,17 @@
 # Lịch sử thay đổi: [Sprint 5  Tuần 1 11_11_2026] Biên bản họp nhóm.txt
 
+## 2026-12-03 02:58 - TAO MOI
+
+- **Người đăng:** yu382005@gmail.com
+- **Tên / vị trí:** `00_Management/Meeting_Notes/Sprint_5_0911_2211/[Sprint 5  Tuần 1 11_11_2026] Biên bản họp nhóm.txt`
+- **Ngày và giờ:** 2026-12-03 02:58
+
+## 2026-12-03 02:53 - TAO MOI
+
+- **Người đăng:** yu382005@gmail.com
+- **Tên / vị trí:** `00_Management/Meeting_Notes/Sprint_5_0911_2211/[Sprint 5  Tuần 1 11_11_2026] Biên bản họp nhóm.txt`
+- **Ngày và giờ:** 2026-12-03 02:53
+
 ## 2026-12-03 02:27 - TAO MOI
 
 - **Người đăng:** yu382005@gmail.com
