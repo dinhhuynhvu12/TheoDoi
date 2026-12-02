@@ -1,5 +1,11 @@
 # Lịch sử thay đổi: AI_Usage_Disclosure.pdf
 
+## 2026-12-03 00:26 - TAO MOI
+
+- **Người đăng:** yu382005@gmail.com
+- **Tên / vị trí:** `01_Proposal_and_Planning/AI_Usage_Disclosure`
+- **Ngày và giờ:** 2026-12-03 00:26
+
 ## 2026-12-03 00:22 - TAO MOI
 
 - **Người đăng:** yu382005@gmail.com
