@@ -1,5 +1,17 @@
 # Lịch sử thay đổi: FinMind_Project_Proposal.pdf
 
+## 2026-12-03 05:02 - TAO MOI
+
+- **Người đăng:** khong ro
+- **Tên / vị trí:** `01_Proposal_and_Planning/FinMind_Project_Proposal`
+- **Ngày và giờ:** 2026-12-03 05:02
+
+## 2026-12-03 04:58 - TAO MOI
+
+- **Người đăng:** khong ro
+- **Tên / vị trí:** `01_Proposal_and_Planning/FinMind_Project_Proposal`
+- **Ngày và giờ:** 2026-12-03 04:58
+
 ## 2026-12-03 04:52 - TAO MOI
 
 - **Người đăng:** khong ro
