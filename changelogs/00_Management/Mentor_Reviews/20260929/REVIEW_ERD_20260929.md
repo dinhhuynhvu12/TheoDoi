@@ -1,5 +1,11 @@
 # Lịch sử thay đổi: REVIEW_ERD_20260929.md
 
+## 2026-12-03 02:27 - TAO MOI
+
+- **Người đăng:** khong ro
+- **Tên / vị trí:** `00_Management/Mentor_Reviews/20260929/REVIEW_ERD_20260929.md`
+- **Ngày và giờ:** 2026-12-03 02:27
+
 ## 2026-12-03 02:07 - TAO MOI
 
 - **Người đăng:** khong ro
