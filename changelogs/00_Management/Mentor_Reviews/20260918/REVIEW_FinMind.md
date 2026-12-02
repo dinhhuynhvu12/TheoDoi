@@ -1,5 +1,17 @@
 # Lịch sử thay đổi: REVIEW_FinMind.html
 
+## 2026-12-03 03:52 - TAO MOI
+
+- **Người đăng:** nguyenquocanh41@gmail.com
+- **Tên / vị trí:** `00_Management/Mentor_Reviews/20260918/REVIEW_FinMind.html`
+- **Ngày và giờ:** 2026-12-03 03:52
+
+## 2026-12-03 03:03 - TAO MOI
+
+- **Người đăng:** nguyenquocanh41@gmail.com
+- **Tên / vị trí:** `00_Management/Mentor_Reviews/20260918/REVIEW_FinMind.html`
+- **Ngày và giờ:** 2026-12-03 03:03
+
 ## 2026-12-03 02:57 - TAO MOI
 
 - **Người đăng:** nguyenquocanh41@gmail.com
