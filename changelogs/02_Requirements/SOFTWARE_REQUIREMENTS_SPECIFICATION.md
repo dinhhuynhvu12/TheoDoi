@@ -1,5 +1,11 @@
 # Lịch sử thay đổi: SOFTWARE REQUIREMENTS SPECIFICATION
 
+## 2026-12-03 05:42 - TAO MOI
+
+- **Người đăng:** khong ro
+- **Tên / vị trí:** `02_Requirements/SOFTWARE REQUIREMENTS SPECIFICATION`
+- **Ngày và giờ:** 2026-12-03 05:42
+
 ## 2026-12-03 05:36 - TAO MOI
 
 - **Người đăng:** khong ro
