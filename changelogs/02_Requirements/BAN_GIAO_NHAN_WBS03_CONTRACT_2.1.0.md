@@ -1,5 +1,17 @@
 # Lịch sử thay đổi: BAN_GIAO_NHAN_WBS03_CONTRACT_2.1.0.zip
 
+## 2026-12-03 03:32 - TAO MOI
+
+- **Người đăng:** yu382005@gmail.com
+- **Tên / vị trí:** `02_Requirements/BAN_GIAO_NHAN_WBS03_CONTRACT_2.1.0.zip`
+- **Ngày và giờ:** 2026-12-03 03:32
+
+## 2026-12-03 03:26 - TAO MOI
+
+- **Người đăng:** yu382005@gmail.com
+- **Tên / vị trí:** `02_Requirements/BAN_GIAO_NHAN_WBS03_CONTRACT_2.1.0.zip`
+- **Ngày và giờ:** 2026-12-03 03:26
+
 ## 2026-12-03 03:12 - TAO MOI
 
 - **Người đăng:** yu382005@gmail.com
