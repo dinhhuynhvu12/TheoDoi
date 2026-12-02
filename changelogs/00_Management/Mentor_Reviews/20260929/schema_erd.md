@@ -1,5 +1,17 @@
 # Lịch sử thay đổi: schema-erd.svg
 
+## 2026-12-03 04:53 - TAO MOI
+
+- **Người đăng:** nguyenquocanh41@gmail.com
+- **Tên / vị trí:** `00_Management/Mentor_Reviews/20260929/schema-erd.svg`
+- **Ngày và giờ:** 2026-12-03 04:53
+
+## 2026-12-03 04:48 - TAO MOI
+
+- **Người đăng:** nguyenquocanh41@gmail.com
+- **Tên / vị trí:** `00_Management/Mentor_Reviews/20260929/schema-erd.mmd`
+- **Ngày và giờ:** 2026-12-03 04:48
+
 ## 2026-12-03 04:48 - TAO MOI
 
 - **Người đăng:** nguyenquocanh41@gmail.com
