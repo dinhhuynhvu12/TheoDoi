@@ -1,5 +1,11 @@
 # Lịch sử thay đổi: Capstone_Registration
 
+## 2026-12-03 03:33 - TAO MOI
+
+- **Người đăng:** yu382005@gmail.com
+- **Tên / vị trí:** `01_Proposal_and_Planning/Capstone_Registration.docx`
+- **Ngày và giờ:** 2026-12-03 03:33
+
 ## 2026-12-03 03:12 - TAO MOI
 
 - **Người đăng:** yu382005@gmail.com
