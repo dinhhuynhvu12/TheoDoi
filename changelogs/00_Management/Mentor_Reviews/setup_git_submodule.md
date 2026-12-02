@@ -1,5 +1,11 @@
 # Lịch sử thay đổi: setup_git_submodule.md
 
+## 2026-12-03 04:23 - TAO MOI
+
+- **Người đăng:** nguyenquocanh41@gmail.com
+- **Tên / vị trí:** `00_Management/Mentor_Reviews/setup_git_submodule.md`
+- **Ngày và giờ:** 2026-12-03 04:23
+
 ## 2026-12-03 03:52 - TAO MOI
 
 - **Người đăng:** nguyenquocanh41@gmail.com
