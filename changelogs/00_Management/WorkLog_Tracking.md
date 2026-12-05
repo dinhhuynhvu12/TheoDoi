@@ -1,5 +1,41 @@
 ## 2026-10-21 21:24 - TAO MOI
 
+## 2026-12-05 22:57 - SUA NOI DUNG
+
+- **Người đăng:** yu382005@gmail.com
+- **Tên / vị trí:** `00_Management/WorkLog_Tracking`
+- **Ngày và giờ:** 2026-12-05 22:57
+
+**Nội dung (phần thay đổi được đánh dấu: ~~xóa~~ · cũ → mới · thêm được in đậm):**
+
+🟢 **	S6-WBS41	Kiểm thử nhánh Vector của Router	Kiểm thử chức năng và tích hợp	Test VECTOR độc lập, phạm vi công ty/kỳ/nguồn/corpus, bằng chứng và citation. Kiểm tra rỗng, timeout, lỗi adapter và fallback giữ đúng câu hỏi. Đầu ra: Kết quả test adapter và lỗi tích hợp.	Có kết quả theo từng ca, commit, nguồn và minh chứng luồng thực.	Giữ đúng phạm vi và nguồn. Không gọi graph ngoài nhu cầu. Rỗng, lỗi và timeout được phân biệt.	Phân công v2 · VU-03	Cao	Đã hoàn thành	S6-G11	FinMind	6	1	9	Đinh Huỳnh Vũ	Th...**
+
+🟢 **								6	Mon Nov 23 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Dec 06 2026 07:00:00 GMT+0700 (Indochina Time)	Đã hoàn thành	62.25	264	36 task chi tiết; lịch và phân công đề xuất.**
+
+🟢 **	Số task	51	Giờ dự kiến	62.25	Tổng giờ thực tế đã ghi	264																							**
+
+🟢 **	Sprint 6	S6-WBS41	S6-G11	1	Kiểm thử nhánh Vector của Router	Đinh Huỳnh Vũ	Đã hoàn thành	1	9	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Test VECTOR độc lập, phạm vi công ty/kỳ/nguồn/corpus, bằng chứng và citation. Kiểm tra rỗng, timeout, lỗi adapter và fallback giữ đúng câu hỏi. Đầu ra: Kết quả test adapter và lỗi tích hợp.	Giữ đúng phạm vi và nguồn. Không gọi graph ngoài nhu cầu. Rỗng, lỗi và timeout được phân biệt.	S6-WBS37 (CH-01), S6...**
+
+🟢 **					Tổng giờ theo task			62.25	264																				**
+
+🟢 **					Giờ kế hoạch theo ngày đến hạn			62.25								0	0	5	3.5	22.25	29	2.5	0	0	0	0	0	0	0**
+
+🟢 **Phạm vi (task)	51	Done hiện tại	51	Giờ dự kiến	62.25	Done thiếu ngày	51					**
+
+~~	S6-WBS41	Kiểm thử nhánh Vector của Router	Kiểm thử chức năng và tích hợp	Test VECTOR độc lập, phạm vi công ty/kỳ/nguồn/corpus, bằng chứng và citation. Kiểm tra rỗng, timeout, lỗi adapter và fallback giữ đúng câu hỏi. Đầu ra: Kết quả test adapter và lỗi tích hợp.	Có kết quả theo từng ca, commit, nguồn và minh chứng luồng thực.	Giữ đúng phạm vi và nguồn. Không gọi graph ngoài nhu cầu. Rỗng, lỗi và timeout được phân biệt.	Phân công v2 · VU-03	Cao	Đã hoàn thành	S6-G11	FinMind	6	0.75	9	Đinh Huỳnh Vũ...~~
+
+~~								6	Mon Nov 23 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Dec 06 2026 07:00:00 GMT+0700 (Indochina Time)	Đã hoàn thành	62	264	36 task chi tiết; lịch và phân công đề xuất.~~
+
+~~	Số task	51	Giờ dự kiến	62	Tổng giờ thực tế đã ghi	264																							~~
+
+~~	Sprint 6	S6-WBS41	S6-G11	1	Kiểm thử nhánh Vector của Router	Đinh Huỳnh Vũ	Đã hoàn thành	0.75	9	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Test VECTOR độc lập, phạm vi công ty/kỳ/nguồn/corpus, bằng chứng và citation. Kiểm tra rỗng, timeout, lỗi adapter và fallback giữ đúng câu hỏi. Đầu ra: Kết quả test adapter và lỗi tích hợp.	Giữ đúng phạm vi và nguồn. Không gọi graph ngoài nhu cầu. Rỗng, lỗi và timeout được phân biệt.	S6-WBS37 (CH-01),...~~
+
+~~					Tổng giờ theo task			62	264																				~~
+
+~~					Giờ kế hoạch theo ngày đến hạn			62								0	0	5	3.5	22	29	2.5	0	0	0	0	0	0	0~~
+
+~~Phạm vi (task)	51	Done hiện tại	51	Giờ dự kiến	62	Done thiếu ngày	51					~~
+
 ## 2026-12-03 05:52 - TAO MOI
 
 - **Người đăng:** dieuhuyentran1010@gmail.com
