@@ -1,5 +1,1107 @@
 ## 2026-10-21 21:24 - TAO MOI
 
+## 2026-12-09 10:47 - SUA NOI DUNG
+
+- **Người đăng:** dunhvu47@gmail.com
+- **Tên / vị trí:** `00_Management/WorkLog_Tracking`
+- **Ngày và giờ:** 2026-12-09 10:47
+
+**Nội dung (phần thay đổi được đánh dấu: ~~xóa~~ · cũ → mới · thêm được in đậm):**
+
+🟢 **	S5-WBS01.1	Tái hiện lỗi hỏi chức vụ và BCTN	Sửa chặn BCTN và tái hiện lỗi Chat	Chạy hai câu hỏi trên Web Chat, đối chiếu graph và BCTN trong DB, ghi trace từ router tới truy xuất.	Tái hiện lỗi; câu hỏi BCTN hợp lệ truy được tài liệu thật đã có.	Có hai câu mẫu, dữ liệu đối chiếu và bước chọn sai nguồn hoặc chặn tìm kiếm.	Dữ liệu Sprint 4	Cao	Đã hoàn thành	S5-G01	FinMind	5	3	5	Đinh Huỳnh Vũ	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	1**
+
+🟢 **	S5-WBS01.2	Tái hiện lỗi hội thoại và hết hạn token	Sửa chặn BCTN và tái hiện lỗi Chat	Chạy hội thoại nhiều lượt và gửi tin sau khi access token hết hạn.	Tái hiện lỗi; câu hỏi BCTN hợp lệ truy được tài liệu thật đã có.	Có hai ca tái hiện cùng kết quả thực tế và kỳ vọng.	Web Chat hiện có	Cao	Đã hoàn thành	S5-G01	FinMind	5	2	3	Nhân	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	1**
+
+🟢 **	S5-WBS02.1	Tìm điều kiện chặn câu hỏi BCTN	Sửa chặn BCTN và tái hiện lỗi Chat	Theo dõi luồng từ nhận câu hỏi đến bộ lọc tài liệu, chỉ ra điều kiện chặn.	Tái hiện lỗi; câu hỏi BCTN hợp lệ truy được tài liệu thật đã có.	Tái hiện bằng một BCTN có trong DB và xác định đúng bước chặn.	S5-WBS01.1	Cao	Đã hoàn thành	S5-G01	FinMind	5	2	4	Đinh Huỳnh Vũ	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	1**
+
+🟢 **	S5-WBS02.2	Chuẩn hóa loại tài liệu và bộ lọc BCTN	Sửa chặn BCTN và tái hiện lỗi Chat	Ánh xạ BCTN, báo cáo thường niên và annual report về cùng loại. Truyền mã công ty và kỳ xuống tìm kiếm.	Tái hiện lỗi; câu hỏi BCTN hợp lệ truy được tài liệu thật đã có.	Ba cách gọi đi cùng bộ lọc và giữ đúng mã công ty, kỳ.	S5-WBS02.1	Cao	Đã hoàn thành	S5-G01	FinMind	5	5	7	Nguyễn Minh Quân	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	1**
+
+🟢 **	S5-WBS02.3	Kiểm thử truy xuất BCTN bằng dữ liệu thật	Sửa chặn BCTN và tái hiện lỗi Chat	Thử BCTN có nguồn, sai kỳ, thiếu tài liệu và không có quyền.	Tái hiện lỗi; câu hỏi BCTN hợp lệ truy được tài liệu thật đã có.	Ca có quyền lấy đúng đoạn. Các ca còn lại phản hồi đúng tình trạng.	S5-WBS02.2	Cao	Đã hoàn thành	S5-G01	FinMind	5	2	7	Đinh Huỳnh Vũ	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	1**
+
+🟢 **	S5-WBS03.1	Chốt nhãn ý định và ranh giới giữa các nhãn	Thư viện ý định và router vector	Định nghĩa nhãn số liệu, BCTC/BCTN, News, chức vụ, quan hệ, xu hướng và kết hợp.	Có thư viện mẫu được vector hóa, ngưỡng chọn tuyến và kết quả trên bộ ca riêng.	Có bảng nhãn và ví dụ phân biệt các ý định dễ nhầm.	—	Cao	Đã hoàn thành	S5-G02	FinMind	5	2	4	Nhân	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	1**
+
+🟢 **	S5-WBS03.2	Soạn cụm từ mẫu và bộ câu kiểm thử riêng	Thư viện ý định và router vector	Viết mẫu có dấu, không dấu, viết tắt và cặp dễ nhầm. Tách câu kiểm thử khỏi thư viện dùng để đối chiếu.	Có thư viện mẫu được vector hóa, ngưỡng chọn tuyến và kết quả trên bộ ca riêng.	Có bộ mẫu gắn nhãn và bộ test riêng, gồm hỏi chức vụ so với hỏi tin bổ nhiệm.	S5-WBS03.1	Cao	Đã hoàn thành	S5-G02	FinMind	5	4	6	Nhân	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina T...**
+
+🟢 **	S5-WBS03.3	Vector hóa và lưu phiên bản thư viện	Thư viện ý định và router vector	Tạo vector cho các câu mẫu và lưu nhãn, phiên bản thư viện và embedding.	Có thư viện mẫu được vector hóa, ngưỡng chọn tuyến và kết quả trên bộ ca riêng.	Có dữ liệu vector và thông tin phiên bản để tái tạo.	S5-WBS03.2	Cao	Đã hoàn thành	S5-G02	FinMind	5	2	4	Nhân	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	1**
+
+🟢 **	S5-WBS04.1	Đối chiếu vector câu hỏi với thư viện	Thư viện ý định và router vector	Dùng cùng mô hình embedding để tính độ tương đồng và lấy nhóm ý định gần nhất.	Có thư viện mẫu được vector hóa, ngưỡng chọn tuyến và kết quả trên bộ ca riêng.	Trả được các nhóm gần nhất và điểm tương đồng.	S5-WBS03.3	Cao	Đã hoàn thành	S5-G02	FinMind	5	3	5	Nhân	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	1**
+
+🟢 **	S5-WBS04.2	Đặt ngưỡng tin cậy và quy tắc chọn nhánh	Thư viện ý định và router vector	Dùng điểm cao nhất, khoảng cách hai nhóm đầu và thông tin công ty/kỳ để chọn nhánh, hỏi lại hoặc báo cần fallback.	Có thư viện mẫu được vector hóa, ngưỡng chọn tuyến và kết quả trên bộ ca riêng.	Có đầu ra VECTOR, GRAPH, BOTH, ASK\_CLARIFICATION hoặc tín hiệu fallback theo từng ca.	S5-WBS04.1	Cao	Đã hoàn thành	S5-G02	FinMind	5	3	5	Huyền 	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 ...**
+
+🟢 **	S5-WBS04.3	Tạo và Chạy bộ câu kiểm thử router	Thư viện ý định và router vector	Chạy bộ test riêng và ghi nhãn, điểm, lý do và nhánh.	Có thư viện mẫu được vector hóa, ngưỡng chọn tuyến và kết quả trên bộ ca riêng.	Có bảng kỳ vọng và thực tế, gồm câu chức vụ, kết hợp và thiếu dữ kiện. Có bộ kiểm thử bao phủ 90% coverage, và phải đạt từ 90% tỷ lệ thành công thì mới được pass  .	S5-WBS04.2, S5-WBS03.2	Cao	Đã hoàn thành	S5-G02	FinMind	5	3	5	Huyền	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Su...**
+
+🟢 **	S5-WBS05.2	Nối nhánh GRAPH với Neo4j qua adapter hiện có	Tích hợp Web Chat, Hybrid Router và Neo4j	Dùng graph adapter để lấy quan hệ đã duyệt, chức vụ và nguồn tương ứng.	Chat gọi đúng tuyến, kiểm chứng được graph có dữ liệu, graph rỗng và lỗi kết nối.	Câu hỏi chức vụ trả đúng người, chức vụ và bằng chứng.	S5-WBS05.1, graph có dữ liệu đã duyệt	Cao	Đã hoàn thành	S5-G03	FinMind	5	3	6	Đinh Huỳnh Vũ	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time...**
+
+🟢 **	S5-WBS05.3	Kiểm thử graph thật, graph rỗng và lỗi kết nối	Tích hợp Web Chat, Hybrid Router và Neo4j	Chạy ca có dữ liệu, không có quan hệ và lỗi Neo4j trên luồng Web Chat.	Chat gọi đúng tuyến, kiểm chứng được graph có dữ liệu, graph rỗng và lỗi kết nối.	Trace xác nhận gọi graph thật. Chat phân biệt rỗng và lỗi truy xuất.	S5-WBS05.2	Cao	Đã hoàn thành	S5-G03	FinMind	5	2	4	Huyền	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	1**
+
+🟢 **	S5-WBS06.1	Dùng cơ chế refresh token chung cho request Chat	Làm mới phiên Chat	Nối request Chat vào luồng auth chung và thử lại có kiểm soát khi nhận 401.	Chat dùng cơ chế refresh token chung và xử lý hết phiên hoặc thất bại mà không gửi trùng.	Phiên hợp lệ tiếp tục dùng được sau refresh.	Có thể làm độc lập	Vừa	Đã hoàn thành	S5-G04	FinMind	5	3	5	Nguyễn Minh Quân	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	1**
+
+🟢 **	S5-WBS06.2	Kiểm tra refresh thất bại và chống gửi trùng	Làm mới phiên Chat	Thử nhiều request 401, refresh hết hạn và gửi lại tin nhắn.	Chat dùng cơ chế refresh token chung và xử lý hết phiên hoặc thất bại mà không gửi trùng.	Không tạo hai tin. Khi refresh hết hạn, yêu cầu đăng nhập lại.	S5-WBS06.1	Vừa	Đã hoàn thành	S5-G04	FinMind	5	3	5	Nguyễn Minh Quân	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	1**
+
+🟢 **	S5-WBS07.1	Chốt điều kiện fallback và JSON phân loại	Fallback phân loại bằng AI	Quy định điểm thấp, hai nhóm sát nhau hoặc lỗi phân loại. Chốt nhãn cho phép và ngữ cảnh tối thiểu gửi đi.	Câu chưa phân loại được đi qua fallback có cấu trúc; có cách xử lý khi cả hai bước thất bại.	Có contract phân loại và quy tắc kiểm tra kết quả.	S5-WBS03.1, S5-WBS04.2	Cao	Đã hoàn thành	S5-G05	FinMind	5	2	4	Huyền	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time...**
+
+🟢 **	S5-WBS07.2	Nối AI bên thứ ba vào bước phân loại	Fallback phân loại bằng AI	Gọi AI khi cần, giới hạn thời gian, xác thực nhãn và chuyển kết quả về router FinMind. Chuẩn bị bằng phản hồi mẫu.	Câu chưa phân loại được đi qua fallback có cấu trúc; có cách xử lý khi cả hai bước thất bại.	Nhãn hợp lệ tiếp tục truy xuất trong FinMind. Trace ghi lần gọi.	S5-WBS07.1	Cao	Đã hoàn thành	S5-G05	FinMind	5	3	5	Thái Quốc Hưng	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (...**
+
+🟢 **	S5-WBS07.3	Kiểm thử fallback và trường hợp cả hai bước thất bại	Fallback phân loại bằng AI	Thử AI trả đúng, sai nhãn, timeout và câu rõ ý định.	Câu chưa phân loại được đi qua fallback có cấu trúc; có cách xử lý khi cả hai bước thất bại.	Ca thất bại hỏi lại. Câu rõ ý định xử lý nội bộ.	S5-WBS07.2	Cao	Đã hoàn thành	S5-G05	FinMind	5	2	4	Huyền	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	1**
+
+🟢 **	S5-WBS08.2	Lấy chỉ tiêu từ các kỳ BCTC 	Nhận định xu hướng doanh nghiệp	Lấy doanh thu, lợi nhuận, dòng tiền nếu có. Ghi kỳ, đơn vị, ngày công bố nếu có và đoạn nguồn. 	Kết hợp tín hiệu giá và BCTC; nêu dữ liệu và lý do, xử lý thiếu và trái chiều.	Có số liệu theo kỳ cùng bằng chứng gốc.	Dữ liệu BCTC	Cao	Đã hoàn thành	S5-G06	FinMind	5	4	5	Nguyễn Minh Quân	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	1**
+
+🟢 **	S5-WBS09.2	Xử lý liệt kê và giới thiệu tổng quan	Ngữ cảnh nhiều lượt Chat	Liệt kê nội dung đang nói. Tổng quan đúng doanh nghiệp và truy xuất thêm khi cần.	Giữ hoặc đổi đúng doanh nghiệp, kỳ và chủ đề; xử lý yêu cầu tiếp nối, liệt kê và tổng hợp.	Hai câu mẫu chạy đúng trong phiên nhiều lượt.	S5-WBS09.1	Vừa	Đã hoàn thành	S5-G07	FinMind	5	3	4	Nhân	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	2**
+
+🟢 **	S5-WBS09.3	Xử lý tổng hợp nãy giờ	Ngữ cảnh nhiều lượt Chat	Tóm tắt nội dung phiên hiện tại và giữ các nguồn đã dẫn.	Giữ hoặc đổi đúng doanh nghiệp, kỳ và chủ đề; xử lý yêu cầu tiếp nối, liệt kê và tổng hợp.	Không lẫn nội dung giữa các phiên, nguồn còn đối chiếu được.	S5-WBS09.1	Vừa	Đã hoàn thành	S5-G07	FinMind	5	3	4	Nhân	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	2**
+
+🟢 **	S5-WBS10.1	Tính nhóm tín hiệu giá	Nhận định xu hướng doanh nghiệp	Tính biến động theo khoảng đã chốt và đánh dấu thiếu phiên hoặc thiếu giá.	Kết hợp tín hiệu giá và BCTC; nêu dữ liệu và lý do, xử lý thiếu và trái chiều.	Có tín hiệu giá và dữ liệu dùng để tính.	S5-WBS08.1, S5-WBS08.3	Cao	Đã hoàn thành	S5-G06	FinMind	5	3	5	Thái Quốc Hưng	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	2**
+
+🟢 **	S5-WBS10.2	Tính nhóm tín hiệu tài chính	Nhận định xu hướng doanh nghiệp	Tính thay đổi doanh thu, lợi nhuận và dòng tiền khi có kỳ tương đương.	Kết hợp tín hiệu giá và BCTC; nêu dữ liệu và lý do, xử lý thiếu và trái chiều.	Có tín hiệu từng chỉ tiêu và nguồn tương ứng.	S5-WBS08.2, S5-WBS08.3	Cao	Đã hoàn thành	S5-G06	FinMind	5	4	6	Đinh Huỳnh Vũ	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	2**
+
+🟢 **	S5-WBS10.3	Gộp tín hiệu và trả nhãn xu hướng	Nhận định xu hướng doanh nghiệp	Dùng quy tắc chấm điểm giải thích được để gộp tín hiệu giá và tài chính.	Kết hợp tín hiệu giá và BCTC; nêu dữ liệu và lý do, xử lý thiếu và trái chiều.	Trả đi lên, đi xuống, trái chiều hoặc chưa đủ dữ liệu. Ca trái chiều thể hiện hai tín hiệu riêng.	S5-WBS10.1, S5-WBS10.2	Cao	Đã hoàn thành	S5-G06	FinMind	5	3	5	Thái Quốc Hưng	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina...**
+
+🟢 **	S5-WBS10.4	Kiểm thử quy tắc chấm điểm	Nhận định xu hướng doanh nghiệp	Thử cùng tăng, cùng giảm, trái chiều và thiếu kỳ.	Kết hợp tín hiệu giá và BCTC; nêu dữ liệu và lý do, xử lý thiếu và trái chiều.	Mỗi nhãn giải thích được bằng số liệu đầu vào.	S5-WBS10.3	Cao	Đã hoàn thành	S5-G06	FinMind	5	2	4	Đinh Huỳnh Vũ	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	2**
+
+🟢 **	S5-WBS11.1	Nối ý định xu hướng với mô hình nhận định	Nhận định xu hướng doanh nghiệp	Khi nhận diện câu hỏi xu hướng, gọi mô hình với đúng mã và phạm vi. Chuẩn bị bằng kết quả mẫu trước.	Kết hợp tín hiệu giá và BCTC; nêu dữ liệu và lý do, xử lý thiếu và trái chiều.	Trace xác nhận Chat gọi mô hình đúng đầu vào.	S5-WBS04.2, S5-WBS05.1, S5-WBS10.3 để nghiệm thu thật	Cao	Đã hoàn thành	S5-G06	FinMind	5	3	4	Thái Quốc Hưng	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+...**
+
+🟢 **	S5-WBS11.2	Hiển thị nhận định xu hướng trong Chat	Nhận định xu hướng doanh nghiệp	Tách diễn biến giá và tình hình tài chính, ghi kỳ, chỉ tiêu, nguồn và phần còn thiếu.	Kết hợp tín hiệu giá và BCTC; nêu dữ liệu và lý do, xử lý thiếu và trái chiều.	Chat đưa nhận định đúng công ty, kỳ và có nguồn kiểm tra được.	S5-WBS11.1, S5-WBS10.3	Cao	Đã hoàn thành	S5-G06	FinMind	5	4	5	Thái Quốc Hưng	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	2**
+
+🟢 **	S5-WBS12.1	Định dạng câu trả lời theo yêu cầu	Tối ưu câu trả lời và bằng chứng	Dùng danh sách cho liệt kê, bảng cho so sánh và tóm tắt cho tổng quan.	Trình bày theo yêu cầu, giữ nguồn khi ghép hai nhánh và báo rõ phần còn thiếu.	Câu trả lời có đúng cấu trúc người dùng yêu cầu.	S5-WBS09.2, S5-WBS09.3 cho ca nối tiếp	Cao	Đã hoàn thành	S5-G08	FinMind	5	3	4	Thái Quốc Hưng	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	2**
+
+🟢 **	S5-WBS12.2	Ghép bằng chứng graph và tài liệu cho BOTH	Tối ưu câu trả lời và bằng chứng	Ghép kết quả theo đúng mã công ty và kỳ, gắn citation sát nhận định.	Trình bày theo yêu cầu, giữ nguồn khi ghép hai nhánh và báo rõ phần còn thiếu.	Cả hai loại bằng chứng được dùng đúng phạm vi và nguồn.	S5-WBS05.2, nhánh Vector hiện có	Cao	Đã hoàn thành	S5-G08	FinMind	5	4	5	Nhân	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	2**
+
+🟢 **	S5-WBS12.3	Xử lý kết quả rỗng, thiếu nguồn và lỗi một nhánh	Tối ưu câu trả lời và bằng chứng	Chỉ trình bày phần có căn cứ, ghi rõ phần còn thiếu và thử ca fallback thất bại.	Trình bày theo yêu cầu, giữ nguồn khi ghép hai nhánh và báo rõ phần còn thiếu.	Câu trả lời phân biệt rỗng, thiếu bằng chứng và lỗi nhánh.	S5-WBS07.3, S5-WBS12.1, S5-WBS12.2	Cao	Đã hoàn thành	S5-G08	FinMind	5	3	10	Huyền 	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	2**
+
+🟢 **	S5-WBS13.1	Chạy hồi quy bốn lỗi Sprint 4 trên Web Chat	Hồi quy, demo và tính năng hỗ trợ	Chạy lại ca chức vụ, BCTN, ngữ cảnh và token hết hạn.	Có kết quả hồi quy, kịch bản demo và minh chứng cho Admin và Watchlist.	Có kết quả pass/fail và trace cho đủ bốn lỗi.	S5-WBS02.3, S5-WBS05.3, S5-WBS06.2, S5-WBS09.2, S5-WBS09.3	Cao	Đã hoàn thành	S5-G09	FinMind	5	4	11	Huyền 	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	2**
+
+🟢 **	S5-WBS13.2	Đánh giá router và fallback trên bộ câu riêng	Hồi quy, demo và tính năng hỗ trợ	Đo tỷ lệ chọn đúng nhánh, câu hay nhầm, số lần fallback và thời gian phản hồi.	Có kết quả hồi quy, kịch bản demo và minh chứng cho Admin và Watchlist.	Có kết quả trên cùng bộ câu để đối chiếu.	S5-WBS04.3, S5-WBS07.3	Cao	Đã hoàn thành	S5-G09	FinMind	5	3	4	Nhân	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	2**
+
+🟢 **	S5-WBS13.3	Đối chiếu nhận định xu hướng và citation	Hồi quy, demo và tính năng hỗ trợ	Đối chiếu giá và BCTC gốc cho ca đủ dữ liệu, trái chiều và thiếu dữ liệu.	Có kết quả hồi quy, kịch bản demo và minh chứng cho Admin và Watchlist.	Số liệu, kỳ, nhãn và citation khớp nguồn ở các ca thử.	S5-WBS10.4, S5-WBS11.2, S5-WBS12.2	Cao	Đã hoàn thành	S5-G09	FinMind	5	3	10	Nguyễn Minh Quân	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	2**
+
+🟢 **	S5-WBS13.4	Chuẩn bị kịch bản demo và tổng hợp lỗi còn lại	Hồi quy, demo và tính năng hỗ trợ	Tập hợp câu hỏi demo, kỳ vọng, kết quả thực tế, trace và lỗi còn mở.	Có kết quả hồi quy, kịch bản demo và minh chứng cho Admin và Watchlist.	Có kịch bản demo toàn luồng và danh sách lỗi còn mở.	S5-WBS13.1, S5-WBS13.2, S5-WBS13.3	Cao	Đã hoàn thành	S5-G09	FinMind	5	2	11	Nguyễn Minh Quân	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	2**
+
+🟢 **	S5-WBS14	Hoàn thiện trang Admin quản lý quyền truy cập	Hồi quy, demo và tính năng hỗ trợ	Bổ sung màn hình danh sách người dùng và vai trò. Nối chức năng cập nhật quyền bằng API hiện có, hiển thị lỗi và yêu cầu xác nhận trước khi đổi quyền.	Có kết quả hồi quy, kịch bản demo và minh chứng cho Admin và Watchlist.	Admin xem và cập nhật được vai trò hợp lệ. Tài khoản thường bị chặn cả ở UI lẫn API. Có ca kiểm thử quyền và lỗi cập nhật.	Luồng đăng nhập và phân quyền hiện có, S5-WBS06.2	Vừa	Đã hoàn th...**
+
+🟢 **	S5-WBS15	Hoàn thiện danh sách theo dõi doanh nghiệp (Watchlist)	Hồi quy, demo và tính năng hỗ trợ	Cho người dùng thêm hoặc bỏ doanh nghiệp theo mã, xem giá và biến động gần nhất, kỳ BCTC mới nhất và nhận định xu hướng khi có dữ liệu. Gắn liên kết mở chi tiết doanh nghiệp.	Có kết quả hồi quy, kịch bản demo và minh chứng cho Admin và Watchlist.	Thêm và bỏ mã được, danh sách giữ đúng theo tài khoản sau khi tải lại. Giá, kỳ BCTC và xu hướng khớp mã. Có trạng thái danh sách rỗng, thiếu dữ liệu và lỗ...**
+
+🟢 **	S6-WBS37	Chốt môi trường kiểm thử	Chuẩn bị kiểm thử	Cả 5 người Ghi nhánh/commit, corpus/index/graph version, cấu hình model/budget và các dịch vụ cần chạy. Chốt một bản để cả nhóm kiểm tra. Phân bổ giờ: Vũ 0,5h, Huyền 0,5h, Hưng 0,5h, Nhân 0,5h, Quân 0,5h. Đầu ra: Biên bản môi trường và danh sách người xác nhận.	Chốt phiên code/dữ liệu, cách chấm và danh sách ca trước khi chạy.	Cùng phiên code và dữ liệu; thay đổi giữa đợt phải ghi lại và tách kết quả.	Phân công v2 · CH-01	Cao	Đã hoàn thành	S6-...**
+
+🟢 **	S6-WBS38	Thống nhất đề và cách chấm	Chuẩn bị kiểm thử	Cả 5 người Cùng chấm thử 10 ca đại diện. Mỗi người phụ trách chuẩn bị ít nhất 10 câu mới trong phạm vi mình, ghi đáp án và bằng chứng trước khi hỏi Chat; ưu tiên chạy lại lỗi còn mở. Phân bổ giờ: Vũ 0,5h, Huyền 0,5h, Hưng 0,5h, Nhân 0,5h, Quân 0,5h. Huyền xác nhận bộ 80 ca final, danh sách ca cũ/mới, người chạy/chấm và tập giữ riêng. Ca gợi ý chưa chạy. Khi benchmark B0–B3 vẫn là đầu ra bắt buộc, xác nhận manifest, người chạy và quỹ giờ trướ...**
+
+🟢 **	S6-WBS39	Kiểm thử quan hệ chức vụ và quyền Admin	Kiểm thử chức năng và tích hợp	Đối chiếu người, công ty, chức danh và nguồn. Phân biệt bổ nhiệm/xin từ nhiệm/miễn nhiệm, năm báo cáo/ngày hiệu lực. Bổ sung kiểm Admin đúng và sai quyền. Đầu ra: Excel ca chức vụ kèm đoạn trích và locator.	Có kết quả theo từng ca, commit, nguồn và minh chứng luồng thực.	Tên, quan hệ và thời điểm đúng nguồn. Không suy chức vụ hiện tại từ tài liệu lịch sử. Ca ADM có ảnh/log với vai trò được cấp quyền và tài khoản bị ...**
+
+🟢 **	S6-WBS40	Kiểm thử metadata và quyền database	Kiểm thử chức năng và tích hợp	Kiểm tra extraction, document, chunk/locator, graph version, review và quarantine. Dùng tài khoản runtime kiểm tra quyền đọc/ghi; kiểm tra nạp lại không tạo trùng. Đầu ra: Biên bản truy vấn, kiểm tra quyền và chống trùng.	Có kết quả theo từng ca, commit, nguồn và minh chứng luồng thực.	Truy ngược đủ nguồn; PENDING/REJECTED không thành quan hệ chính thức; quyền đúng phạm vi được thống nhất.	Phân công v2 · VU-02	Cao	Đã ho...**
+
+🟢 **	S6-WBS41	Kiểm thử nhánh Vector của Router	Kiểm thử chức năng và tích hợp	Test VECTOR độc lập, phạm vi công ty/kỳ/nguồn/corpus, bằng chứng và citation. Kiểm tra rỗng, timeout, lỗi adapter và fallback giữ đúng câu hỏi. Đầu ra: Kết quả test adapter và lỗi tích hợp.	Có kết quả theo từng ca, commit, nguồn và minh chứng luồng thực.	Giữ đúng phạm vi và nguồn. Không gọi graph ngoài nhu cầu. Rỗng, lỗi và timeout được phân biệt.	Phân công v2 · VU-03	Cao	Đã hoàn thành	S6-G11	FinMind	6	1	5	Đinh Huỳnh Vũ	Th...**
+
+🟢 **	S6-WBS42	Hoàn thiện tài liệu 3 task	Hoàn thiện hồ sơ	Cập nhật ERD/schema mapping, trạng thái duyệt, quyền truy cập, graph/corpus version và adapter Vector. Đối chiếu tài liệu với code và database thực tế. Đầu ra: Thiết kế database, ảnh ERD và hướng dẫn bàn giao.	Có đủ hồ sơ, đúng bản nộp, có người rà và truy được minh chứng.	Có bảng/field, khóa và liên kết nguồn đúng hiện trạng; có lệnh chạy, minh chứng test và giới hạn còn mở.	Phân công v2 · VU-04	Cao	Đã hoàn thành	S6-G12	FinMind	6	0.5	4	Đinh ...**
+
+🟢 **	S6-WBS43	Kiểm thử chọn tuyến truy xuất	Kiểm thử chức năng và tích hợp	Test câu đầy đủ thuộc NEWS, BCTN, BCTC và graph; tên viết tắt, cách nói tự nhiên và câu chưa nhận ra chỉ tiêu. Đầu ra: Excel kết quả chọn tuyến và trace.	Có kết quả theo từng ca, commit, nguồn và minh chứng luồng thực.	Không mặc định mọi câu chưa hiểu sang bốn chỉ tiêu BCTC; chọn tuyến có lý do và giữ đúng công ty/nguồn.	Phân công v2 · HY-01	Cao	Đã hoàn thành	S6-G11	FinMind	6	1	8	Trần Diệu Huyền	Wed Nov 25 2026 07:00:00 GMT+0...**
+
+🟢 **	S6-WBS44	Kiểm thử ngữ cảnh hội thoại	Kiểm thử chức năng và tích hợp	Test hỏi tiếp cùng chủ đề, đổi mã, đổi nguồn, đổi kỳ và câu đầy đủ không liên quan. Kiểm tra “công ty đó”, “còn VCB”, “chi tiết hơn” và “tổng hợp lại”. Đầu ra: Chuỗi hội thoại có đầu vào và kết quả từng lượt.	Có kết quả theo từng ca, commit, nguồn và minh chứng luồng thực.	Chỉ kế thừa thông tin phù hợp; câu đổi chủ đề không bị giữ công ty, chỉ tiêu hoặc nguồn sai.	Phân công v2 · HY-02	Cao	Đã hoàn thành	S6-G11	FinMind	6	1.25	8	T...**
+
+🟢 **	S6-WBS45	Kiểm thử fallback và đầu vào mơ hồ	Kiểm thử chức năng và tích hợp	Test AI trả sai nhãn/intent, không đủ bằng chứng và timeout. Fallback đổi nơi tìm, giữ nguyên ý hỏi; không lấy câu vô nghĩa để trả lời từ ngữ cảnh cũ. Đầu ra: Danh sách lỗi theo nguyên nhân và ca hồi quy.	Có kết quả theo từng ca, commit, nguồn và minh chứng luồng thực.	Fallback không tự đổi công ty/chỉ tiêu. Câu không đủ nghĩa hỏi rõ, không sinh câu trả lời từ ngữ cảnh cũ.	Phân công v2 · HY-03	Cao	Đã hoàn thành	S6-G11	Fi...**
+
+🟢 **	S6-WBS46	Tài liệu Router và ngữ cảnh	Hoàn thiện hồ sơ	Vẽ luồng phân tích câu hỏi, giữ/xóa ngữ cảnh, chọn tuyến, fallback, ngân sách và xử lý lỗi. Gắn ví dụ từ các ca đã đối chiếu. Đầu ra: Sơ đồ luồng và bảng quy tắc/mã lỗi.	Có đủ hồ sơ, đúng bản nộp, có người rà và truy được minh chứng.	Mỗi nhánh có điều kiện, đầu vào/đầu ra và ví dụ; mô tả khớp code tại commit nghiệm thu.	Phân công v2 · HY-04	Cao	Đã hoàn thành	S6-G12	FinMind	6	0.5	7	Trần Diệu Huyền	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina ...**
+
+🟢 **	S6-WBS47	Kiểm thử tên và mã doanh nghiệp	Kiểm thử chức năng và tích hợp	Đối chiếu 10 mã VCB, BID, CTG, MBB, TCB, FPT, CMG, ELC, ITD, ICT; test tên đầy đủ, tên phổ biến, viết tắt và alias. Đầu ra: Bộ ca tên/alias và kết quả ánh xạ ID.	Có kết quả theo từng ca, commit, nguồn và minh chứng luồng thực.	Tên hợp lệ ánh xạ đúng mã. Tên không rõ không tự chuyển sang công ty trong lượt trước.	Phân công v2 · HG-01	Cao	Đã hoàn thành	S6-G11	FinMind	6	0.75	8	Thái Quốc Hưng	Wed Nov 25 2026 07:00:00 GMT+0700 (...**
+
+🟢 **	S6-WBS48	Kiểm thử định danh người	Kiểm thử chức năng và tích hợp	Test người trùng tên, thiếu công ty, khác nguồn/năm và người giữ nhiều chức vụ. Kiểm tra canonical ID và định danh theo lần xuất hiện. Đầu ra: Ca trùng tên và quyết định ánh xạ có nguồn.	Có kết quả theo từng ca, commit, nguồn và minh chứng luồng thực.	Không gộp người chỉ vì giống tên; trường hợp chưa xác định được ghi rõ, không tự điền dữ kiện.	Phân công v2 · HG-02	Cao	Đã hoàn thành	S6-G11	FinMind	6	0.75	8	Thái Quốc Hưng	Wed Nov 2...**
+
+🟢 **	S6-WBS49	Đối chiếu contract và fixture	Kiểm thử chức năng và tích hợp	Kiểm tra ID, kiểu dữ liệu, trường bắt buộc, tên gốc, span, locator và phiên nguồn. Chuẩn bị mẫu hợp lệ, thiếu trường và mâu thuẫn. Đầu ra: Fixture và bảng mapping contract.	Có kết quả theo từng ca, commit, nguồn và minh chứng luồng thực.	Cùng đầu vào cho cùng ID theo contract; fixture tái lập được và không làm mất tên/đoạn gốc.	Phân công v2 · HG-03	Cao	Đã hoàn thành	S6-G11	FinMind	6	0.5	9	Thái Quốc Hưng	Thu Nov 26 2026 07:00:...**
+
+🟢 **	S6-WBS50	Tài liệu registry thực thể	Hoàn thiện hồ sơ	Cập nhật contract, quy tắc alias/canonical ID, phạm vi gộp và cách xử lý trường hợp mơ hồ. Ghi phiên bản và ví dụ thật đã kiểm tra. Đầu ra: Tài liệu registry và hướng dẫn tích hợp.	Có đủ hồ sơ, đúng bản nộp, có người rà và truy được minh chứng.	Người tích hợp biết trường nào dùng để nối, khi nào được gộp và khi nào cần hỏi/duyệt lại.	Phân công v2 · HG-04	Cao	Đã hoàn thành	S6-G12	FinMind	6	0.5	6	Thái Quốc Hưng	Fri Nov 27 2026 07:00:00 GMT+0700...**
+
+🟢 **	S6-WBS51	Kiểm thử thu thập, PDF/OCR và duyệt	Kiểm thử chức năng và tích hợp	Kiểm tra bài web, PDF có chữ, ảnh cần OCR, nội dung thiếu và đọc lỗi. Kiểm tra quyết định duyệt được giữ đúng khi đọc lại nguồn. Đầu ra: Biên bản đầu vào, nội dung trích và trạng thái duyệt.	Có kết quả theo từng ca, commit, nguồn và minh chứng luồng thực.	Bài đủ chữ được xử lý đúng; nội dung đọc lỗi không giả là thành công; quyết định duyệt có thể truy vết.	Phân công v2 · NH-01	Cao	Đã hoàn thành	S6-G11	FinMind	6	0.75	6	...**
+
+🟢 **	S6-WBS52	Kiểm thử nạp dữ liệu và corpus	Kiểm thử chức năng và tích hợp	Theo dõi bài đã duyệt qua chunk, embedding, database và corpus mới. Test chạy lại cùng bài, lỗi giữa chừng, retry và chuyển corpus phục vụ Chat. Đầu ra: Receipt nạp, số tài liệu/chunk và ID corpus.	Có kết quả theo từng ca, commit, nguồn và minh chứng luồng thực.	Bài nạp thành công có trong đúng corpus; retry không nhân đôi; không công bố phiên nạp dở.	Phân công v2 · NH-02	Cao	Đã hoàn thành	S6-G11	FinMind	6	1.25	7	Hồ Phạm Đăn...**
+
+🟢 **	S6-WBS53	Kiểm thử lịch chạy và phục hồi	Kiểm thử chức năng và tích hợp	Kiểm tra lịch Việt Nam, tiến trình trên VPS, giới hạn số bài mỗi lượt, lỗi mạng/database và retry. Ghi cấu hình, thời điểm và trạng thái lần chạy. Đầu ra: Log chạy thực tế và checklist phục hồi.	Có kết quả theo từng ca, commit, nguồn và minh chứng luồng thực.	Xác định được lần chạy đã/không hoàn tất; có cách retry an toàn và không báo thành công khi chưa nạp xong.	Phân công v2 · NH-03	Cao	Đã hoàn thành	S6-G11	FinMind	6	0.75	...**
+
+🟢 **	S6-WBS54	Tài liệu vận hành dữ liệu	Hoàn thiện hồ sơ	Ghi nơi lưu bài/OCR, dữ liệu nào giữ lâu dài, dữ liệu tạm, cách cập nhật corpus, xem log, chạy lại job và khôi phục sau lỗi. Đầu ra: Hướng dẫn pipeline và scheduler.	Có đủ hồ sơ, đúng bản nộp, có người rà và truy được minh chứng.	Lệnh được kiểm chứng; nêu quyền cần có và cách đối chiếu kết quả trên database/corpus; không đưa bí mật vào tài liệu.	Phân công v2 · NH-04	Cao	Đã hoàn thành	S6-G12	FinMind	6	0.5	4	Hồ Phạm Đăng Nhân	Fri Nov 27 2026 07:...**
+
+🟢 **	S6-WBS55	Kiểm thử Chat và hiển thị nguồn	Kiểm thử chức năng và tích hợp	Kiểm tra câu trả lời NEWS/BCTN/BCTC, số citation, link PDF đúng trang và link NEWS. Test nguồn thiếu URL, nguồn ứng viên và bằng chứng đã dùng. Đầu ra: Excel lỗi giao diện/nguồn có ảnh và mã phiên.	Có kết quả theo từng ca, commit, nguồn và minh chứng luồng thực.	Nội dung nguồn gắn đúng câu trả lời; phân biệt nguồn ứng viên với nguồn đã trích dẫn; không dựng URL hoặc trang PDF.	Phân công v2 · QU-01	Cao	Đã hoàn thành	S6-G11	F...**
+
+🟢 **	S6-WBS56	Kiểm thử thao tác Chat, phiên và Watchlist	Kiểm thử chức năng và tích hợp	Test gửi/dừng, gửi câu mới sau dừng, mở lại phiên và lỗi đăng nhập. Test Watchlist thêm/bỏ mã, không trùng và tài khoản A không thấy dữ liệu tài khoản B. Thử khi access token hết hạn giữa phiên và kiểm gửi lại sau refresh. Đầu ra: Ca thao tác và lỗi phiên có bước tái hiện.	Có kết quả theo từng ca, commit, nguồn và minh chứng luồng thực.	Dừng không tự hỏi lại; không để phản hồi cũ ghi vào lượt mới; lỗi phiên có hư...**
+
+🟢 **	S6-WBS57	Đối chiếu UI và ca nhận định xu hướng	Kiểm thử chức năng và tích hợp	Chỉ kiểm khác biệt UI làm mất/sai chức năng cần nộp. Không thiết kế lại toàn bộ UI trong sprint cuối. Chạy TR-01 và TR-02 trong quỹ test UI của Quân; kiểm tín hiệu trái chiều và thiếu dữ liệu. Đầu ra: Danh sách khác biệt quan trọng kèm ảnh và commit.	Có kết quả theo từng ca, commit, nguồn và minh chứng luồng thực.	Có quyết định giữ/đổi/thiếu. Chuyển cải tiến thẩm mỹ không chặn nộp sang backlog. Có minh chứng hai ca xu...**
+
+🟢 **	S6-WBS58	Hướng dẫn sử dụng và kịch bản demo	Hoàn thiện hồ sơ	Viết thao tác người dùng/Admin; chuẩn bị câu hỏi demo có nguồn, trường hợp thiếu dữ liệu và cách đọc citation. Bổ sung ảnh đúng bản nghiệm thu. Đầu ra: Hướng dẫn sử dụng và kịch bản demo.	Có đủ hồ sơ, đúng bản nộp, có người rà và truy được minh chứng.	Mỗi bước chạy được trên bản chốt; giới hạn thật được ghi rõ; không dùng ca đã thất bại làm ví dụ thành công.	Phân công v2 · QU-04	Cao	Đã hoàn thành	S6-G12	FinMind	6	0.5	7	Nguyễn Minh Quâ...**
+
+🟢 **	S6-WBS59	Chốt #1 Final Report Submission (Full)	Hoàn thiện hồ sơ	Ghép gói nộp đầy đủ và kiểm mục lục, tên/phiên bản, danh mục 15 mục và link. Đầu ra: Hồ sơ #1, bản nháp 27/11, bản cuối review 28/11. Người rà: Nguyễn Minh Quân. Mốc rà 28/11, kiểm nộp 29/11.	Có đủ hồ sơ, đúng bản nộp, có người rà và truy được minh chứng.	Đủ thành phần theo checklist chính thức. Tách gói nộp tổng thể với báo cáo khoa học #13.	Phân công v2 · HS-01	Cao	Đã hoàn thành	S6-G12	FinMind	6	3	7	Thái Quốc Hưng	Wed Nov 25 202...**
+
+🟢 **	S6-WBS61	Chốt #3 Project Plan và sprint plan	Hoàn thiện hồ sơ	Cập nhật phân công, giờ, phụ thuộc, lịch sửa/retest và mốc nộp. Thu giờ đã làm 23–24/11 và xác nhận thành viên thứ năm; cân lại nếu vượt 15h/tuần. Đầu ra: Hồ sơ #3, bản nháp 27/11, bản cuối review 28/11. Người rà: Trần Diệu Huyền. Mốc rà 28/11, kiểm nộp 29/11.	Có đủ hồ sơ, đúng bản nộp, có người rà và truy được minh chứng.	Có người chốt, tải giờ và minh chứng tiến độ; ghi giờ 23–24/11 trước khi xác nhận trần tuần.	Phân công v2 · HS-0...**
+
+🟢 **	S6-WBS63	Chốt #5 Thiết kế kiến trúc, database và thuật toán	Hoàn thiện hồ sơ	Ghép kiến trúc, ERD/schema, pipeline, registry và Router từ chủ module. Đầu ra: Hồ sơ #5, bản nháp 27/11, bản cuối review 28/11. Người rà: Đinh Huỳnh Vũ. Mốc rà 28/11, kiểm nộp 29/11.	Có đủ hồ sơ, đúng bản nộp, có người rà và truy được minh chứng.	Sơ đồ/field/thuật toán khớp code và dữ liệu thực tế; phân biệt PostgreSQL, Neo4j và corpus.	Phân công v2 · HS-05	Cao	Đã hoàn thành	S6-G12	FinMind	6	1.5	6	Hồ Phạm Đăng Nhân	We...**
+
+🟢 **	S6-WBS64	Chốt #6 UI Design	Hoàn thiện hồ sơ	Chốt màn hình của bản nộp và kiểm kê khác biệt UI ảnh hưởng chức năng. Đầu ra: Hồ sơ #6, bản nháp 27/11, bản cuối review 28/11. Người rà: Thái Quốc Hưng. Mốc rà 28/11, kiểm nộp 29/11.	Có đủ hồ sơ, đúng bản nộp, có người rà và truy được minh chứng.	Ảnh đúng commit nộp. Không lấy nhánh rollback frontend cũ làm bản đủ chức năng.	Phân công v2 · HS-06	Cao	Đã hoàn thành	S6-G12	FinMind	6	0.75	5	Trần Diệu Huyền	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Tim...**
+
+🟢 **	S6-WBS65	Chốt #7 Test Plan	Hoàn thiện hồ sơ	Chốt môi trường, phạm vi, cách chấm, ca giữ riêng, điều kiện vào/ra và lịch test. Chốt bản làm việc trong ngày 25/11 cùng CH-02 trước khi chạy; cập nhật theo kết quả để review ngày 28/11. Đầu ra: Hồ sơ #7, bản nháp 27/11, bản cuối review 28/11. Người rà: Trần Diệu Huyền. Mốc rà 28/11, kiểm nộp 29/11.	Có đủ hồ sơ, đúng bản nộp, có người rà và truy được minh chứng.	Có kế hoạch Admin, Watchlist, xu hướng, AI fallback, tích hợp PDF/NEWS và hồi quy.	Phân c...**
+
+🟢 **	S6-WBS66	Chốt #8 Test Cases và Test Data	Hoàn thiện hồ sơ	Chốt mẫu chung và dữ liệu test. Xác nhận mốc 80 ca final Sprint 6, nếu còn áp dụng thì giữ nguyên bộ đánh giá. Chốt bản làm việc trong ngày 25/11 cùng CH-02 trước khi chạy; cập nhật theo kết quả để review ngày 28/11. Đầu ra: Hồ sơ #8, bản nháp 27/11, bản cuối review 28/11. Người rà: Thái Quốc Hưng. Mốc rà 28/11, kiểm nộp 29/11.	Có đủ hồ sơ, đúng bản nộp, có người rà và truy được minh chứng.	Có ID ca, kỳ vọng, nguồn, commit, kết quả từng ...**
+
+🟢 **	S6-WBS67	Chốt #9 Test Report và Bug Report	Hoàn thiện hồ sơ	Tổng hợp theo nội dung/nguồn và mức lỗi. Ghi chủ lỗi, hạn bản sửa và người retest. Lập khung báo cáo trước khi chạy; cập nhật từ kết quả test, bug và retest. Đầu ra: Hồ sơ #9, bản nháp 27/11, bản cuối review 28/11. Người rà: Trần Diệu Huyền. Mốc rà 28/11, kiểm nộp 29/11.	Có đủ hồ sơ, đúng bản nộp, có người rà và truy được minh chứng.	Phân biệt đạt/chưa đạt/bị chặn/chưa chạy; có kết quả trên commit chốt và lỗi còn mở.	Phân công v2 · HS-...**
+
+🟢 **	S6-WBS68	Chốt #10 Biên bản họp và minh chứng teamwork	Hoàn thiện hồ sơ	Tập hợp quyết định, người tham gia, phân công và minh chứng phối hợp. Đầu ra: Hồ sơ #10, bản nháp 27/11, bản cuối review 28/11. Người rà: Hồ Phạm Đăng Nhân. Mốc rà 28/11, kiểm nộp 29/11.	Có đủ hồ sơ, đúng bản nộp, có người rà và truy được minh chứng.	Dùng minh chứng thật và đúng thời điểm, không tạo lại sự kiện chưa xảy ra.	Phân công v2 · HS-10	Cao	Đã hoàn thành	S6-G12	FinMind	6	0.5	6	Nguyễn Minh Quân	Wed Nov 25 2026 07:00:0...**
+
+🟢 **	S6-WBS69	Chốt #11 Code Standards và chuẩn đã áp dụng	Hoàn thiện hồ sơ	Mô tả chuẩn thực tế về code, test, API/contract, dữ liệu, bí mật và Git. Đầu ra: Hồ sơ #11, bản nháp 27/11, bản cuối review 28/11. Người rà: Đinh Huỳnh Vũ. Mốc rà 28/11, kiểm nộp 29/11.	Có đủ hồ sơ, đúng bản nộp, có người rà và truy được minh chứng.	Có dẫn chứng trong repository; không liệt kê chuẩn chưa áp dụng như đã đạt.	Phân công v2 · HS-11	Cao	Đã hoàn thành	S6-G12	FinMind	6	0.75	6	Hồ Phạm Đăng Nhân	Wed Nov 25 2026 07:00:...**
+
+🟢 **	S6-WBS70	Chốt #12 Reflection và 360 Peer Evaluation	Hoàn thiện hồ sơ	Thu phần đánh giá do từng thành viên tự viết; kiểm đủ mẫu và người nộp. Đầu ra: Hồ sơ #12, bản nháp 27/11, bản cuối review 28/11. Người rà: Hồ Phạm Đăng Nhân. Mốc rà 28/11, kiểm nộp 29/11.	Có đủ hồ sơ, đúng bản nộp, có người rà và truy được minh chứng.	Đủ phần cá nhân theo mẫu. Mỗi người tự xác nhận nội dung; không viết hộ đánh giá để giả hoàn tất.	Phân công v2 · HS-12	Cao	Đã hoàn thành	S6-G12	FinMind	6	0.5	6	Nguyễn Minh Quân	...**
+
+🟢 **	S6-WBS71	Chốt #13 Technical Report dạng báo cáo khoa học	Hoàn thiện hồ sơ	Ghép bài báo kỹ thuật từ phần của từng chủ module: vấn đề, phương pháp, đánh giá, giới hạn và nguồn tham khảo. Đầu ra: Hồ sơ #13, bản nháp 27/11, bản cuối review 28/11. Người rà: Nguyễn Minh Quân. Mốc rà 28/11, kiểm nộp 29/11.	Có đủ hồ sơ, đúng bản nộp, có người rà và truy được minh chứng.	Kết quả/số liệu có minh chứng. Định dạng theo yêu cầu giảng viên; không gộp nhầm với gói #1.	Phân công v2 · HS-13	Cao	Đã hoàn thành	S6...**
+
+🟢 **	S6-WBS72	Chốt #14 Source Code	Hoàn thiện hồ sơ	Chốt branch/commit/tag, hướng dẫn chạy, phụ thuộc và cấu hình mẫu. Đầu ra: Hồ sơ #14, bản nháp 27/11, bản cuối review 28/11. Người rà: Đinh Huỳnh Vũ. Mốc rà 28/11, kiểm nộp 29/11.	Có đủ hồ sơ, đúng bản nộp, có người rà và truy được minh chứng.	Clone/cài/build được trong điều kiện đã ghi; không kèm mật khẩu/key hoặc dữ liệu riêng.	Phân công v2 · HS-14	Cao	Đã hoàn thành	S6-G12	FinMind	6	0.5	7	Hồ Phạm Đăng Nhân	Wed Nov 25 2026 07:00:00 GMT+0700 (Indoc...**
+
+🟢 **	S6-WBS73	Chốt #15 Tài liệu và slides sau chỉnh sửa	Hoàn thiện hồ sơ	Tổng hợp góp ý, cập nhật slides và kịch bản demo; đối chiếu số liệu với báo cáo cuối. Đầu ra: Hồ sơ #15, bản nháp 27/11, bản cuối review 28/11. Người rà: Hồ Phạm Đăng Nhân. Mốc rà 28/11, kiểm nộp 29/11.	Có đủ hồ sơ, đúng bản nộp, có người rà và truy được minh chứng.	Nội dung/ảnh cùng bản nộp; link mở được và quyền truy cập đúng.	Phân công v2 · HS-15	Cao	Đã hoàn thành	S6-G12	FinMind	6	1.5	7	Nguyễn Minh Quân	Wed Nov 25 2026 07:00...**
+
+🟢 **	S6-WBS74	Sửa lỗi chặn nộp trong module — Vũ	Sửa lỗi và hồi quy	Chỉ nhận lỗi có bước tái hiện. Ghi mã bug, hạn bản sửa, commit và người retest vào Bug\_report. Báo lại nếu vượt quỹ giờ. Đầu ra: Bản sửa có commit và mã bug.	Lỗi chặn nộp có chủ sửa, hạn, commit và người retest độc lập.	Không tự ghi đóng lỗi. Người kiểm thử độc lập kiểm tra lại; chưa sửa xong ghi lỗi còn mở.	Phân công v2 · FIX-1	Cao	Đã hoàn thành	S6-G13	FinMind	6	2	5	Đinh Huỳnh Vũ	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	F...**
+
+🟢 **	S6-WBS75	Retest và hồi quy sau sửa — Vũ	Sửa lỗi và hồi quy	Chạy ngay khi có bản sửa; dành 27–28/11 cho ca lỗi và luồng liên quan. Ghi kết quả trên commit mới, đối chiếu nội dung và bằng chứng. Đầu ra: Kết quả retest, hồi quy và ca chưa chạy.	Lỗi chặn nộp có chủ sửa, hạn, commit và người retest độc lập.	Có người retest khác người sửa. Lỗi chặn nộp còn mở được trình nhóm quyết định, không tự đánh đạt.	Phân công v2 · RET-1	Cao	Đã hoàn thành	S6-G13	FinMind	6	1.25	4	Đinh Huỳnh Vũ	Fri Nov 27 2026 07:...**
+
+🟢 **	S6-WBS76	Sửa lỗi chặn nộp trong module — Huyền	Sửa lỗi và hồi quy	Chỉ nhận lỗi có bước tái hiện. Ghi mã bug, hạn bản sửa, commit và người retest vào Bug\_report. Báo lại nếu vượt quỹ giờ. Đầu ra: Bản sửa có commit và mã bug.	Lỗi chặn nộp có chủ sửa, hạn, commit và người retest độc lập.	Không tự ghi đóng lỗi. Người kiểm thử độc lập kiểm tra lại; chưa sửa xong ghi lỗi còn mở.	Phân công v2 · FIX-2	Cao	Đã hoàn thành	S6-G13	FinMind	6	2	7	Trần Diệu Huyền	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Ti...**
+
+🟢 **	S6-WBS77	Retest và hồi quy sau sửa — Huyền	Sửa lỗi và hồi quy	Chạy ngay khi có bản sửa; dành 27–28/11 cho ca lỗi và luồng liên quan. Ghi kết quả trên commit mới, đối chiếu nội dung và bằng chứng. Đầu ra: Kết quả retest, hồi quy và ca chưa chạy.	Lỗi chặn nộp có chủ sửa, hạn, commit và người retest độc lập.	Có người retest khác người sửa. Lỗi chặn nộp còn mở được trình nhóm quyết định, không tự đánh đạt.	Phân công v2 · RET-2	Cao	Đã hoàn thành	S6-G13	FinMind	6	1.25	6	Trần Diệu Huyền	Fri Nov 27 202...**
+
+🟢 **	S6-WBS78	Sửa lỗi chặn nộp trong module — Hưng	Sửa lỗi và hồi quy	Chỉ nhận lỗi có bước tái hiện. Ghi mã bug, hạn bản sửa, commit và người retest vào Bug\_report. Báo lại nếu vượt quỹ giờ. Đầu ra: Bản sửa có commit và mã bug.	Lỗi chặn nộp có chủ sửa, hạn, commit và người retest độc lập.	Không tự ghi đóng lỗi. Người kiểm thử độc lập kiểm tra lại; chưa sửa xong ghi lỗi còn mở.	Phân công v2 · FIX-3	Cao	Đã hoàn thành	S6-G13	FinMind	6	1.5	7	Thái Quốc Hưng	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Ti...**
+
+🟢 **	S6-WBS79	Retest và hồi quy sau sửa — Hưng	Sửa lỗi và hồi quy	Chạy ngay khi có bản sửa; dành 27–28/11 cho ca lỗi và luồng liên quan. Ghi kết quả trên commit mới, đối chiếu nội dung và bằng chứng. Đầu ra: Kết quả retest, hồi quy và ca chưa chạy.	Lỗi chặn nộp có chủ sửa, hạn, commit và người retest độc lập.	Có người retest khác người sửa. Lỗi chặn nộp còn mở được trình nhóm quyết định, không tự đánh đạt.	Phân công v2 · RET-3	Cao	Đã hoàn thành	S6-G13	FinMind	6	1	5	Thái Quốc Hưng	Fri Nov 27 2026 07:...**
+
+🟢 **	S6-WBS80	Sửa lỗi chặn nộp trong module — Nhân	Sửa lỗi và hồi quy	Chỉ nhận lỗi có bước tái hiện. Ghi mã bug, hạn bản sửa, commit và người retest vào Bug\_report. Báo lại nếu vượt quỹ giờ. Đầu ra: Bản sửa có commit và mã bug.	Lỗi chặn nộp có chủ sửa, hạn, commit và người retest độc lập.	Không tự ghi đóng lỗi. Người kiểm thử độc lập kiểm tra lại; chưa sửa xong ghi lỗi còn mở.	Phân công v2 · FIX-4	Cao	Đã hoàn thành	S6-G13	FinMind	6	2	7	Hồ Phạm Đăng Nhân	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina T...**
+
+🟢 **	S6-WBS81	Retest và hồi quy sau sửa — Nhân	Sửa lỗi và hồi quy	Chạy ngay khi có bản sửa; dành 27–28/11 cho ca lỗi và luồng liên quan. Ghi kết quả trên commit mới, đối chiếu nội dung và bằng chứng. Đầu ra: Kết quả retest, hồi quy và ca chưa chạy.	Lỗi chặn nộp có chủ sửa, hạn, commit và người retest độc lập.	Có người retest khác người sửa. Lỗi chặn nộp còn mở được trình nhóm quyết định, không tự đánh đạt.	Phân công v2 · RET-4	Cao	Đã hoàn thành	S6-G13	FinMind	6	1.25	5	Hồ Phạm Đăng Nhân	Fri Nov 27 20...**
+
+🟢 **	S6-WBS82	Sửa lỗi chặn nộp trong module — Quân	Sửa lỗi và hồi quy	Chỉ nhận lỗi có bước tái hiện. Ghi mã bug, hạn bản sửa, commit và người retest vào Bug\_report. Báo lại nếu vượt quỹ giờ. Đầu ra: Bản sửa có commit và mã bug.	Lỗi chặn nộp có chủ sửa, hạn, commit và người retest độc lập.	Không tự ghi đóng lỗi. Người kiểm thử độc lập kiểm tra lại; chưa sửa xong ghi lỗi còn mở.	Phân công v2 · FIX-5	Cao	Đã hoàn thành	S6-G13	FinMind	6	2	7	Nguyễn Minh Quân	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Ti...**
+
+🟢 **	S6-WBS83	Retest và hồi quy sau sửa — Quân	Sửa lỗi và hồi quy	Chạy ngay khi có bản sửa; dành 27–28/11 cho ca lỗi và luồng liên quan. Ghi kết quả trên commit mới, đối chiếu nội dung và bằng chứng. Đầu ra: Kết quả retest, hồi quy và ca chưa chạy.	Lỗi chặn nộp có chủ sửa, hạn, commit và người retest độc lập.	Có người retest khác người sửa. Lỗi chặn nộp còn mở được trình nhóm quyết định, không tự đánh đạt.	Phân công v2 · RET-5	Cao	Đã hoàn thành	S6-G13	FinMind	6	1.5	5	Nguyễn Minh Quân	Fri Nov 27 2026...**
+
+🟢 **	S6-WBS84	Nghiệm thu tích hợp NEWS và BCTN	Kiểm thử chức năng và tích hợp	Nhân, Vũ, Hưng, Huyền; Quân ghi nhận UI Chạy một nguồn NEWS và một PDF/BCTN từ đầu vào đến duyệt, lưu, graph/vector và Chat. Đối chiếu ID, locator, review, corpus và citation ở từng bước. Phân bổ giờ: Vũ 0,75h, Huyền 0,75h, Hưng 0,75h, Nhân 0,75h, Quân 0,5h. Đầu ra: Hai biên bản luồng thật và receipt/trace.	Có kết quả theo từng ca, commit, nguồn và minh chứng luồng thực.	Nguồn chưa duyệt không thành kết luận chính thức. NE...**
+
+🟢 **	S6-WBS85	Phân loại lỗi vượt ranh giới module	Sửa lỗi và hồi quy	Chỉ người phát hiện và chủ module liên quan. Mỗi bug chặn nộp phải có chủ sửa, hạn có bản sửa, người retest, hạn retest và commit. Dùng Bug\_report; bản sửa ưu tiên có trong 26–27/11. Phân bổ giờ: Vũ 0,25h, Huyền 0,25h, Hưng 0,25h, Nhân 0,25h, Quân 0,25h. Vũ điều phối phân loại. Mỗi lỗi do chủ module tương ứng sửa. Đầu ra: Danh sách lỗi có một người nhận chính.	Lỗi chặn nộp có chủ sửa, hạn, commit và người retest độc lập.	Không giao...**
+
+🟢 **	S6-WBS86	Kiểm tra lại sau sửa và giữ riêng ca nghiệm thu	Sửa lỗi và hồi quy	Người sửa và người kiểm thử độc lập. Chạy retest ngay khi có bản sửa; giữ thời gian 27–28/11 cho hồi quy. Quỹ giờ đã tính trong các task RET, không tính lại tại đây. Phân bổ giờ: Vũ 0h, Huyền 0h, Hưng 0h, Nhân 0h, Quân 0h. Đầu ra: Kết quả trước/sau và lỗi còn mở.	Lỗi chặn nộp có chủ sửa, hạn, commit và người retest độc lập.	Không chấm đạt chỉ vì có câu trả lời. Ca đã xem để sửa không được tính là đề giữ riêng.	Phân công...**
+
+🟢 **	S6-WBS87	Rà gói nộp và xác nhận gửi	Rà gói nộp và xác nhận gửi	Cả 5 người kiểm đủ 15 mục, mở thử file/link và quyền truy cập. Việc soạn/ghép hồ sơ đã giao từ 25/11 và chốt bản review 28/11. Phân bổ giờ: Vũ 0,5h, Huyền 0,5h, Hưng 0,5h, Nhân 0,5h, Quân 0,5h. Đầu ra: Checklist nộp, link truy cập và xác nhận gửi.	Đủ 15 mục bắt buộc, mở được file và có minh chứng đã gửi.	Không còn file thiếu/link hỏng/quyền sai. Ghi rõ ngoại lệ được nhóm chấp nhận và minh chứng nộp.	Phân công v2 · CH-06	Cao	Đã hoàn ...**
+
+🟢 **								5	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Đã hoàn thành	120	220	36 task chi tiết; lịch và phân công đề xuất.**
+
+🟢 **								6	Mon Nov 23 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Dec 06 2026 07:00:00 GMT+0700 (Indochina Time)	Đã hoàn thành	62.25	310	36 task chi tiết; lịch và phân công đề xuất.**
+
+🟢 **	Số task	40	Giờ dự kiến	120	Tổng giờ thực tế đã ghi	220																							**
+
+🟢 **	Sprint 5	S5-WBS01.1	S5-G01	1	Tái hiện lỗi hỏi chức vụ và BCTN	Đinh Huỳnh Vũ	Đã hoàn thành	3	5	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Chạy hai câu hỏi trên Web Chat, đối chiếu graph và BCTN trong DB, ghi trace từ router tới truy xuất.	Có hai câu mẫu, dữ liệu đối chiếu và bước chọn sai nguồn hoặc chặn tìm kiếm.	Dữ liệu Sprint 4		3	2												**
+
+🟢 **	Sprint 5	S5-WBS02.1	S5-G01	1	Tìm điều kiện chặn câu hỏi BCTN	Đinh Huỳnh Vũ	Đã hoàn thành	2	4	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Theo dõi luồng từ nhận câu hỏi đến bộ lọc tài liệu, chỉ ra điều kiện chặn.	Tái hiện bằng một BCTN có trong DB và xác định đúng bước chặn.	S5-WBS01.1			2	2											**
+
+🟢 **	Sprint 5	S5-WBS05.2	S5-G03	1	Nối nhánh GRAPH với Neo4j qua adapter hiện có	Đinh Huỳnh Vũ	Đã hoàn thành	3	6	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Dùng graph adapter để lấy quan hệ đã duyệt, chức vụ và nguồn tương ứng.	Câu hỏi chức vụ trả đúng người, chức vụ và bằng chứng.	S5-WBS05.1, graph có dữ liệu đã duyệt				2	4										**
+
+🟢 **	Sprint 5	S5-WBS02.3	S5-G01	1	Kiểm thử truy xuất BCTN bằng dữ liệu thật	Đinh Huỳnh Vũ	Đã hoàn thành	2	7	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Thử BCTN có nguồn, sai kỳ, thiếu tài liệu và không có quyền.	Ca có quyền lấy đúng đoạn. Các ca còn lại phản hồi đúng tình trạng.	S5-WBS02.2						3	2	2							**
+
+🟢 **	Sprint 5	S5-WBS14	S5-G09	2	Hoàn thiện trang Admin quản lý quyền truy cập	Đinh Huỳnh Vũ	Đã hoàn thành	4	7	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Bổ sung màn hình danh sách người dùng và vai trò. Nối chức năng cập nhật quyền bằng API hiện có, hiển thị lỗi và yêu cầu xác nhận trước khi đổi quyền.	Admin xem và cập nhật được vai trò hợp lệ. Tài khoản thường bị chặn cả ở UI lẫn API. Có ca kiểm thử quyền và lỗi cập nhật.	Luồng đăng nhập và...**
+
+🟢 **	Sprint 5	S5-WBS15	S5-G09	2	Hoàn thiện danh sách theo dõi doanh nghiệp (Watchlist)	Đinh Huỳnh Vũ	Đã hoàn thành	4	6	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Cho người dùng thêm hoặc bỏ doanh nghiệp theo mã, xem giá và biến động gần nhất, kỳ BCTC mới nhất và nhận định xu hướng khi có dữ liệu. Gắn liên kết mở chi tiết doanh nghiệp.	Thêm và bỏ mã được, danh sách giữ đúng theo tài khoản sau khi tải lại. Giá, kỳ BCTC và xu hướng khớp mã. Có ...**
+
+🟢 **	Sprint 5	S5-WBS04.3	S5-G02	1	Tạo và Chạy bộ câu kiểm thử router	Huyền	Đã hoàn thành	3	5	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Chạy bộ test riêng và ghi nhãn, điểm, lý do và nhánh.	Có bảng kỳ vọng và thực tế, gồm câu chức vụ, kết hợp và thiếu dữ kiện. Có bộ kiểm thử bao phủ 90% coverage, và phải đạt từ 90% tỷ lệ thành công thì mới được pass  .	S5-WBS04.2, S5-WBS03.2			2	3											**
+
+🟢 **	Sprint 5	S5-WBS05.3	S5-G03	1	Kiểm thử graph thật, graph rỗng và lỗi kết nối	Huyền	Đã hoàn thành	2	4	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Chạy ca có dữ liệu, không có quan hệ và lỗi Neo4j trên luồng Web Chat.	Trace xác nhận gọi graph thật. Chat phân biệt rỗng và lỗi truy xuất.	S5-WBS05.2					4										**
+
+🟢 **	Sprint 5	S5-WBS07.1	S5-G05	1	Chốt điều kiện fallback và JSON phân loại	Huyền	Đã hoàn thành	2	4	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Quy định điểm thấp, hai nhóm sát nhau hoặc lỗi phân loại. Chốt nhãn cho phép và ngữ cảnh tối thiểu gửi đi.	Có contract phân loại và quy tắc kiểm tra kết quả.	S5-WBS03.1, S5-WBS04.2						4									**
+
+🟢 **	Sprint 5	S5-WBS07.3	S5-G05	1	Kiểm thử fallback và trường hợp cả hai bước thất bại	Huyền	Đã hoàn thành	2	4	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Thử AI trả đúng, sai nhãn, timeout và câu rõ ý định.	Ca thất bại hỏi lại. Câu rõ ý định xử lý nội bộ.	S5-WBS07.2							2	2							**
+
+🟢 **	Sprint 5	S5-WBS04.2	S5-G02	1	Đặt ngưỡng tin cậy và quy tắc chọn nhánh	Huyền 	Đã hoàn thành	3	5	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Dùng điểm cao nhất, khoảng cách hai nhóm đầu và thông tin công ty/kỳ để chọn nhánh, hỏi lại hoặc báo cần fallback.	Có đầu ra VECTOR, GRAPH, BOTH, ASK\_CLARIFICATION hoặc tín hiệu fallback theo từng ca.	S5-WBS04.1		3	2												**
+
+🟢 **	Sprint 5	S5-WBS02.2	S5-G01	1	Chuẩn hóa loại tài liệu và bộ lọc BCTN	Nguyễn Minh Quân	Đã hoàn thành	5	7	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Ánh xạ BCTN, báo cáo thường niên và annual report về cùng loại. Truyền mã công ty và kỳ xuống tìm kiếm.	Ba cách gọi đi cùng bộ lọc và giữ đúng mã công ty, kỳ.	S5-WBS02.1		4	3												**
+
+🟢 **	Sprint 5	S5-WBS06.1	S5-G04	1	Dùng cơ chế refresh token chung cho request Chat	Nguyễn Minh Quân	Đã hoàn thành	3	5	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Nối request Chat vào luồng auth chung và thử lại có kiểm soát khi nhận 401.	Phiên hợp lệ tiếp tục dùng được sau refresh.	Có thể làm độc lập				3	2										**
+
+🟢 **	Sprint 5	S5-WBS06.2	S5-G04	1	Kiểm tra refresh thất bại và chống gửi trùng	Nguyễn Minh Quân	Đã hoàn thành	3	5	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Thử nhiều request 401, refresh hết hạn và gửi lại tin nhắn.	Không tạo hai tin. Khi refresh hết hạn, yêu cầu đăng nhập lại.	S5-WBS06.1					2	3									**
+
+🟢 **	Sprint 5	S5-WBS08.2	S5-G06	1	Lấy chỉ tiêu từ các kỳ BCTC 	Nguyễn Minh Quân	Đã hoàn thành	4	5	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Lấy doanh thu, lợi nhuận, dòng tiền nếu có. Ghi kỳ, đơn vị, ngày công bố nếu có và đoạn nguồn. 	Có số liệu theo kỳ cùng bằng chứng gốc.	Dữ liệu BCTC							3	2							**
+
+🟢 **	Sprint 5	S5-WBS01.2	S5-G01	1	Tái hiện lỗi hội thoại và hết hạn token	Nhân	Đã hoàn thành	2	3	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Chạy hội thoại nhiều lượt và gửi tin sau khi access token hết hạn.	Có hai ca tái hiện cùng kết quả thực tế và kỳ vọng.	Web Chat hiện có		3													**
+
+🟢 **	Sprint 5	S5-WBS03.1	S5-G02	1	Chốt nhãn ý định và ranh giới giữa các nhãn	Nhân	Đã hoàn thành	2	4	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Định nghĩa nhãn số liệu, BCTC/BCTN, News, chức vụ, quan hệ, xu hướng và kết hợp.	Có bảng nhãn và ví dụ phân biệt các ý định dễ nhầm.	—			4												**
+
+🟢 **	Sprint 5	S5-WBS03.2	S5-G02	1	Soạn cụm từ mẫu và bộ câu kiểm thử riêng	Nhân	Đã hoàn thành	4	6	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Viết mẫu có dấu, không dấu, viết tắt và cặp dễ nhầm. Tách câu kiểm thử khỏi thư viện dùng để đối chiếu.	Có bộ mẫu gắn nhãn và bộ test riêng, gồm hỏi chức vụ so với hỏi tin bổ nhiệm.	S5-WBS03.1				3	3										**
+
+🟢 **	Sprint 5	S5-WBS03.3	S5-G02	1	Vector hóa và lưu phiên bản thư viện	Nhân	Đã hoàn thành	2	4	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Tạo vector cho các câu mẫu và lưu nhãn, phiên bản thư viện và embedding.	Có dữ liệu vector và thông tin phiên bản để tái tạo.	S5-WBS03.2						4									**
+
+🟢 **	Sprint 5	S5-WBS04.1	S5-G02	1	Đối chiếu vector câu hỏi với thư viện	Nhân	Đã hoàn thành	3	5	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Dùng cùng mô hình embedding để tính độ tương đồng và lấy nhóm ý định gần nhất.	Trả được các nhóm gần nhất và điểm tương đồng.	S5-WBS03.3							3	2							**
+
+🟢 **	Sprint 5	S5-WBS09.1	S5-G07	2	Kế thừa công ty, kỳ và chủ đề giữa các lượt	Nhân	Đã hoàn thành	3	5	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Dùng phạm vi hội thoại hiện tại, ưu tiên công ty hoặc kỳ mới nếu người dùng thay đổi.	Câu nối tiếp giữ đúng phạm vi và chuyển phạm vi khi được yêu cầu.	S5-WBS05.1									3	2					**
+
+🟢 **	Sprint 5	S5-WBS09.2	S5-G07	2	Xử lý liệt kê và giới thiệu tổng quan	Nhân	Đã hoàn thành	3	4	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Liệt kê nội dung đang nói. Tổng quan đúng doanh nghiệp và truy xuất thêm khi cần.	Hai câu mẫu chạy đúng trong phiên nhiều lượt.	S5-WBS09.1										2	2				**
+
+🟢 **	Sprint 5	S5-WBS09.3	S5-G07	2	Xử lý tổng hợp nãy giờ	Nhân	Đã hoàn thành	3	4	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Tóm tắt nội dung phiên hiện tại và giữ các nguồn đã dẫn.	Không lẫn nội dung giữa các phiên, nguồn còn đối chiếu được.	S5-WBS09.1											1	3			**
+
+🟢 **	Sprint 5	S5-WBS13.2	S5-G09	2	Đánh giá router và fallback trên bộ câu riêng	Nhân	Đã hoàn thành	3	4	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Đo tỷ lệ chọn đúng nhánh, câu hay nhầm, số lần fallback và thời gian phản hồi.	Có kết quả trên cùng bộ câu để đối chiếu.	S5-WBS04.3, S5-WBS07.3														1	3**
+
+🟢 **	Sprint 5	S5-WBS07.2	S5-G05	1	Nối AI bên thứ ba vào bước phân loại	Thái Quốc Hưng	Đã hoàn thành	3	5	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Gọi AI khi cần, giới hạn thời gian, xác thực nhãn và chuyển kết quả về router FinMind. Chuẩn bị bằng phản hồi mẫu.	Nhãn hợp lệ tiếp tục truy xuất trong FinMind. Trace ghi lần gọi.	S5-WBS07.1		3	2												**
+
+🟢 **	Sprint 5	S5-WBS08.1	S5-G06	1	Chuẩn bị chuỗi giá theo mã doanh nghiệp	Thái Quốc Hưng	Đã hoàn thành	3	5	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Chốt khoảng giá, lấy ngày đầu/cuối, số phiên và nguồn theo mã.	Có chuỗi giá mẫu và mức biến động truy được nguồn.	Dữ liệu giá hiện có			2	3											**
+
+🟢 **	Sprint 5	S5-WBS08.3	S5-G06	1	Chuẩn hóa đầu vào cho mô hình xu hướng	Thái Quốc Hưng	Đã hoàn thành	3	6	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Ghép mã, chuẩn hóa đơn vị và chọn kỳ so sánh tương đương. Đánh dấu thiếu dữ liệu.	Có đầu vào theo doanh nghiệp, kỳ, đơn vị và trạng thái đủ dữ liệu.	S5-WBS08.1, S5-WBS08.2							3	3							**
+
+🟢 **	Sprint 5	S5-WBS10.1	S5-G06	2	Tính nhóm tín hiệu giá	Thái Quốc Hưng	Đã hoàn thành	3	5	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Tính biến động theo khoảng đã chốt và đánh dấu thiếu phiên hoặc thiếu giá.	Có tín hiệu giá và dữ liệu dùng để tính.	S5-WBS08.1, S5-WBS08.3									3	2					**
+
+🟢 **	Sprint 5	S5-WBS11.1	S5-G06	2	Nối ý định xu hướng với mô hình nhận định	Thái Quốc Hưng	Đã hoàn thành	3	4	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Khi nhận diện câu hỏi xu hướng, gọi mô hình với đúng mã và phạm vi. Chuẩn bị bằng kết quả mẫu trước.	Trace xác nhận Chat gọi mô hình đúng đầu vào.	S5-WBS04.2, S5-WBS05.1, S5-WBS10.3 để nghiệm thu thật												4			**
+
+🟢 **	Sprint 5	S5-WBS11.2	S5-G06	2	Hiển thị nhận định xu hướng trong Chat	Thái Quốc Hưng	Đã hoàn thành	4	5	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Tách diễn biến giá và tình hình tài chính, ghi kỳ, chỉ tiêu, nguồn và phần còn thiếu.	Chat đưa nhận định đúng công ty, kỳ và có nguồn kiểm tra được.	S5-WBS11.1, S5-WBS10.3													3	2	**
+
+🟢 **	Sprint 5	S5-WBS12.1	S5-G08	2	Định dạng câu trả lời theo yêu cầu	Thái Quốc Hưng	Đã hoàn thành	3	4	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Dùng danh sách cho liệt kê, bảng cho so sánh và tóm tắt cho tổng quan.	Câu trả lời có đúng cấu trúc người dùng yêu cầu.	S5-WBS09.2, S5-WBS09.3 cho ca nối tiếp														1	3**
+
+🟢 **	Sprint 5	S5-WBS10.2	S5-G06	2	Tính nhóm tín hiệu tài chính	Đinh Huỳnh Vũ	Đã hoàn thành	4	6	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Tính thay đổi doanh thu, lợi nhuận và dòng tiền khi có kỳ tương đương.	Có tín hiệu từng chỉ tiêu và nguồn tương ứng.	S5-WBS08.2, S5-WBS08.3											3	3			**
+
+🟢 **	Sprint 5	S5-WBS10.3	S5-G06	2	Gộp tín hiệu và trả nhãn xu hướng	Thái Quốc Hưng	Đã hoàn thành	3	5	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Dùng quy tắc chấm điểm giải thích được để gộp tín hiệu giá và tài chính.	Trả đi lên, đi xuống, trái chiều hoặc chưa đủ dữ liệu. Ca trái chiều thể hiện hai tín hiệu riêng.	S5-WBS10.1, S5-WBS10.2										2	3				**
+
+🟢 **	Sprint 5	S5-WBS10.4	S5-G06	2	Kiểm thử quy tắc chấm điểm	Đinh Huỳnh Vũ	Đã hoàn thành	2	4	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Thử cùng tăng, cùng giảm, trái chiều và thiếu kỳ.	Mỗi nhãn giải thích được bằng số liệu đầu vào.	S5-WBS10.3														1	3**
+
+🟢 **	Sprint 5	S5-WBS12.2	S5-G08	2	Ghép bằng chứng graph và tài liệu cho BOTH	Nhân	Đã hoàn thành	4	5	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Ghép kết quả theo đúng mã công ty và kỳ, gắn citation sát nhận định.	Cả hai loại bằng chứng được dùng đúng phạm vi và nguồn.	S5-WBS05.2, nhánh Vector hiện có													3	2	**
+
+🟢 **	Sprint 5	S5-WBS12.3	S5-G08	2	Xử lý kết quả rỗng, thiếu nguồn và lỗi một nhánh	Huyền 	Đã hoàn thành	3	10	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Chỉ trình bày phần có căn cứ, ghi rõ phần còn thiếu và thử ca fallback thất bại.	Câu trả lời phân biệt rỗng, thiếu bằng chứng và lỗi nhánh.	S5-WBS07.3, S5-WBS12.1, S5-WBS12.2									3	4	3				**
+
+🟢 **	Sprint 5	S5-WBS13.1	S5-G09	2	Chạy hồi quy bốn lỗi Sprint 4 trên Web Chat	Huyền 	Đã hoàn thành	4	11	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Chạy lại ca chức vụ, BCTN, ngữ cảnh và token hết hạn.	Có kết quả pass/fail và trace cho đủ bốn lỗi.	S5-WBS02.3, S5-WBS05.3, S5-WBS06.2, S5-WBS09.2, S5-WBS09.3												3	3	3	2**
+
+🟢 **	Sprint 5	S5-WBS13.3	S5-G09	2	Đối chiếu nhận định xu hướng và citation	Nguyễn Minh Quân	Đã hoàn thành	3	10	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Đối chiếu giá và BCTC gốc cho ca đủ dữ liệu, trái chiều và thiếu dữ liệu.	Số liệu, kỳ, nhãn và citation khớp nguồn ở các ca thử.	S5-WBS10.4, S5-WBS11.2, S5-WBS12.2									3	3	4				**
+
+🟢 **	Sprint 5	S5-WBS13.4	S5-G09	2	Chuẩn bị kịch bản demo và tổng hợp lỗi còn lại	Nguyễn Minh Quân	Đã hoàn thành	2	11	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Tập hợp câu hỏi demo, kỳ vọng, kết quả thực tế, trace và lỗi còn mở.	Có kịch bản demo toàn luồng và danh sách lỗi còn mở.	S5-WBS13.1, S5-WBS13.2, S5-WBS13.3												3	3	3	2**
+
+🟢 **					Tổng giờ theo task			120	220																				**
+
+🟢 **					Giờ đã ghi theo ngày				220							16	19	16	18	17	13	11	16	18	16	17	15	15	13**
+
+🟢 **					Chênh kế hoạch task − kế hoạch ngày: -30 h. 																								**
+
+🟢 **Đường theo ngày gồm 40 task ước tính (40 theo nhật ký giờ, 0 theo deadline).												**
+
+🟢 **Giờ thực tế	220	Bắt đầu	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Kết thúc	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Done sau sprint	0					**
+
+🟢 **										S5-WBS02.3	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S5-WBS14	Tue Nov 17 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S5-WBS15	Sat Nov 21 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S5-WBS04.3	Wed Nov 11 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S5-WBS05.3	Thu Nov 12 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S5-WBS07.1	Fri Nov 13 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S5-WBS07.3	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S5-WBS04.2	Tue Nov 10 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S5-WBS02.2	Tue Nov 10 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S5-WBS06.1	Thu Nov 12 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S5-WBS06.2	Fri Nov 13 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S5-WBS08.2	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **Ưu tiên ngày thực tế ở cột P, rồi ngày cuối có ghi giờ, rồi deadline. Xem nguồn từng task ở cột K–M. Hàng Hiện tại lấy trạng thái từ backlog.										S5-WBS03.2	Thu Nov 12 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **Ngày	Phạm vi (task)	Done theo ngày\*	Done lũy kế\*	Task còn lại\*	Còn lại theo kế hoạch	Giờ thực tế/ngày	Giờ thực tế lũy kế	Done theo kế hoạch		S5-WBS03.3	Fri Nov 13 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **Sun Nov 08 2026 07:00:00 GMT+0700 (Indochina Time)	40		0	40	40			0		S5-WBS04.1	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	40	1	1	39	37.14	16	16	2.86		S5-WBS09.1	Tue Nov 17 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **Tue Nov 10 2026 07:00:00 GMT+0700 (Indochina Time)	40	5	6	34	34.29	19	35	5.71		S5-WBS09.2	Wed Nov 18 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **Wed Nov 11 2026 07:00:00 GMT+0700 (Indochina Time)	40	3	9	31	31.43	16	51	8.57		S5-WBS09.3	Thu Nov 19 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **Thu Nov 12 2026 07:00:00 GMT+0700 (Indochina Time)	40	4	13	27	28.57	18	69	11.43		S5-WBS13.2	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **Fri Nov 13 2026 07:00:00 GMT+0700 (Indochina Time)	40	4	17	23	25.71	17	86	14.29		S5-WBS05.1	Fri Nov 13 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **Sat Nov 14 2026 07:00:00 GMT+0700 (Indochina Time)	40	0	17	23	22.86	13	99	17.14		S5-WBS07.2	Tue Nov 10 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	40	5	22	18	20	11	110	20		S5-WBS08.1	Wed Nov 11 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	40	0	22	18	17.14	16	126	22.86		S5-WBS08.3	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **Tue Nov 17 2026 07:00:00 GMT+0700 (Indochina Time)	40	3	25	15	14.29	18	144	25.71		S5-WBS05.2	Thu Nov 12 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **Wed Nov 18 2026 07:00:00 GMT+0700 (Indochina Time)	40	4	29	11	11.43	16	160	28.57		S5-WBS10.1	Tue Nov 17 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **Thu Nov 19 2026 07:00:00 GMT+0700 (Indochina Time)	40	3	32	8	8.57	17	177	31.43		S5-WBS11.1	Thu Nov 19 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **Fri Nov 20 2026 07:00:00 GMT+0700 (Indochina Time)	40	0	32	8	5.71	15	192	34.29		S5-WBS11.2	Sat Nov 21 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **Sat Nov 21 2026 07:00:00 GMT+0700 (Indochina Time)	40	3	35	5	2.86	15	207	37.14		S5-WBS12.1	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	40	5	40	0	0	13	220	40		S5-WBS10.2	Thu Nov 19 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **Hiện tại	40		40	0						S5-WBS10.3	Wed Nov 18 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S5-WBS10.4	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S5-WBS12.2	Sat Nov 21 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S5-WBS12.3	Wed Nov 18 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S5-WBS13.1	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S5-WBS13.4	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **	Số task	51	Giờ dự kiến	62.25	Tổng giờ thực tế đã ghi	310																							**
+
+🟢 **	Sprint 6	S6-WBS37	S6-G10	1	Chốt môi trường kiểm thử	Đinh Huỳnh Vũ	Đã hoàn thành	2.5	4	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Cả 5 người Ghi nhánh/commit, corpus/index/graph version, cấu hình model/budget và các dịch vụ cần chạy. Chốt một bản để cả nhóm kiểm tra. Phân bổ giờ: Vũ 0,5h, Huyền 0,5h, Hưng 0,5h, Nhân 0,5h, Quân 0,5h. Đầu ra: Biên bản môi trường và danh sách người xác nhận.	Cùng phiên code và dữ liệu; thay đổi giữa đợt phả...**
+
+🟢 **	Sprint 6	S6-WBS38	S6-G10	1	Thống nhất đề và cách chấm	Đinh Huỳnh Vũ	Đã hoàn thành	2.5	4	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Cả 5 người Cùng chấm thử 10 ca đại diện. Mỗi người phụ trách chuẩn bị ít nhất 10 câu mới trong phạm vi mình, ghi đáp án và bằng chứng trước khi hỏi Chat; ưu tiên chạy lại lỗi còn mở. Phân bổ giờ: Vũ 0,5h, Huyền 0,5h, Hưng 0,5h, Nhân 0,5h, Quân 0,5h. Huyền xác nhận bộ 80 ca final, danh sách ca cũ/mới, người c...**
+
+🟢 **	Sprint 6	S6-WBS39	S6-G11	1	Kiểm thử quan hệ chức vụ và quyền Admin	Đinh Huỳnh Vũ	Đã hoàn thành	1	5	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	Đối chiếu người, công ty, chức danh và nguồn. Phân biệt bổ nhiệm/xin từ nhiệm/miễn nhiệm, năm báo cáo/ngày hiệu lực. Bổ sung kiểm Admin đúng và sai quyền. Đầu ra: Excel ca chức vụ kèm đoạn trích và locator.	Tên, quan hệ và thời điểm đúng nguồn. Không suy chức vụ hiện tại từ tài liệu lịch sử. Ca AD...**
+
+🟢 **	Sprint 6	S6-WBS40	S6-G11	1	Kiểm thử metadata và quyền database	Đinh Huỳnh Vũ	Đã hoàn thành	1	6	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Kiểm tra extraction, document, chunk/locator, graph version, review và quarantine. Dùng tài khoản runtime kiểm tra quyền đọc/ghi; kiểm tra nạp lại không tạo trùng. Đầu ra: Biên bản truy vấn, kiểm tra quyền và chống trùng.	Truy ngược đủ nguồn; PENDING/REJECTED không thành quan hệ chính thức; quyền đúng...**
+
+🟢 **	Sprint 6	S6-WBS41	S6-G11	1	Kiểm thử nhánh Vector của Router	Đinh Huỳnh Vũ	Đã hoàn thành	1	5	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Test VECTOR độc lập, phạm vi công ty/kỳ/nguồn/corpus, bằng chứng và citation. Kiểm tra rỗng, timeout, lỗi adapter và fallback giữ đúng câu hỏi. Đầu ra: Kết quả test adapter và lỗi tích hợp.	Giữ đúng phạm vi và nguồn. Không gọi graph ngoài nhu cầu. Rỗng, lỗi và timeout được phân biệt.	S6-WBS37 (CH-01), S6...**
+
+🟢 **	Sprint 6	S6-WBS42	S6-G12	1	Hoàn thiện tài liệu 3 task	Đinh Huỳnh Vũ	Đã hoàn thành	0.5	4	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Cập nhật ERD/schema mapping, trạng thái duyệt, quyền truy cập, graph/corpus version và adapter Vector. Đối chiếu tài liệu với code và database thực tế. Đầu ra: Thiết kế database, ảnh ERD và hướng dẫn bàn giao.	Có bảng/field, khóa và liên kết nguồn đúng hiện trạng; có lệnh chạy, minh chứng test và giới hạn cò...**
+
+🟢 **	Sprint 6	S6-WBS43	S6-G11	1	Kiểm thử chọn tuyến truy xuất	Trần Diệu Huyền	Đã hoàn thành	1	8	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	Test câu đầy đủ thuộc NEWS, BCTN, BCTC và graph; tên viết tắt, cách nói tự nhiên và câu chưa nhận ra chỉ tiêu. Đầu ra: Excel kết quả chọn tuyến và trace.	Không mặc định mọi câu chưa hiểu sang bốn chỉ tiêu BCTC; chọn tuyến có lý do và giữ đúng công ty/nguồn.	S6-WBS37 (CH-01), S6-WBS38 (CH-02)		4	4									...**
+
+🟢 **	Sprint 6	S6-WBS44	S6-G11	1	Kiểm thử ngữ cảnh hội thoại	Trần Diệu Huyền	Đã hoàn thành	1.25	8	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Test hỏi tiếp cùng chủ đề, đổi mã, đổi nguồn, đổi kỳ và câu đầy đủ không liên quan. Kiểm tra “công ty đó”, “còn VCB”, “chi tiết hơn” và “tổng hợp lại”. Đầu ra: Chuỗi hội thoại có đầu vào và kết quả từng lượt.	Chỉ kế thừa thông tin phù hợp; câu đổi chủ đề không bị giữ công ty, chỉ tiêu hoặc nguồn sai.	S6-...**
+
+🟢 **	Sprint 6	S6-WBS45	S6-G11	1	Kiểm thử fallback và đầu vào mơ hồ	Trần Diệu Huyền	Đã hoàn thành	0.75	8	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Test AI trả sai nhãn/intent, không đủ bằng chứng và timeout. Fallback đổi nơi tìm, giữ nguyên ý hỏi; không lấy câu vô nghĩa để trả lời từ ngữ cảnh cũ. Đầu ra: Danh sách lỗi theo nguyên nhân và ca hồi quy.	Fallback không tự đổi công ty/chỉ tiêu. Câu không đủ nghĩa hỏi rõ, không sinh câu trả lời từ ...**
+
+🟢 **	Sprint 6	S6-WBS46	S6-G12	1	Tài liệu Router và ngữ cảnh	Trần Diệu Huyền	Đã hoàn thành	0.5	7	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Vẽ luồng phân tích câu hỏi, giữ/xóa ngữ cảnh, chọn tuyến, fallback, ngân sách và xử lý lỗi. Gắn ví dụ từ các ca đã đối chiếu. Đầu ra: Sơ đồ luồng và bảng quy tắc/mã lỗi.	Mỗi nhánh có điều kiện, đầu vào/đầu ra và ví dụ; mô tả khớp code tại commit nghiệm thu.	S6-WBS43 (HY-01) đến S6-WBS45 (HY-03)							4	3	...**
+
+🟢 **	Sprint 6	S6-WBS47	S6-G11	1	Kiểm thử tên và mã doanh nghiệp	Thái Quốc Hưng	Đã hoàn thành	0.75	8	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	Đối chiếu 10 mã VCB, BID, CTG, MBB, TCB, FPT, CMG, ELC, ITD, ICT; test tên đầy đủ, tên phổ biến, viết tắt và alias. Đầu ra: Bộ ca tên/alias và kết quả ánh xạ ID.	Tên hợp lệ ánh xạ đúng mã. Tên không rõ không tự chuyển sang công ty trong lượt trước.	S6-WBS37 (CH-01), S6-WBS38 (CH-02)		5	3												**
+
+🟢 **	Sprint 6	S6-WBS48	S6-G11	1	Kiểm thử định danh người	Thái Quốc Hưng	Đã hoàn thành	0.75	8	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Test người trùng tên, thiếu công ty, khác nguồn/năm và người giữ nhiều chức vụ. Kiểm tra canonical ID và định danh theo lần xuất hiện. Đầu ra: Ca trùng tên và quyết định ánh xạ có nguồn.	Không gộp người chỉ vì giống tên; trường hợp chưa xác định được ghi rõ, không tự điền dữ kiện.	S6-WBS37 (CH-01)			1	5	2			...**
+
+🟢 **	Sprint 6	S6-WBS49	S6-G11	1	Đối chiếu contract và fixture	Thái Quốc Hưng	Đã hoàn thành	0.5	9	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Kiểm tra ID, kiểu dữ liệu, trường bắt buộc, tên gốc, span, locator và phiên nguồn. Chuẩn bị mẫu hợp lệ, thiếu trường và mâu thuẫn. Đầu ra: Fixture và bảng mapping contract.	Cùng đầu vào cho cùng ID theo contract; fixture tái lập được và không làm mất tên/đoạn gốc.	S6-WBS47 (HG-01), S6-WBS48 (HG-02)					3...**
+
+🟢 **	Sprint 6	S6-WBS50	S6-G12	1	Tài liệu registry thực thể	Thái Quốc Hưng	Đã hoàn thành	0.5	6	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Cập nhật contract, quy tắc alias/canonical ID, phạm vi gộp và cách xử lý trường hợp mơ hồ. Ghi phiên bản và ví dụ thật đã kiểm tra. Đầu ra: Tài liệu registry và hướng dẫn tích hợp.	Người tích hợp biết trường nào dùng để nối, khi nào được gộp và khi nào cần hỏi/duyệt lại.	S6-WBS47 (HG-01) đến S6-WBS49 (HG-03...**
+
+🟢 **	Sprint 6	S6-WBS51	S6-G11	1	Kiểm thử thu thập, PDF/OCR và duyệt	Hồ Phạm Đăng Nhân	Đã hoàn thành	0.75	6	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	Kiểm tra bài web, PDF có chữ, ảnh cần OCR, nội dung thiếu và đọc lỗi. Kiểm tra quyết định duyệt được giữ đúng khi đọc lại nguồn. Đầu ra: Biên bản đầu vào, nội dung trích và trạng thái duyệt.	Bài đủ chữ được xử lý đúng; nội dung đọc lỗi không giả là thành công; quyết định duyệt có thể truy vết.	...**
+
+🟢 **	Sprint 6	S6-WBS52	S6-G11	1	Kiểm thử nạp dữ liệu và corpus	Hồ Phạm Đăng Nhân	Đã hoàn thành	1.25	7	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Theo dõi bài đã duyệt qua chunk, embedding, database và corpus mới. Test chạy lại cùng bài, lỗi giữa chừng, retry và chuyển corpus phục vụ Chat. Đầu ra: Receipt nạp, số tài liệu/chunk và ID corpus.	Bài nạp thành công có trong đúng corpus; retry không nhân đôi; không công bố phiên nạp dở.	S6-WBS51 (N...**
+
+🟢 **	Sprint 6	S6-WBS53	S6-G11	1	Kiểm thử lịch chạy và phục hồi	Hồ Phạm Đăng Nhân	Đã hoàn thành	0.75	6	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Kiểm tra lịch Việt Nam, tiến trình trên VPS, giới hạn số bài mỗi lượt, lỗi mạng/database và retry. Ghi cấu hình, thời điểm và trạng thái lần chạy. Đầu ra: Log chạy thực tế và checklist phục hồi.	Xác định được lần chạy đã/không hoàn tất; có cách retry an toàn và không báo thành công khi chưa nạp xong...**
+
+🟢 **	Sprint 6	S6-WBS54	S6-G12	1	Tài liệu vận hành dữ liệu	Hồ Phạm Đăng Nhân	Đã hoàn thành	0.5	4	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Ghi nơi lưu bài/OCR, dữ liệu nào giữ lâu dài, dữ liệu tạm, cách cập nhật corpus, xem log, chạy lại job và khôi phục sau lỗi. Đầu ra: Hướng dẫn pipeline và scheduler.	Lệnh được kiểm chứng; nêu quyền cần có và cách đối chiếu kết quả trên database/corpus; không đưa bí mật vào tài liệu.	S6-WBS51 (NH-01) đến S...**
+
+🟢 **	Sprint 6	S6-WBS55	S6-G11	1	Kiểm thử Chat và hiển thị nguồn	Nguyễn Minh Quân	Đã hoàn thành	1	7	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Kiểm tra câu trả lời NEWS/BCTN/BCTC, số citation, link PDF đúng trang và link NEWS. Test nguồn thiếu URL, nguồn ứng viên và bằng chứng đã dùng. Đầu ra: Excel lỗi giao diện/nguồn có ảnh và mã phiên.	Nội dung nguồn gắn đúng câu trả lời; phân biệt nguồn ứng viên với nguồn đã trích dẫn; không dựng URL hoặc...**
+
+🟢 **	Sprint 6	S6-WBS56	S6-G11	1	Kiểm thử thao tác Chat, phiên và Watchlist	Nguyễn Minh Quân	Đã hoàn thành	1	8	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Test gửi/dừng, gửi câu mới sau dừng, mở lại phiên và lỗi đăng nhập. Test Watchlist thêm/bỏ mã, không trùng và tài khoản A không thấy dữ liệu tài khoản B. Thử khi access token hết hạn giữa phiên và kiểm gửi lại sau refresh. Đầu ra: Ca thao tác và lỗi phiên có bước tái hiện.	Dừng không tự hỏi ...**
+
+🟢 **	Sprint 6	S6-WBS57	S6-G11	1	Đối chiếu UI và ca nhận định xu hướng	Nguyễn Minh Quân	Đã hoàn thành	0.5	8	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Chỉ kiểm khác biệt UI làm mất/sai chức năng cần nộp. Không thiết kế lại toàn bộ UI trong sprint cuối. Chạy TR-01 và TR-02 trong quỹ test UI của Quân; kiểm tín hiệu trái chiều và thiếu dữ liệu. Đầu ra: Danh sách khác biệt quan trọng kèm ảnh và commit.	Có quyết định giữ/đổi/thiếu. Chuyển cải tiến...**
+
+🟢 **	Sprint 6	S6-WBS58	S6-G12	1	Hướng dẫn sử dụng và kịch bản demo	Nguyễn Minh Quân	Đã hoàn thành	0.5	7	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Viết thao tác người dùng/Admin; chuẩn bị câu hỏi demo có nguồn, trường hợp thiếu dữ liệu và cách đọc citation. Bổ sung ảnh đúng bản nghiệm thu. Đầu ra: Hướng dẫn sử dụng và kịch bản demo.	Mỗi bước chạy được trên bản chốt; giới hạn thật được ghi rõ; không dùng ca đã thất bại làm ví dụ thành công.	S...**
+
+🟢 **	Sprint 6	S6-WBS59	S6-G12	1	Chốt #1 Final Report Submission (Full)	Thái Quốc Hưng	Đã hoàn thành	3	7	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Ghép gói nộp đầy đủ và kiểm mục lục, tên/phiên bản, danh mục 15 mục và link. Đầu ra: Hồ sơ #1, bản nháp 27/11, bản cuối review 28/11. Người rà: Nguyễn Minh Quân. Mốc rà 28/11, kiểm nộp 29/11.	Đủ thành phần theo checklist chính thức. Tách gói nộp tổng thể với báo cáo khoa học #13.	Hồ sơ #2–#15 đã r...**
+
+🟢 **	Sprint 6	S6-WBS60	S6-G12	1	Chốt #2 Proposal	Thái Quốc Hưng	Đã hoàn thành	0.75	6	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Đối chiếu mục tiêu, phạm vi và thay đổi so với đề xuất đã có. Đầu ra: Hồ sơ #2, bản nháp 27/11, bản cuối review 28/11. Người rà: Nguyễn Minh Quân. Mốc rà 28/11, kiểm nộp 29/11.	Bản cuối nhất quán với sản phẩm và các giới hạn đã nghiệm thu.	Chủ module bàn giao nội dung											3	3			**
+
+🟢 **	Sprint 6	S6-WBS61	S6-G12	1	Chốt #3 Project Plan và sprint plan	Đinh Huỳnh Vũ	Đã hoàn thành	1	4	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Cập nhật phân công, giờ, phụ thuộc, lịch sửa/retest và mốc nộp. Thu giờ đã làm 23–24/11 và xác nhận thành viên thứ năm; cân lại nếu vượt 15h/tuần. Đầu ra: Hồ sơ #3, bản nháp 27/11, bản cuối review 28/11. Người rà: Trần Diệu Huyền. Mốc rà 28/11, kiểm nộp 29/11.	Có người chốt, tải giờ và minh chứng tiến...**
+
+🟢 **	Sprint 6	S6-WBS62	S6-G12	1	Chốt #4 SRS, User Stories và yêu cầu	Trần Diệu Huyền	Đã hoàn thành	1.5	7	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Đối chiếu yêu cầu với chức năng đã có và tiêu chí nghiệm thu. Đầu ra: Hồ sơ #4, bản nháp 27/11, bản cuối review 28/11. Người rà: Thái Quốc Hưng. Mốc rà 28/11, kiểm nộp 29/11.	Có truy vết yêu cầu–ca test; phần thiếu hoặc thay đổi được ghi rõ.	Chủ module bàn giao nội dung											2	5			**
+
+🟢 **	Sprint 6	S6-WBS63	S6-G12	1	Chốt #5 Thiết kế kiến trúc, database và thuật toán	Hồ Phạm Đăng Nhân	Đã hoàn thành	1.5	6	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Ghép kiến trúc, ERD/schema, pipeline, registry và Router từ chủ module. Đầu ra: Hồ sơ #5, bản nháp 27/11, bản cuối review 28/11. Người rà: Đinh Huỳnh Vũ. Mốc rà 28/11, kiểm nộp 29/11.	Sơ đồ/field/thuật toán khớp code và dữ liệu thực tế; phân biệt PostgreSQL, Neo4j và corpus.	Chủ m...**
+
+🟢 **	Sprint 6	S6-WBS64	S6-G12	1	Chốt #6 UI Design	Trần Diệu Huyền	Đã hoàn thành	0.75	5	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Chốt màn hình của bản nộp và kiểm kê khác biệt UI ảnh hưởng chức năng. Đầu ra: Hồ sơ #6, bản nháp 27/11, bản cuối review 28/11. Người rà: Thái Quốc Hưng. Mốc rà 28/11, kiểm nộp 29/11.	Ảnh đúng commit nộp. Không lấy nhánh rollback frontend cũ làm bản đủ chức năng.	Chủ module bàn giao nội dung													5		**
+
+🟢 **	Sprint 6	S6-WBS65	S6-G12	2	Chốt #7 Test Plan	Đinh Huỳnh Vũ	Đã hoàn thành	1.25	5	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Chốt môi trường, phạm vi, cách chấm, ca giữ riêng, điều kiện vào/ra và lịch test. Chốt bản làm việc trong ngày 25/11 cùng CH-02 trước khi chạy; cập nhật theo kết quả để review ngày 28/11. Đầu ra: Hồ sơ #7, bản nháp 27/11, bản cuối review 28/11. Người rà: Trần Diệu Huyền. Mốc rà 28/11, kiểm nộp 29/11.	Có kế hoạch Adm...**
+
+🟢 **	Sprint 6	S6-WBS66	S6-G12	2	Chốt #8 Test Cases và Test Data	Trần Diệu Huyền	Đã hoàn thành	1.25	6	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Chốt mẫu chung và dữ liệu test. Xác nhận mốc 80 ca final Sprint 6, nếu còn áp dụng thì giữ nguyên bộ đánh giá. Chốt bản làm việc trong ngày 25/11 cùng CH-02 trước khi chạy; cập nhật theo kết quả để review ngày 28/11. Đầu ra: Hồ sơ #8, bản nháp 27/11, bản cuối review 28/11. Người rà: Thái Quốc Hưng. M...**
+
+🟢 **	Sprint 6	S6-WBS67	S6-G12	2	Chốt #9 Test Report và Bug Report	Đinh Huỳnh Vũ	Đã hoàn thành	1.5	6	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Tổng hợp theo nội dung/nguồn và mức lỗi. Ghi chủ lỗi, hạn bản sửa và người retest. Lập khung báo cáo trước khi chạy; cập nhật từ kết quả test, bug và retest. Đầu ra: Hồ sơ #9, bản nháp 27/11, bản cuối review 28/11. Người rà: Trần Diệu Huyền. Mốc rà 28/11, kiểm nộp 29/11.	Phân biệt đạt/chưa đạt/bị chặn...**
+
+🟢 **	Sprint 6	S6-WBS68	S6-G12	2	Chốt #10 Biên bản họp và minh chứng teamwork	Nguyễn Minh Quân	Đã hoàn thành	0.5	6	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Tập hợp quyết định, người tham gia, phân công và minh chứng phối hợp. Đầu ra: Hồ sơ #10, bản nháp 27/11, bản cuối review 28/11. Người rà: Hồ Phạm Đăng Nhân. Mốc rà 28/11, kiểm nộp 29/11.	Dùng minh chứng thật và đúng thời điểm, không tạo lại sự kiện chưa xảy ra.	Chủ module bàn giao nội du...**
+
+🟢 **	Sprint 6	S6-WBS69	S6-G12	2	Chốt #11 Code Standards và chuẩn đã áp dụng	Hồ Phạm Đăng Nhân	Đã hoàn thành	0.75	6	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Mô tả chuẩn thực tế về code, test, API/contract, dữ liệu, bí mật và Git. Đầu ra: Hồ sơ #11, bản nháp 27/11, bản cuối review 28/11. Người rà: Đinh Huỳnh Vũ. Mốc rà 28/11, kiểm nộp 29/11.	Có dẫn chứng trong repository; không liệt kê chuẩn chưa áp dụng như đã đạt.	Chủ module bàn giao nội d...**
+
+🟢 **	Sprint 6	S6-WBS70	S6-G12	2	Chốt #12 Reflection và 360 Peer Evaluation	Nguyễn Minh Quân	Đã hoàn thành	0.5	6	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Thu phần đánh giá do từng thành viên tự viết; kiểm đủ mẫu và người nộp. Đầu ra: Hồ sơ #12, bản nháp 27/11, bản cuối review 28/11. Người rà: Hồ Phạm Đăng Nhân. Mốc rà 28/11, kiểm nộp 29/11.	Đủ phần cá nhân theo mẫu. Mỗi người tự xác nhận nội dung; không viết hộ đánh giá để giả hoàn tất.	Chủ...**
+
+🟢 **	Sprint 6	S6-WBS71	S6-G12	2	Chốt #13 Technical Report dạng báo cáo khoa học	Thái Quốc Hưng	Đã hoàn thành	2.25	6	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Ghép bài báo kỹ thuật từ phần của từng chủ module: vấn đề, phương pháp, đánh giá, giới hạn và nguồn tham khảo. Đầu ra: Hồ sơ #13, bản nháp 27/11, bản cuối review 28/11. Người rà: Nguyễn Minh Quân. Mốc rà 28/11, kiểm nộp 29/11.	Kết quả/số liệu có minh chứng. Định dạng theo yêu cầu giảng...**
+
+🟢 **	Sprint 6	S6-WBS72	S6-G12	2	Chốt #14 Source Code	Hồ Phạm Đăng Nhân	Đã hoàn thành	0.5	7	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Chốt branch/commit/tag, hướng dẫn chạy, phụ thuộc và cấu hình mẫu. Đầu ra: Hồ sơ #14, bản nháp 27/11, bản cuối review 28/11. Người rà: Đinh Huỳnh Vũ. Mốc rà 28/11, kiểm nộp 29/11.	Clone/cài/build được trong điều kiện đã ghi; không kèm mật khẩu/key hoặc dữ liệu riêng.	Chủ module bàn giao nội dung													1	...**
+
+🟢 **	Sprint 6	S6-WBS73	S6-G12	1	Chốt #15 Tài liệu và slides sau chỉnh sửa	Nguyễn Minh Quân	Đã hoàn thành	1.5	7	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Tổng hợp góp ý, cập nhật slides và kịch bản demo; đối chiếu số liệu với báo cáo cuối. Đầu ra: Hồ sơ #15, bản nháp 27/11, bản cuối review 28/11. Người rà: Hồ Phạm Đăng Nhân. Mốc rà 28/11, kiểm nộp 29/11.	Nội dung/ảnh cùng bản nộp; link mở được và quyền truy cập đúng.	Chủ module bàn giao nội ...**
+
+🟢 **	Sprint 6	S6-WBS74	S6-G13	1	Sửa lỗi chặn nộp trong module — Vũ	Đinh Huỳnh Vũ	Đã hoàn thành	2	5	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Chỉ nhận lỗi có bước tái hiện. Ghi mã bug, hạn bản sửa, commit và người retest vào Bug\_report. Báo lại nếu vượt quỹ giờ. Đầu ra: Bản sửa có commit và mã bug.	Không tự ghi đóng lỗi. Người kiểm thử độc lập kiểm tra lại; chưa sửa xong ghi lỗi còn mở.	S6-WBS85 và bug đã tái hiện được.									5						**
+
+🟢 **	Sprint 6	S6-WBS75	S6-G13	1	Retest và hồi quy sau sửa — Vũ	Đinh Huỳnh Vũ	Đã hoàn thành	1.25	4	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Chạy ngay khi có bản sửa; dành 27–28/11 cho ca lỗi và luồng liên quan. Ghi kết quả trên commit mới, đối chiếu nội dung và bằng chứng. Đầu ra: Kết quả retest, hồi quy và ca chưa chạy.	Có người retest khác người sửa. Lỗi chặn nộp còn mở được trình nhóm quyết định, không tự đánh đạt.	Bản sửa có commit và c...**
+
+🟢 **	Sprint 6	S6-WBS76	S6-G13	1	Sửa lỗi chặn nộp trong module — Huyền	Trần Diệu Huyền	Đã hoàn thành	2	7	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Chỉ nhận lỗi có bước tái hiện. Ghi mã bug, hạn bản sửa, commit và người retest vào Bug\_report. Báo lại nếu vượt quỹ giờ. Đầu ra: Bản sửa có commit và mã bug.	Không tự ghi đóng lỗi. Người kiểm thử độc lập kiểm tra lại; chưa sửa xong ghi lỗi còn mở.	S6-WBS85 và bug đã tái hiện được.									5	2					**
+
+🟢 **	Sprint 6	S6-WBS77	S6-G13	1	Retest và hồi quy sau sửa — Huyền	Trần Diệu Huyền	Đã hoàn thành	1.25	6	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Chạy ngay khi có bản sửa; dành 27–28/11 cho ca lỗi và luồng liên quan. Ghi kết quả trên commit mới, đối chiếu nội dung và bằng chứng. Đầu ra: Kết quả retest, hồi quy và ca chưa chạy.	Có người retest khác người sửa. Lỗi chặn nộp còn mở được trình nhóm quyết định, không tự đánh đạt.	Bản sửa có commit...**
+
+🟢 **	Sprint 6	S6-WBS78	S6-G13	1	Sửa lỗi chặn nộp trong module — Hưng	Thái Quốc Hưng	Đã hoàn thành	1.5	7	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Chỉ nhận lỗi có bước tái hiện. Ghi mã bug, hạn bản sửa, commit và người retest vào Bug\_report. Báo lại nếu vượt quỹ giờ. Đầu ra: Bản sửa có commit và mã bug.	Không tự ghi đóng lỗi. Người kiểm thử độc lập kiểm tra lại; chưa sửa xong ghi lỗi còn mở.	S6-WBS85 và bug đã tái hiện được.									4	3					**
+
+🟢 **	Sprint 6	S6-WBS79	S6-G13	1	Retest và hồi quy sau sửa — Hưng	Thái Quốc Hưng	Đã hoàn thành	1	5	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Chạy ngay khi có bản sửa; dành 27–28/11 cho ca lỗi và luồng liên quan. Ghi kết quả trên commit mới, đối chiếu nội dung và bằng chứng. Đầu ra: Kết quả retest, hồi quy và ca chưa chạy.	Có người retest khác người sửa. Lỗi chặn nộp còn mở được trình nhóm quyết định, không tự đánh đạt.	Bản sửa có commit và c...**
+
+🟢 **	Sprint 6	S6-WBS80	S6-G13	1	Sửa lỗi chặn nộp trong module — Nhân	Hồ Phạm Đăng Nhân	Đã hoàn thành	2	7	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Chỉ nhận lỗi có bước tái hiện. Ghi mã bug, hạn bản sửa, commit và người retest vào Bug\_report. Báo lại nếu vượt quỹ giờ. Đầu ra: Bản sửa có commit và mã bug.	Không tự ghi đóng lỗi. Người kiểm thử độc lập kiểm tra lại; chưa sửa xong ghi lỗi còn mở.	S6-WBS85 và bug đã tái hiện được.									5	2				...**
+
+🟢 **	Sprint 6	S6-WBS81	S6-G13	1	Retest và hồi quy sau sửa — Nhân	Hồ Phạm Đăng Nhân	Đã hoàn thành	1.25	5	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Chạy ngay khi có bản sửa; dành 27–28/11 cho ca lỗi và luồng liên quan. Ghi kết quả trên commit mới, đối chiếu nội dung và bằng chứng. Đầu ra: Kết quả retest, hồi quy và ca chưa chạy.	Có người retest khác người sửa. Lỗi chặn nộp còn mở được trình nhóm quyết định, không tự đánh đạt.	Bản sửa có commi...**
+
+🟢 **	Sprint 6	S6-WBS82	S6-G13	1	Sửa lỗi chặn nộp trong module — Quân	Nguyễn Minh Quân	Đã hoàn thành	2	7	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Chỉ nhận lỗi có bước tái hiện. Ghi mã bug, hạn bản sửa, commit và người retest vào Bug\_report. Báo lại nếu vượt quỹ giờ. Đầu ra: Bản sửa có commit và mã bug.	Không tự ghi đóng lỗi. Người kiểm thử độc lập kiểm tra lại; chưa sửa xong ghi lỗi còn mở.	S6-WBS85 và bug đã tái hiện được.									6	1					**
+
+🟢 **	Sprint 6	S6-WBS83	S6-G13	1	Retest và hồi quy sau sửa — Quân	Nguyễn Minh Quân	Đã hoàn thành	1.5	5	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Chạy ngay khi có bản sửa; dành 27–28/11 cho ca lỗi và luồng liên quan. Ghi kết quả trên commit mới, đối chiếu nội dung và bằng chứng. Đầu ra: Kết quả retest, hồi quy và ca chưa chạy.	Có người retest khác người sửa. Lỗi chặn nộp còn mở được trình nhóm quyết định, không tự đánh đạt.	Bản sửa có commit ...**
+
+🟢 **	Sprint 6	S6-WBS84	S6-G11	1	Nghiệm thu tích hợp NEWS và BCTN	Hồ Phạm Đăng Nhân	Đã hoàn thành	3.5	7	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Nhân, Vũ, Hưng, Huyền; Quân ghi nhận UI Chạy một nguồn NEWS và một PDF/BCTN từ đầu vào đến duyệt, lưu, graph/vector và Chat. Đối chiếu ID, locator, review, corpus và citation ở từng bước. Phân bổ giờ: Vũ 0,75h, Huyền 0,75h, Hưng 0,75h, Nhân 0,75h, Quân 0,5h. Đầu ra: Hai biên bản luồng thật và recei...**
+
+🟢 **	Sprint 6	S6-WBS85	S6-G13	1	Phân loại lỗi vượt ranh giới module	Đinh Huỳnh Vũ	Đã hoàn thành	1.25	4	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Chỉ người phát hiện và chủ module liên quan. Mỗi bug chặn nộp phải có chủ sửa, hạn có bản sửa, người retest, hạn retest và commit. Dùng Bug\_report; bản sửa ưu tiên có trong 26–27/11. Phân bổ giờ: Vũ 0,25h, Huyền 0,25h, Hưng 0,25h, Nhân 0,25h, Quân 0,25h. Vũ điều phối phân loại. Mỗi lỗi do chủ modul...**
+
+🟢 **	Sprint 6	S6-WBS86	S6-G13	1	Kiểm tra lại sau sửa và giữ riêng ca nghiệm thu	Đinh Huỳnh Vũ	Đã hoàn thành	0	2	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Người sửa và người kiểm thử độc lập. Chạy retest ngay khi có bản sửa; giữ thời gian 27–28/11 cho hồi quy. Quỹ giờ đã tính trong các task RET, không tính lại tại đây. Phân bổ giờ: Vũ 0h, Huyền 0h, Hưng 0h, Nhân 0h, Quân 0h. Đầu ra: Kết quả trước/sau và lỗi còn mở.	Không chấm đạt chỉ vì có c...**
+
+🟢 **	Sprint 6	S6-WBS87	S6-G14	1	Rà gói nộp và xác nhận gửi	Đinh Huỳnh Vũ	Đã hoàn thành	2.5	6	Sun Nov 29 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 29 2026 07:00:00 GMT+0700 (Indochina Time)	Cả 5 người kiểm đủ 15 mục, mở thử file/link và quyền truy cập. Việc soạn/ghép hồ sơ đã giao từ 25/11 và chốt bản review 28/11. Phân bổ giờ: Vũ 0,5h, Huyền 0,5h, Hưng 0,5h, Nhân 0,5h, Quân 0,5h. Đầu ra: Checklist nộp, link truy cập và xác nhận gửi.	Không còn file thiếu/link hỏng/quyền sai. Ghi rõ ngoại lệ đượ...**
+
+🟢 **					Tổng giờ theo task			62.25	310																				**
+
+🟢 **					Giờ đã ghi theo ngày				310							21	23	25	26	25	18	16	25	25	24	25	24	18	15**
+
+🟢 **Đường theo ngày gồm 51 task ước tính (51 theo nhật ký giờ, 0 theo deadline).												**
+
+🟢 **Giờ thực tế	310	Bắt đầu	Mon Nov 23 2026 07:00:00 GMT+0700 (Indochina Time)	Kết thúc	Sun Dec 06 2026 07:00:00 GMT+0700 (Indochina Time)	Done sau sprint	0					**
+
+🟢 **										S6-WBS38	Tue Nov 24 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S6-WBS39	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S6-WBS40	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S6-WBS41	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S6-WBS42	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S6-WBS43	Tue Nov 24 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S6-WBS44	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S6-WBS45	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S6-WBS46	Sun Nov 29 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S6-WBS47	Tue Nov 24 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S6-WBS48	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S6-WBS49	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S6-WBS50	Sun Nov 29 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S6-WBS51	Tue Nov 24 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S6-WBS52	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **Ưu tiên ngày thực tế ở cột P, rồi ngày cuối có ghi giờ, rồi deadline. Xem nguồn từng task ở cột K–M. Hàng Hiện tại lấy trạng thái từ backlog.										S6-WBS53	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **Ngày	Phạm vi (task)	Done theo ngày\*	Done lũy kế\*	Task còn lại\*	Còn lại theo kế hoạch	Giờ thực tế/ngày	Giờ thực tế lũy kế	Done theo kế hoạch		S6-WBS54	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	51		0	51	51			0		S6-WBS55	Tue Nov 24 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **Mon Nov 23 2026 07:00:00 GMT+0700 (Indochina Time)	51	1	1	50	47.36	21	21	3.64		S6-WBS56	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **Tue Nov 24 2026 07:00:00 GMT+0700 (Indochina Time)	51	5	6	45	43.71	23	44	7.29		S6-WBS57	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	51	2	8	43	40.07	25	69	10.93		S6-WBS58	Sun Nov 29 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	51	5	13	38	36.43	26	95	14.57		S6-WBS59	Sun Dec 06 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	51	5	18	33	32.79	25	120	18.21		S6-WBS60	Thu Dec 03 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	51	1	19	32	29.14	18	138	21.86		S6-WBS61	Wed Dec 02 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **Sun Nov 29 2026 07:00:00 GMT+0700 (Indochina Time)	51	5	24	27	25.5	16	154	25.5		S6-WBS62	Thu Dec 03 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **Mon Nov 30 2026 07:00:00 GMT+0700 (Indochina Time)	51	1	25	26	21.86	25	179	29.14		S6-WBS63	Thu Dec 03 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **Tue Dec 01 2026 07:00:00 GMT+0700 (Indochina Time)	51	6	31	20	18.21	25	204	32.79		S6-WBS64	Fri Dec 04 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **Wed Dec 02 2026 07:00:00 GMT+0700 (Indochina Time)	51	5	36	15	14.57	24	228	36.43		S6-WBS65	Thu Dec 03 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **Thu Dec 03 2026 07:00:00 GMT+0700 (Indochina Time)	51	5	41	10	10.93	25	253	40.07		S6-WBS66	Sun Dec 06 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **Fri Dec 04 2026 07:00:00 GMT+0700 (Indochina Time)	51	4	45	6	7.29	24	277	43.71		S6-WBS67	Sat Dec 05 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **Sat Dec 05 2026 07:00:00 GMT+0700 (Indochina Time)	51	1	46	5	3.64	18	295	47.36		S6-WBS68	Thu Dec 03 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **Sun Dec 06 2026 07:00:00 GMT+0700 (Indochina Time)	51	5	51	0	0	15	310	51		S6-WBS69	Fri Dec 04 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **Hiện tại	51		51	0						S6-WBS70	Fri Dec 04 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S6-WBS71	Fri Dec 04 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S6-WBS72	Sun Dec 06 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S6-WBS73	Sun Dec 06 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S6-WBS74	Mon Nov 30 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S6-WBS75	Tue Dec 01 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S6-WBS76	Tue Dec 01 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S6-WBS77	Wed Dec 02 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S6-WBS78	Tue Dec 01 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S6-WBS79	Wed Dec 02 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S6-WBS80	Tue Dec 01 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S6-WBS81	Wed Dec 02 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S6-WBS82	Tue Dec 01 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S6-WBS83	Wed Dec 02 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S6-WBS84	Sun Nov 29 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S6-WBS85	Sun Nov 29 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S6-WBS86	Tue Dec 01 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+🟢 **										S6-WBS87	Sun Dec 06 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ**
+
+~~	S5-WBS01.1	Tái hiện lỗi hỏi chức vụ và BCTN	Sửa chặn BCTN và tái hiện lỗi Chat	Chạy hai câu hỏi trên Web Chat, đối chiếu graph và BCTN trong DB, ghi trace từ router tới truy xuất.	Tái hiện lỗi; câu hỏi BCTN hợp lệ truy được tài liệu thật đã có.	Có hai câu mẫu, dữ liệu đối chiếu và bước chọn sai nguồn hoặc chặn tìm kiếm.	Dữ liệu Sprint 4	Cao	Đã hoàn thành	S5-G01	FinMind	5	3	6	Đinh Huỳnh Vũ	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	1~~
+
+~~	S5-WBS01.2	Tái hiện lỗi hội thoại và hết hạn token	Sửa chặn BCTN và tái hiện lỗi Chat	Chạy hội thoại nhiều lượt và gửi tin sau khi access token hết hạn.	Tái hiện lỗi; câu hỏi BCTN hợp lệ truy được tài liệu thật đã có.	Có hai ca tái hiện cùng kết quả thực tế và kỳ vọng.	Web Chat hiện có	Cao	Đã hoàn thành	S5-G01	FinMind	5	2	2	Nhân	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	1~~
+
+~~	S5-WBS02.1	Tìm điều kiện chặn câu hỏi BCTN	Sửa chặn BCTN và tái hiện lỗi Chat	Theo dõi luồng từ nhận câu hỏi đến bộ lọc tài liệu, chỉ ra điều kiện chặn.	Tái hiện lỗi; câu hỏi BCTN hợp lệ truy được tài liệu thật đã có.	Tái hiện bằng một BCTN có trong DB và xác định đúng bước chặn.	S5-WBS01.1	Cao	Đã hoàn thành	S5-G01	FinMind	5	2	3	Đinh Huỳnh Vũ	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	1~~
+
+~~	S5-WBS02.2	Chuẩn hóa loại tài liệu và bộ lọc BCTN	Sửa chặn BCTN và tái hiện lỗi Chat	Ánh xạ BCTN, báo cáo thường niên và annual report về cùng loại. Truyền mã công ty và kỳ xuống tìm kiếm.	Tái hiện lỗi; câu hỏi BCTN hợp lệ truy được tài liệu thật đã có.	Ba cách gọi đi cùng bộ lọc và giữ đúng mã công ty, kỳ.	S5-WBS02.1	Cao	Đã hoàn thành	S5-G01	FinMind	5	5		Nguyễn Minh Quân	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	1~~
+
+~~	S5-WBS02.3	Kiểm thử truy xuất BCTN bằng dữ liệu thật	Sửa chặn BCTN và tái hiện lỗi Chat	Thử BCTN có nguồn, sai kỳ, thiếu tài liệu và không có quyền.	Tái hiện lỗi; câu hỏi BCTN hợp lệ truy được tài liệu thật đã có.	Ca có quyền lấy đúng đoạn. Các ca còn lại phản hồi đúng tình trạng.	S5-WBS02.2	Cao	Đã hoàn thành	S5-G01	FinMind	5	2	9	Đinh Huỳnh Vũ	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	1~~
+
+~~	S5-WBS03.1	Chốt nhãn ý định và ranh giới giữa các nhãn	Thư viện ý định và router vector	Định nghĩa nhãn số liệu, BCTC/BCTN, News, chức vụ, quan hệ, xu hướng và kết hợp.	Có thư viện mẫu được vector hóa, ngưỡng chọn tuyến và kết quả trên bộ ca riêng.	Có bảng nhãn và ví dụ phân biệt các ý định dễ nhầm.	—	Cao	Đã hoàn thành	S5-G02	FinMind	5	2	3	Nhân	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	1~~
+
+~~	S5-WBS03.2	Soạn cụm từ mẫu và bộ câu kiểm thử riêng	Thư viện ý định và router vector	Viết mẫu có dấu, không dấu, viết tắt và cặp dễ nhầm. Tách câu kiểm thử khỏi thư viện dùng để đối chiếu.	Có thư viện mẫu được vector hóa, ngưỡng chọn tuyến và kết quả trên bộ ca riêng.	Có bộ mẫu gắn nhãn và bộ test riêng, gồm hỏi chức vụ so với hỏi tin bổ nhiệm.	S5-WBS03.1	Cao	Đã hoàn thành	S5-G02	FinMind	5	4	4	Nhân	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina T...~~
+
+~~	S5-WBS03.3	Vector hóa và lưu phiên bản thư viện	Thư viện ý định và router vector	Tạo vector cho các câu mẫu và lưu nhãn, phiên bản thư viện và embedding.	Có thư viện mẫu được vector hóa, ngưỡng chọn tuyến và kết quả trên bộ ca riêng.	Có dữ liệu vector và thông tin phiên bản để tái tạo.	S5-WBS03.2	Cao	Đã hoàn thành	S5-G02	FinMind	5	2	3	Nhân	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	1~~
+
+~~	S5-WBS04.1	Đối chiếu vector câu hỏi với thư viện	Thư viện ý định và router vector	Dùng cùng mô hình embedding để tính độ tương đồng và lấy nhóm ý định gần nhất.	Có thư viện mẫu được vector hóa, ngưỡng chọn tuyến và kết quả trên bộ ca riêng.	Trả được các nhóm gần nhất và điểm tương đồng.	S5-WBS03.3	Cao	Đã hoàn thành	S5-G02	FinMind	5	3	3	Nhân	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	1~~
+
+~~	S5-WBS04.2	Đặt ngưỡng tin cậy và quy tắc chọn nhánh	Thư viện ý định và router vector	Dùng điểm cao nhất, khoảng cách hai nhóm đầu và thông tin công ty/kỳ để chọn nhánh, hỏi lại hoặc báo cần fallback.	Có thư viện mẫu được vector hóa, ngưỡng chọn tuyến và kết quả trên bộ ca riêng.	Có đầu ra VECTOR, GRAPH, BOTH, ASK\_CLARIFICATION hoặc tín hiệu fallback theo từng ca.	S5-WBS04.1	Cao	Đã hoàn thành	S5-G02	FinMind	5	3	3.5	Huyền 	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:0...~~
+
+~~	S5-WBS04.3	Tạo và Chạy bộ câu kiểm thử router	Thư viện ý định và router vector	Chạy bộ test riêng và ghi nhãn, điểm, lý do và nhánh.	Có thư viện mẫu được vector hóa, ngưỡng chọn tuyến và kết quả trên bộ ca riêng.	Có bảng kỳ vọng và thực tế, gồm câu chức vụ, kết hợp và thiếu dữ kiện. Có bộ kiểm thử bao phủ 90% coverage, và phải đạt từ 90% tỷ lệ thành công thì mới được pass  .	S5-WBS04.2, S5-WBS03.2	Cao	Đã hoàn thành	S5-G02	FinMind	5	3	3	Huyền	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Su...~~
+
+~~	S5-WBS05.2	Nối nhánh GRAPH với Neo4j qua adapter hiện có	Tích hợp Web Chat, Hybrid Router và Neo4j	Dùng graph adapter để lấy quan hệ đã duyệt, chức vụ và nguồn tương ứng.	Chat gọi đúng tuyến, kiểm chứng được graph có dữ liệu, graph rỗng và lỗi kết nối.	Câu hỏi chức vụ trả đúng người, chức vụ và bằng chứng.	S5-WBS05.1, graph có dữ liệu đã duyệt	Cao	Đã hoàn thành	S5-G03	FinMind	5	3	3	Đinh Huỳnh Vũ	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time...~~
+
+~~	S5-WBS05.3	Kiểm thử graph thật, graph rỗng và lỗi kết nối	Tích hợp Web Chat, Hybrid Router và Neo4j	Chạy ca có dữ liệu, không có quan hệ và lỗi Neo4j trên luồng Web Chat.	Chat gọi đúng tuyến, kiểm chứng được graph có dữ liệu, graph rỗng và lỗi kết nối.	Trace xác nhận gọi graph thật. Chat phân biệt rỗng và lỗi truy xuất.	S5-WBS05.2	Cao	Đã hoàn thành	S5-G03	FinMind	5	2	2.5	Huyền	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	1~~
+
+~~	S5-WBS06.1	Dùng cơ chế refresh token chung cho request Chat	Làm mới phiên Chat	Nối request Chat vào luồng auth chung và thử lại có kiểm soát khi nhận 401.	Chat dùng cơ chế refresh token chung và xử lý hết phiên hoặc thất bại mà không gửi trùng.	Phiên hợp lệ tiếp tục dùng được sau refresh.	Có thể làm độc lập	Vừa	Đã hoàn thành	S5-G04	FinMind	5	3	3	Nguyễn Minh Quân	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	1~~
+
+~~	S5-WBS06.2	Kiểm tra refresh thất bại và chống gửi trùng	Làm mới phiên Chat	Thử nhiều request 401, refresh hết hạn và gửi lại tin nhắn.	Chat dùng cơ chế refresh token chung và xử lý hết phiên hoặc thất bại mà không gửi trùng.	Không tạo hai tin. Khi refresh hết hạn, yêu cầu đăng nhập lại.	S5-WBS06.1	Vừa	Đã hoàn thành	S5-G04	FinMind	5	3	2	Nguyễn Minh Quân	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	1~~
+
+~~	S5-WBS07.1	Chốt điều kiện fallback và JSON phân loại	Fallback phân loại bằng AI	Quy định điểm thấp, hai nhóm sát nhau hoặc lỗi phân loại. Chốt nhãn cho phép và ngữ cảnh tối thiểu gửi đi.	Câu chưa phân loại được đi qua fallback có cấu trúc; có cách xử lý khi cả hai bước thất bại.	Có contract phân loại và quy tắc kiểm tra kết quả.	S5-WBS03.1, S5-WBS04.2	Cao	Đã hoàn thành	S5-G05	FinMind	5	2	2.5	Huyền	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Ti...~~
+
+~~	S5-WBS07.2	Nối AI bên thứ ba vào bước phân loại	Fallback phân loại bằng AI	Gọi AI khi cần, giới hạn thời gian, xác thực nhãn và chuyển kết quả về router FinMind. Chuẩn bị bằng phản hồi mẫu.	Câu chưa phân loại được đi qua fallback có cấu trúc; có cách xử lý khi cả hai bước thất bại.	Nhãn hợp lệ tiếp tục truy xuất trong FinMind. Trace ghi lần gọi.	S5-WBS07.1	Cao	Đã hoàn thành	S5-G05	FinMind	5	3	3	Thái Quốc Hưng	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (...~~
+
+~~	S5-WBS07.3	Kiểm thử fallback và trường hợp cả hai bước thất bại	Fallback phân loại bằng AI	Thử AI trả đúng, sai nhãn, timeout và câu rõ ý định.	Câu chưa phân loại được đi qua fallback có cấu trúc; có cách xử lý khi cả hai bước thất bại.	Ca thất bại hỏi lại. Câu rõ ý định xử lý nội bộ.	S5-WBS07.2	Cao	Đã hoàn thành	S5-G05	FinMind	5	2	2	Huyền	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	1~~
+
+~~	S5-WBS08.2	Lấy chỉ tiêu từ các kỳ BCTC 	Nhận định xu hướng doanh nghiệp	Lấy doanh thu, lợi nhuận, dòng tiền nếu có. Ghi kỳ, đơn vị, ngày công bố nếu có và đoạn nguồn. 	Kết hợp tín hiệu giá và BCTC; nêu dữ liệu và lý do, xử lý thiếu và trái chiều.	Có số liệu theo kỳ cùng bằng chứng gốc.	Dữ liệu BCTC	Cao	Đã hoàn thành	S5-G06	FinMind	5	4	3	Nguyễn Minh Quân	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	1~~
+
+~~	S5-WBS09.2	Xử lý liệt kê và giới thiệu tổng quan	Ngữ cảnh nhiều lượt Chat	Liệt kê nội dung đang nói. Tổng quan đúng doanh nghiệp và truy xuất thêm khi cần.	Giữ hoặc đổi đúng doanh nghiệp, kỳ và chủ đề; xử lý yêu cầu tiếp nối, liệt kê và tổng hợp.	Hai câu mẫu chạy đúng trong phiên nhiều lượt.	S5-WBS09.1	Vừa	Đã hoàn thành	S5-G07	FinMind	5	3	3	Nhân	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	2~~
+
+~~	S5-WBS09.3	Xử lý tổng hợp nãy giờ	Ngữ cảnh nhiều lượt Chat	Tóm tắt nội dung phiên hiện tại và giữ các nguồn đã dẫn.	Giữ hoặc đổi đúng doanh nghiệp, kỳ và chủ đề; xử lý yêu cầu tiếp nối, liệt kê và tổng hợp.	Không lẫn nội dung giữa các phiên, nguồn còn đối chiếu được.	S5-WBS09.1	Vừa	Đã hoàn thành	S5-G07	FinMind	5	3	3	Nhân	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	2~~
+
+~~	S5-WBS10.1	Tính nhóm tín hiệu giá	Nhận định xu hướng doanh nghiệp	Tính biến động theo khoảng đã chốt và đánh dấu thiếu phiên hoặc thiếu giá.	Kết hợp tín hiệu giá và BCTC; nêu dữ liệu và lý do, xử lý thiếu và trái chiều.	Có tín hiệu giá và dữ liệu dùng để tính.	S5-WBS08.1, S5-WBS08.3	Cao	Đã hoàn thành	S5-G06	FinMind	5	3	6	Thái Quốc Hưng	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	2~~
+
+~~	S5-WBS10.2	Tính nhóm tín hiệu tài chính	Nhận định xu hướng doanh nghiệp	Tính thay đổi doanh thu, lợi nhuận và dòng tiền khi có kỳ tương đương.	Kết hợp tín hiệu giá và BCTC; nêu dữ liệu và lý do, xử lý thiếu và trái chiều.	Có tín hiệu từng chỉ tiêu và nguồn tương ứng.	S5-WBS08.2, S5-WBS08.3	Cao	Đã hoàn thành	S5-G06	FinMind	5	4	3	Đinh Huỳnh Vũ	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	2~~
+
+~~	S5-WBS10.3	Gộp tín hiệu và trả nhãn xu hướng	Nhận định xu hướng doanh nghiệp	Dùng quy tắc chấm điểm giải thích được để gộp tín hiệu giá và tài chính.	Kết hợp tín hiệu giá và BCTC; nêu dữ liệu và lý do, xử lý thiếu và trái chiều.	Trả đi lên, đi xuống, trái chiều hoặc chưa đủ dữ liệu. Ca trái chiều thể hiện hai tín hiệu riêng.	S5-WBS10.1, S5-WBS10.2	Cao	Đã hoàn thành	S5-G06	FinMind	5	3	3	Thái Quốc Hưng	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina...~~
+
+~~	S5-WBS10.4	Kiểm thử quy tắc chấm điểm	Nhận định xu hướng doanh nghiệp	Thử cùng tăng, cùng giảm, trái chiều và thiếu kỳ.	Kết hợp tín hiệu giá và BCTC; nêu dữ liệu và lý do, xử lý thiếu và trái chiều.	Mỗi nhãn giải thích được bằng số liệu đầu vào.	S5-WBS10.3	Cao	Đã hoàn thành	S5-G06	FinMind	5	2	3	Đinh Huỳnh Vũ	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	2~~
+
+~~	S5-WBS11.1	Nối ý định xu hướng với mô hình nhận định	Nhận định xu hướng doanh nghiệp	Khi nhận diện câu hỏi xu hướng, gọi mô hình với đúng mã và phạm vi. Chuẩn bị bằng kết quả mẫu trước.	Kết hợp tín hiệu giá và BCTC; nêu dữ liệu và lý do, xử lý thiếu và trái chiều.	Trace xác nhận Chat gọi mô hình đúng đầu vào.	S5-WBS04.2, S5-WBS05.1, S5-WBS10.3 để nghiệm thu thật	Cao	Đã hoàn thành	S5-G06	FinMind	5	3	3	Thái Quốc Hưng	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+...~~
+
+~~	S5-WBS11.2	Hiển thị nhận định xu hướng trong Chat	Nhận định xu hướng doanh nghiệp	Tách diễn biến giá và tình hình tài chính, ghi kỳ, chỉ tiêu, nguồn và phần còn thiếu.	Kết hợp tín hiệu giá và BCTC; nêu dữ liệu và lý do, xử lý thiếu và trái chiều.	Chat đưa nhận định đúng công ty, kỳ và có nguồn kiểm tra được.	S5-WBS11.1, S5-WBS10.3	Cao	Đã hoàn thành	S5-G06	FinMind	5	4	4	Thái Quốc Hưng	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	2~~
+
+~~	S5-WBS12.1	Định dạng câu trả lời theo yêu cầu	Tối ưu câu trả lời và bằng chứng	Dùng danh sách cho liệt kê, bảng cho so sánh và tóm tắt cho tổng quan.	Trình bày theo yêu cầu, giữ nguồn khi ghép hai nhánh và báo rõ phần còn thiếu.	Câu trả lời có đúng cấu trúc người dùng yêu cầu.	S5-WBS09.2, S5-WBS09.3 cho ca nối tiếp	Cao	Đã hoàn thành	S5-G08	FinMind	5	3	2	Thái Quốc Hưng	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	2~~
+
+~~	S5-WBS12.2	Ghép bằng chứng graph và tài liệu cho BOTH	Tối ưu câu trả lời và bằng chứng	Ghép kết quả theo đúng mã công ty và kỳ, gắn citation sát nhận định.	Trình bày theo yêu cầu, giữ nguồn khi ghép hai nhánh và báo rõ phần còn thiếu.	Cả hai loại bằng chứng được dùng đúng phạm vi và nguồn.	S5-WBS05.2, nhánh Vector hiện có	Cao	Đã hoàn thành	S5-G08	FinMind	5	4	3	Nhân	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	2~~
+
+~~	S5-WBS12.3	Xử lý kết quả rỗng, thiếu nguồn và lỗi một nhánh	Tối ưu câu trả lời và bằng chứng	Chỉ trình bày phần có căn cứ, ghi rõ phần còn thiếu và thử ca fallback thất bại.	Trình bày theo yêu cầu, giữ nguồn khi ghép hai nhánh và báo rõ phần còn thiếu.	Câu trả lời phân biệt rỗng, thiếu bằng chứng và lỗi nhánh.	S5-WBS07.3, S5-WBS12.1, S5-WBS12.2	Cao	Đã hoàn thành	S5-G08	FinMind	5	3	3	Huyền 	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	2~~
+
+~~	S5-WBS13.1	Chạy hồi quy bốn lỗi Sprint 4 trên Web Chat	Hồi quy, demo và tính năng hỗ trợ	Chạy lại ca chức vụ, BCTN, ngữ cảnh và token hết hạn.	Có kết quả hồi quy, kịch bản demo và minh chứng cho Admin và Watchlist.	Có kết quả pass/fail và trace cho đủ bốn lỗi.	S5-WBS02.3, S5-WBS05.3, S5-WBS06.2, S5-WBS09.2, S5-WBS09.3	Cao	Đã hoàn thành	S5-G09	FinMind	5	4	3	Huyền 	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	2~~
+
+~~	S5-WBS13.2	Đánh giá router và fallback trên bộ câu riêng	Hồi quy, demo và tính năng hỗ trợ	Đo tỷ lệ chọn đúng nhánh, câu hay nhầm, số lần fallback và thời gian phản hồi.	Có kết quả hồi quy, kịch bản demo và minh chứng cho Admin và Watchlist.	Có kết quả trên cùng bộ câu để đối chiếu.	S5-WBS04.3, S5-WBS07.3	Cao	Đã hoàn thành	S5-G09	FinMind	5	3	3	Nhân	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	2~~
+
+~~	S5-WBS13.3	Đối chiếu nhận định xu hướng và citation	Hồi quy, demo và tính năng hỗ trợ	Đối chiếu giá và BCTC gốc cho ca đủ dữ liệu, trái chiều và thiếu dữ liệu.	Có kết quả hồi quy, kịch bản demo và minh chứng cho Admin và Watchlist.	Số liệu, kỳ, nhãn và citation khớp nguồn ở các ca thử.	S5-WBS10.4, S5-WBS11.2, S5-WBS12.2	Cao	Đã hoàn thành	S5-G09	FinMind	5	3	3	Nguyễn Minh Quân	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	2~~
+
+~~	S5-WBS13.4	Chuẩn bị kịch bản demo và tổng hợp lỗi còn lại	Hồi quy, demo và tính năng hỗ trợ	Tập hợp câu hỏi demo, kỳ vọng, kết quả thực tế, trace và lỗi còn mở.	Có kết quả hồi quy, kịch bản demo và minh chứng cho Admin và Watchlist.	Có kịch bản demo toàn luồng và danh sách lỗi còn mở.	S5-WBS13.1, S5-WBS13.2, S5-WBS13.3	Cao	Đã hoàn thành	S5-G09	FinMind	5	2	6	Nguyễn Minh Quân	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	2~~
+
+~~	S5-WBS14	Hoàn thiện trang Admin quản lý quyền truy cập	Hồi quy, demo và tính năng hỗ trợ	Bổ sung màn hình danh sách người dùng và vai trò. Nối chức năng cập nhật quyền bằng API hiện có, hiển thị lỗi và yêu cầu xác nhận trước khi đổi quyền.	Có kết quả hồi quy, kịch bản demo và minh chứng cho Admin và Watchlist.	Admin xem và cập nhật được vai trò hợp lệ. Tài khoản thường bị chặn cả ở UI lẫn API. Có ca kiểm thử quyền và lỗi cập nhật.	Luồng đăng nhập và phân quyền hiện có, S5-WBS06.2	Vừa	Đã hoàn th...~~
+
+~~	S5-WBS15	Hoàn thiện danh sách theo dõi doanh nghiệp (Watchlist)	Hồi quy, demo và tính năng hỗ trợ	Cho người dùng thêm hoặc bỏ doanh nghiệp theo mã, xem giá và biến động gần nhất, kỳ BCTC mới nhất và nhận định xu hướng khi có dữ liệu. Gắn liên kết mở chi tiết doanh nghiệp.	Có kết quả hồi quy, kịch bản demo và minh chứng cho Admin và Watchlist.	Thêm và bỏ mã được, danh sách giữ đúng theo tài khoản sau khi tải lại. Giá, kỳ BCTC và xu hướng khớp mã. Có trạng thái danh sách rỗng, thiếu dữ liệu và lỗ...~~
+
+~~	S6-WBS37	Chốt môi trường kiểm thử	Chuẩn bị kiểm thử	Cả 5 người Ghi nhánh/commit, corpus/index/graph version, cấu hình model/budget và các dịch vụ cần chạy. Chốt một bản để cả nhóm kiểm tra. Phân bổ giờ: Vũ 0,5h, Huyền 0,5h, Hưng 0,5h, Nhân 0,5h, Quân 0,5h. Đầu ra: Biên bản môi trường và danh sách người xác nhận.	Chốt phiên code/dữ liệu, cách chấm và danh sách ca trước khi chạy.	Cùng phiên code và dữ liệu; thay đổi giữa đợt phải ghi lại và tách kết quả.	Phân công v2 · CH-01	Cao	Đã hoàn thành	S6-...~~
+
+~~	S6-WBS38	Thống nhất đề và cách chấm	Chuẩn bị kiểm thử	Cả 5 người Cùng chấm thử 10 ca đại diện. Mỗi người phụ trách chuẩn bị ít nhất 10 câu mới trong phạm vi mình, ghi đáp án và bằng chứng trước khi hỏi Chat; ưu tiên chạy lại lỗi còn mở. Phân bổ giờ: Vũ 0,5h, Huyền 0,5h, Hưng 0,5h, Nhân 0,5h, Quân 0,5h. Huyền xác nhận bộ 80 ca final, danh sách ca cũ/mới, người chạy/chấm và tập giữ riêng. Ca gợi ý chưa chạy. Khi benchmark B0–B3 vẫn là đầu ra bắt buộc, xác nhận manifest, người chạy và quỹ giờ trướ...~~
+
+~~	S6-WBS39	Kiểm thử quan hệ chức vụ và quyền Admin	Kiểm thử chức năng và tích hợp	Đối chiếu người, công ty, chức danh và nguồn. Phân biệt bổ nhiệm/xin từ nhiệm/miễn nhiệm, năm báo cáo/ngày hiệu lực. Bổ sung kiểm Admin đúng và sai quyền. Đầu ra: Excel ca chức vụ kèm đoạn trích và locator.	Có kết quả theo từng ca, commit, nguồn và minh chứng luồng thực.	Tên, quan hệ và thời điểm đúng nguồn. Không suy chức vụ hiện tại từ tài liệu lịch sử. Ca ADM có ảnh/log với vai trò được cấp quyền và tài khoản bị ...~~
+
+~~	S6-WBS40	Kiểm thử metadata và quyền database	Kiểm thử chức năng và tích hợp	Kiểm tra extraction, document, chunk/locator, graph version, review và quarantine. Dùng tài khoản runtime kiểm tra quyền đọc/ghi; kiểm tra nạp lại không tạo trùng. Đầu ra: Biên bản truy vấn, kiểm tra quyền và chống trùng.	Có kết quả theo từng ca, commit, nguồn và minh chứng luồng thực.	Truy ngược đủ nguồn; PENDING/REJECTED không thành quan hệ chính thức; quyền đúng phạm vi được thống nhất.	Phân công v2 · VU-02	Cao	Đã ho...~~
+
+~~	S6-WBS41	Kiểm thử nhánh Vector của Router	Kiểm thử chức năng và tích hợp	Test VECTOR độc lập, phạm vi công ty/kỳ/nguồn/corpus, bằng chứng và citation. Kiểm tra rỗng, timeout, lỗi adapter và fallback giữ đúng câu hỏi. Đầu ra: Kết quả test adapter và lỗi tích hợp.	Có kết quả theo từng ca, commit, nguồn và minh chứng luồng thực.	Giữ đúng phạm vi và nguồn. Không gọi graph ngoài nhu cầu. Rỗng, lỗi và timeout được phân biệt.	Phân công v2 · VU-03	Cao	Đã hoàn thành	S6-G11	FinMind	6	1	9	Đinh Huỳnh Vũ	Th...~~
+
+~~	S6-WBS42	Hoàn thiện tài liệu 3 task	Hoàn thiện hồ sơ	Cập nhật ERD/schema mapping, trạng thái duyệt, quyền truy cập, graph/corpus version và adapter Vector. Đối chiếu tài liệu với code và database thực tế. Đầu ra: Thiết kế database, ảnh ERD và hướng dẫn bàn giao.	Có đủ hồ sơ, đúng bản nộp, có người rà và truy được minh chứng.	Có bảng/field, khóa và liên kết nguồn đúng hiện trạng; có lệnh chạy, minh chứng test và giới hạn còn mở.	Phân công v2 · VU-04	Cao	Đã hoàn thành	S6-G12	FinMind	6	0.5	9	Đinh ...~~
+
+~~	S6-WBS43	Kiểm thử chọn tuyến truy xuất	Kiểm thử chức năng và tích hợp	Test câu đầy đủ thuộc NEWS, BCTN, BCTC và graph; tên viết tắt, cách nói tự nhiên và câu chưa nhận ra chỉ tiêu. Đầu ra: Excel kết quả chọn tuyến và trace.	Có kết quả theo từng ca, commit, nguồn và minh chứng luồng thực.	Không mặc định mọi câu chưa hiểu sang bốn chỉ tiêu BCTC; chọn tuyến có lý do và giữ đúng công ty/nguồn.	Phân công v2 · HY-01	Cao	Đã hoàn thành	S6-G11	FinMind	6	1	9	Trần Diệu Huyền	Wed Nov 25 2026 07:00:00 GMT+0...~~
+
+~~	S6-WBS44	Kiểm thử ngữ cảnh hội thoại	Kiểm thử chức năng và tích hợp	Test hỏi tiếp cùng chủ đề, đổi mã, đổi nguồn, đổi kỳ và câu đầy đủ không liên quan. Kiểm tra “công ty đó”, “còn VCB”, “chi tiết hơn” và “tổng hợp lại”. Đầu ra: Chuỗi hội thoại có đầu vào và kết quả từng lượt.	Có kết quả theo từng ca, commit, nguồn và minh chứng luồng thực.	Chỉ kế thừa thông tin phù hợp; câu đổi chủ đề không bị giữ công ty, chỉ tiêu hoặc nguồn sai.	Phân công v2 · HY-02	Cao	Đã hoàn thành	S6-G11	FinMind	6	1.25	14	...~~
+
+~~	S6-WBS45	Kiểm thử fallback và đầu vào mơ hồ	Kiểm thử chức năng và tích hợp	Test AI trả sai nhãn/intent, không đủ bằng chứng và timeout. Fallback đổi nơi tìm, giữ nguyên ý hỏi; không lấy câu vô nghĩa để trả lời từ ngữ cảnh cũ. Đầu ra: Danh sách lỗi theo nguyên nhân và ca hồi quy.	Có kết quả theo từng ca, commit, nguồn và minh chứng luồng thực.	Fallback không tự đổi công ty/chỉ tiêu. Câu không đủ nghĩa hỏi rõ, không sinh câu trả lời từ ngữ cảnh cũ.	Phân công v2 · HY-03	Cao	Đã hoàn thành	S6-G11	Fi...~~
+
+~~	S6-WBS46	Tài liệu Router và ngữ cảnh	Hoàn thiện hồ sơ	Vẽ luồng phân tích câu hỏi, giữ/xóa ngữ cảnh, chọn tuyến, fallback, ngân sách và xử lý lỗi. Gắn ví dụ từ các ca đã đối chiếu. Đầu ra: Sơ đồ luồng và bảng quy tắc/mã lỗi.	Có đủ hồ sơ, đúng bản nộp, có người rà và truy được minh chứng.	Mỗi nhánh có điều kiện, đầu vào/đầu ra và ví dụ; mô tả khớp code tại commit nghiệm thu.	Phân công v2 · HY-04	Cao	Đã hoàn thành	S6-G12	FinMind	6	0.5	2	Trần Diệu Huyền	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina ...~~
+
+~~	S6-WBS47	Kiểm thử tên và mã doanh nghiệp	Kiểm thử chức năng và tích hợp	Đối chiếu 10 mã VCB, BID, CTG, MBB, TCB, FPT, CMG, ELC, ITD, ICT; test tên đầy đủ, tên phổ biến, viết tắt và alias. Đầu ra: Bộ ca tên/alias và kết quả ánh xạ ID.	Có kết quả theo từng ca, commit, nguồn và minh chứng luồng thực.	Tên hợp lệ ánh xạ đúng mã. Tên không rõ không tự chuyển sang công ty trong lượt trước.	Phân công v2 · HG-01	Cao	Đã hoàn thành	S6-G11	FinMind	6	0.75	9	Thái Quốc Hưng	Wed Nov 25 2026 07:00:00 GMT+0700 (...~~
+
+~~	S6-WBS48	Kiểm thử định danh người	Kiểm thử chức năng và tích hợp	Test người trùng tên, thiếu công ty, khác nguồn/năm và người giữ nhiều chức vụ. Kiểm tra canonical ID và định danh theo lần xuất hiện. Đầu ra: Ca trùng tên và quyết định ánh xạ có nguồn.	Có kết quả theo từng ca, commit, nguồn và minh chứng luồng thực.	Không gộp người chỉ vì giống tên; trường hợp chưa xác định được ghi rõ, không tự điền dữ kiện.	Phân công v2 · HG-02	Cao	Đã hoàn thành	S6-G11	FinMind	6	0.75	12	Thái Quốc Hưng	Wed Nov ...~~
+
+~~	S6-WBS49	Đối chiếu contract và fixture	Kiểm thử chức năng và tích hợp	Kiểm tra ID, kiểu dữ liệu, trường bắt buộc, tên gốc, span, locator và phiên nguồn. Chuẩn bị mẫu hợp lệ, thiếu trường và mâu thuẫn. Đầu ra: Fixture và bảng mapping contract.	Có kết quả theo từng ca, commit, nguồn và minh chứng luồng thực.	Cùng đầu vào cho cùng ID theo contract; fixture tái lập được và không làm mất tên/đoạn gốc.	Phân công v2 · HG-03	Cao	Đã hoàn thành	S6-G11	FinMind	6	0.5	6	Thái Quốc Hưng	Thu Nov 26 2026 07:00:...~~
+
+~~	S6-WBS50	Tài liệu registry thực thể	Hoàn thiện hồ sơ	Cập nhật contract, quy tắc alias/canonical ID, phạm vi gộp và cách xử lý trường hợp mơ hồ. Ghi phiên bản và ví dụ thật đã kiểm tra. Đầu ra: Tài liệu registry và hướng dẫn tích hợp.	Có đủ hồ sơ, đúng bản nộp, có người rà và truy được minh chứng.	Người tích hợp biết trường nào dùng để nối, khi nào được gộp và khi nào cần hỏi/duyệt lại.	Phân công v2 · HG-04	Cao	Đã hoàn thành	S6-G12	FinMind	6	0.5	11	Thái Quốc Hưng	Fri Nov 27 2026 07:00:00 GMT+070...~~
+
+~~	S6-WBS51	Kiểm thử thu thập, PDF/OCR và duyệt	Kiểm thử chức năng và tích hợp	Kiểm tra bài web, PDF có chữ, ảnh cần OCR, nội dung thiếu và đọc lỗi. Kiểm tra quyết định duyệt được giữ đúng khi đọc lại nguồn. Đầu ra: Biên bản đầu vào, nội dung trích và trạng thái duyệt.	Có kết quả theo từng ca, commit, nguồn và minh chứng luồng thực.	Bài đủ chữ được xử lý đúng; nội dung đọc lỗi không giả là thành công; quyết định duyệt có thể truy vết.	Phân công v2 · NH-01	Cao	Đã hoàn thành	S6-G11	FinMind	6	0.75	5	...~~
+
+~~	S6-WBS52	Kiểm thử nạp dữ liệu và corpus	Kiểm thử chức năng và tích hợp	Theo dõi bài đã duyệt qua chunk, embedding, database và corpus mới. Test chạy lại cùng bài, lỗi giữa chừng, retry và chuyển corpus phục vụ Chat. Đầu ra: Receipt nạp, số tài liệu/chunk và ID corpus.	Có kết quả theo từng ca, commit, nguồn và minh chứng luồng thực.	Bài nạp thành công có trong đúng corpus; retry không nhân đôi; không công bố phiên nạp dở.	Phân công v2 · NH-02	Cao	Đã hoàn thành	S6-G11	FinMind	6	1.25	3	Hồ Phạm Đăn...~~
+
+~~	S6-WBS53	Kiểm thử lịch chạy và phục hồi	Kiểm thử chức năng và tích hợp	Kiểm tra lịch Việt Nam, tiến trình trên VPS, giới hạn số bài mỗi lượt, lỗi mạng/database và retry. Ghi cấu hình, thời điểm và trạng thái lần chạy. Đầu ra: Log chạy thực tế và checklist phục hồi.	Có kết quả theo từng ca, commit, nguồn và minh chứng luồng thực.	Xác định được lần chạy đã/không hoàn tất; có cách retry an toàn và không báo thành công khi chưa nạp xong.	Phân công v2 · NH-03	Cao	Đã hoàn thành	S6-G11	FinMind	6	0.75	...~~
+
+~~	S6-WBS54	Tài liệu vận hành dữ liệu	Hoàn thiện hồ sơ	Ghi nơi lưu bài/OCR, dữ liệu nào giữ lâu dài, dữ liệu tạm, cách cập nhật corpus, xem log, chạy lại job và khôi phục sau lỗi. Đầu ra: Hướng dẫn pipeline và scheduler.	Có đủ hồ sơ, đúng bản nộp, có người rà và truy được minh chứng.	Lệnh được kiểm chứng; nêu quyền cần có và cách đối chiếu kết quả trên database/corpus; không đưa bí mật vào tài liệu.	Phân công v2 · NH-04	Cao	Đã hoàn thành	S6-G12	FinMind	6	0.5	3	Hồ Phạm Đăng Nhân	Fri Nov 27 2026 07:...~~
+
+~~	S6-WBS55	Kiểm thử Chat và hiển thị nguồn	Kiểm thử chức năng và tích hợp	Kiểm tra câu trả lời NEWS/BCTN/BCTC, số citation, link PDF đúng trang và link NEWS. Test nguồn thiếu URL, nguồn ứng viên và bằng chứng đã dùng. Đầu ra: Excel lỗi giao diện/nguồn có ảnh và mã phiên.	Có kết quả theo từng ca, commit, nguồn và minh chứng luồng thực.	Nội dung nguồn gắn đúng câu trả lời; phân biệt nguồn ứng viên với nguồn đã trích dẫn; không dựng URL hoặc trang PDF.	Phân công v2 · QU-01	Cao	Đã hoàn thành	S6-G11	F...~~
+
+~~	S6-WBS56	Kiểm thử thao tác Chat, phiên và Watchlist	Kiểm thử chức năng và tích hợp	Test gửi/dừng, gửi câu mới sau dừng, mở lại phiên và lỗi đăng nhập. Test Watchlist thêm/bỏ mã, không trùng và tài khoản A không thấy dữ liệu tài khoản B. Thử khi access token hết hạn giữa phiên và kiểm gửi lại sau refresh. Đầu ra: Ca thao tác và lỗi phiên có bước tái hiện.	Có kết quả theo từng ca, commit, nguồn và minh chứng luồng thực.	Dừng không tự hỏi lại; không để phản hồi cũ ghi vào lượt mới; lỗi phiên có hư...~~
+
+~~	S6-WBS57	Đối chiếu UI và ca nhận định xu hướng	Kiểm thử chức năng và tích hợp	Chỉ kiểm khác biệt UI làm mất/sai chức năng cần nộp. Không thiết kế lại toàn bộ UI trong sprint cuối. Chạy TR-01 và TR-02 trong quỹ test UI của Quân; kiểm tín hiệu trái chiều và thiếu dữ liệu. Đầu ra: Danh sách khác biệt quan trọng kèm ảnh và commit.	Có kết quả theo từng ca, commit, nguồn và minh chứng luồng thực.	Có quyết định giữ/đổi/thiếu. Chuyển cải tiến thẩm mỹ không chặn nộp sang backlog. Có minh chứng hai ca xu...~~
+
+~~	S6-WBS58	Hướng dẫn sử dụng và kịch bản demo	Hoàn thiện hồ sơ	Viết thao tác người dùng/Admin; chuẩn bị câu hỏi demo có nguồn, trường hợp thiếu dữ liệu và cách đọc citation. Bổ sung ảnh đúng bản nghiệm thu. Đầu ra: Hướng dẫn sử dụng và kịch bản demo.	Có đủ hồ sơ, đúng bản nộp, có người rà và truy được minh chứng.	Mỗi bước chạy được trên bản chốt; giới hạn thật được ghi rõ; không dùng ca đã thất bại làm ví dụ thành công.	Phân công v2 · QU-04	Cao	Đã hoàn thành	S6-G12	FinMind	6	0.5	6	Nguyễn Minh Quâ...~~
+
+~~	S6-WBS59	Chốt #1 Final Report Submission (Full)	Hoàn thiện hồ sơ	Ghép gói nộp đầy đủ và kiểm mục lục, tên/phiên bản, danh mục 15 mục và link. Đầu ra: Hồ sơ #1, bản nháp 27/11, bản cuối review 28/11. Người rà: Nguyễn Minh Quân. Mốc rà 28/11, kiểm nộp 29/11.	Có đủ hồ sơ, đúng bản nộp, có người rà và truy được minh chứng.	Đủ thành phần theo checklist chính thức. Tách gói nộp tổng thể với báo cáo khoa học #13.	Phân công v2 · HS-01	Cao	Đã hoàn thành	S6-G12	FinMind	6	3	6	Thái Quốc Hưng	Wed Nov 25 202...~~
+
+~~	S6-WBS61	Chốt #3 Project Plan và sprint plan	Hoàn thiện hồ sơ	Cập nhật phân công, giờ, phụ thuộc, lịch sửa/retest và mốc nộp. Thu giờ đã làm 23–24/11 và xác nhận thành viên thứ năm; cân lại nếu vượt 15h/tuần. Đầu ra: Hồ sơ #3, bản nháp 27/11, bản cuối review 28/11. Người rà: Trần Diệu Huyền. Mốc rà 28/11, kiểm nộp 29/11.	Có đủ hồ sơ, đúng bản nộp, có người rà và truy được minh chứng.	Có người chốt, tải giờ và minh chứng tiến độ; ghi giờ 23–24/11 trước khi xác nhận trần tuần.	Phân công v2 · HS-0...~~
+
+~~	S6-WBS63	Chốt #5 Thiết kế kiến trúc, database và thuật toán	Hoàn thiện hồ sơ	Ghép kiến trúc, ERD/schema, pipeline, registry và Router từ chủ module. Đầu ra: Hồ sơ #5, bản nháp 27/11, bản cuối review 28/11. Người rà: Đinh Huỳnh Vũ. Mốc rà 28/11, kiểm nộp 29/11.	Có đủ hồ sơ, đúng bản nộp, có người rà và truy được minh chứng.	Sơ đồ/field/thuật toán khớp code và dữ liệu thực tế; phân biệt PostgreSQL, Neo4j và corpus.	Phân công v2 · HS-05	Cao	Đã hoàn thành	S6-G12	FinMind	6	1.5	4	Hồ Phạm Đăng Nhân	We...~~
+
+~~	S6-WBS64	Chốt #6 UI Design	Hoàn thiện hồ sơ	Chốt màn hình của bản nộp và kiểm kê khác biệt UI ảnh hưởng chức năng. Đầu ra: Hồ sơ #6, bản nháp 27/11, bản cuối review 28/11. Người rà: Thái Quốc Hưng. Mốc rà 28/11, kiểm nộp 29/11.	Có đủ hồ sơ, đúng bản nộp, có người rà và truy được minh chứng.	Ảnh đúng commit nộp. Không lấy nhánh rollback frontend cũ làm bản đủ chức năng.	Phân công v2 · HS-06	Cao	Đã hoàn thành	S6-G12	FinMind	6	0.75	2	Trần Diệu Huyền	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Tim...~~
+
+~~	S6-WBS65	Chốt #7 Test Plan	Hoàn thiện hồ sơ	Chốt môi trường, phạm vi, cách chấm, ca giữ riêng, điều kiện vào/ra và lịch test. Chốt bản làm việc trong ngày 25/11 cùng CH-02 trước khi chạy; cập nhật theo kết quả để review ngày 28/11. Đầu ra: Hồ sơ #7, bản nháp 27/11, bản cuối review 28/11. Người rà: Trần Diệu Huyền. Mốc rà 28/11, kiểm nộp 29/11.	Có đủ hồ sơ, đúng bản nộp, có người rà và truy được minh chứng.	Có kế hoạch Admin, Watchlist, xu hướng, AI fallback, tích hợp PDF/NEWS và hồi quy.	Phân c...~~
+
+~~	S6-WBS66	Chốt #8 Test Cases và Test Data	Hoàn thiện hồ sơ	Chốt mẫu chung và dữ liệu test. Xác nhận mốc 80 ca final Sprint 6, nếu còn áp dụng thì giữ nguyên bộ đánh giá. Chốt bản làm việc trong ngày 25/11 cùng CH-02 trước khi chạy; cập nhật theo kết quả để review ngày 28/11. Đầu ra: Hồ sơ #8, bản nháp 27/11, bản cuối review 28/11. Người rà: Thái Quốc Hưng. Mốc rà 28/11, kiểm nộp 29/11.	Có đủ hồ sơ, đúng bản nộp, có người rà và truy được minh chứng.	Có ID ca, kỳ vọng, nguồn, commit, kết quả từng ...~~
+
+~~	S6-WBS67	Chốt #9 Test Report và Bug Report	Hoàn thiện hồ sơ	Tổng hợp theo nội dung/nguồn và mức lỗi. Ghi chủ lỗi, hạn bản sửa và người retest. Lập khung báo cáo trước khi chạy; cập nhật từ kết quả test, bug và retest. Đầu ra: Hồ sơ #9, bản nháp 27/11, bản cuối review 28/11. Người rà: Trần Diệu Huyền. Mốc rà 28/11, kiểm nộp 29/11.	Có đủ hồ sơ, đúng bản nộp, có người rà và truy được minh chứng.	Phân biệt đạt/chưa đạt/bị chặn/chưa chạy; có kết quả trên commit chốt và lỗi còn mở.	Phân công v2 · HS-...~~
+
+~~	S6-WBS68	Chốt #10 Biên bản họp và minh chứng teamwork	Hoàn thiện hồ sơ	Tập hợp quyết định, người tham gia, phân công và minh chứng phối hợp. Đầu ra: Hồ sơ #10, bản nháp 27/11, bản cuối review 28/11. Người rà: Hồ Phạm Đăng Nhân. Mốc rà 28/11, kiểm nộp 29/11.	Có đủ hồ sơ, đúng bản nộp, có người rà và truy được minh chứng.	Dùng minh chứng thật và đúng thời điểm, không tạo lại sự kiện chưa xảy ra.	Phân công v2 · HS-10	Cao	Đã hoàn thành	S6-G12	FinMind	6	0.5	4	Nguyễn Minh Quân	Wed Nov 25 2026 07:00:0...~~
+
+~~	S6-WBS69	Chốt #11 Code Standards và chuẩn đã áp dụng	Hoàn thiện hồ sơ	Mô tả chuẩn thực tế về code, test, API/contract, dữ liệu, bí mật và Git. Đầu ra: Hồ sơ #11, bản nháp 27/11, bản cuối review 28/11. Người rà: Đinh Huỳnh Vũ. Mốc rà 28/11, kiểm nộp 29/11.	Có đủ hồ sơ, đúng bản nộp, có người rà và truy được minh chứng.	Có dẫn chứng trong repository; không liệt kê chuẩn chưa áp dụng như đã đạt.	Phân công v2 · HS-11	Cao	Đã hoàn thành	S6-G12	FinMind	6	0.75	5	Hồ Phạm Đăng Nhân	Wed Nov 25 2026 07:00:...~~
+
+~~	S6-WBS70	Chốt #12 Reflection và 360 Peer Evaluation	Hoàn thiện hồ sơ	Thu phần đánh giá do từng thành viên tự viết; kiểm đủ mẫu và người nộp. Đầu ra: Hồ sơ #12, bản nháp 27/11, bản cuối review 28/11. Người rà: Hồ Phạm Đăng Nhân. Mốc rà 28/11, kiểm nộp 29/11.	Có đủ hồ sơ, đúng bản nộp, có người rà và truy được minh chứng.	Đủ phần cá nhân theo mẫu. Mỗi người tự xác nhận nội dung; không viết hộ đánh giá để giả hoàn tất.	Phân công v2 · HS-12	Cao	Đã hoàn thành	S6-G12	FinMind	6	0.5	15	Nguyễn Minh Quân...~~
+
+~~	S6-WBS71	Chốt #13 Technical Report dạng báo cáo khoa học	Hoàn thiện hồ sơ	Ghép bài báo kỹ thuật từ phần của từng chủ module: vấn đề, phương pháp, đánh giá, giới hạn và nguồn tham khảo. Đầu ra: Hồ sơ #13, bản nháp 27/11, bản cuối review 28/11. Người rà: Nguyễn Minh Quân. Mốc rà 28/11, kiểm nộp 29/11.	Có đủ hồ sơ, đúng bản nộp, có người rà và truy được minh chứng.	Kết quả/số liệu có minh chứng. Định dạng theo yêu cầu giảng viên; không gộp nhầm với gói #1.	Phân công v2 · HS-13	Cao	Đã hoàn thành	S6...~~
+
+~~	S6-WBS72	Chốt #14 Source Code	Hoàn thiện hồ sơ	Chốt branch/commit/tag, hướng dẫn chạy, phụ thuộc và cấu hình mẫu. Đầu ra: Hồ sơ #14, bản nháp 27/11, bản cuối review 28/11. Người rà: Đinh Huỳnh Vũ. Mốc rà 28/11, kiểm nộp 29/11.	Có đủ hồ sơ, đúng bản nộp, có người rà và truy được minh chứng.	Clone/cài/build được trong điều kiện đã ghi; không kèm mật khẩu/key hoặc dữ liệu riêng.	Phân công v2 · HS-14	Cao	Đã hoàn thành	S6-G12	FinMind	6	0.5	13	Hồ Phạm Đăng Nhân	Wed Nov 25 2026 07:00:00 GMT+0700 (Indo...~~
+
+~~	S6-WBS73	Chốt #15 Tài liệu và slides sau chỉnh sửa	Hoàn thiện hồ sơ	Tổng hợp góp ý, cập nhật slides và kịch bản demo; đối chiếu số liệu với báo cáo cuối. Đầu ra: Hồ sơ #15, bản nháp 27/11, bản cuối review 28/11. Người rà: Hồ Phạm Đăng Nhân. Mốc rà 28/11, kiểm nộp 29/11.	Có đủ hồ sơ, đúng bản nộp, có người rà và truy được minh chứng.	Nội dung/ảnh cùng bản nộp; link mở được và quyền truy cập đúng.	Phân công v2 · HS-15	Cao	Đã hoàn thành	S6-G12	FinMind	6	1.5		Nguyễn Minh Quân	Wed Nov 25 2026 07:00:...~~
+
+~~	S6-WBS74	Sửa lỗi chặn nộp trong module — Vũ	Sửa lỗi và hồi quy	Chỉ nhận lỗi có bước tái hiện. Ghi mã bug, hạn bản sửa, commit và người retest vào Bug\_report. Báo lại nếu vượt quỹ giờ. Đầu ra: Bản sửa có commit và mã bug.	Lỗi chặn nộp có chủ sửa, hạn, commit và người retest độc lập.	Không tự ghi đóng lỗi. Người kiểm thử độc lập kiểm tra lại; chưa sửa xong ghi lỗi còn mở.	Phân công v2 · FIX-1	Cao	Đã hoàn thành	S6-G13	FinMind	6	2		Đinh Huỳnh Vũ	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	Fr...~~
+
+~~	S6-WBS75	Retest và hồi quy sau sửa — Vũ	Sửa lỗi và hồi quy	Chạy ngay khi có bản sửa; dành 27–28/11 cho ca lỗi và luồng liên quan. Ghi kết quả trên commit mới, đối chiếu nội dung và bằng chứng. Đầu ra: Kết quả retest, hồi quy và ca chưa chạy.	Lỗi chặn nộp có chủ sửa, hạn, commit và người retest độc lập.	Có người retest khác người sửa. Lỗi chặn nộp còn mở được trình nhóm quyết định, không tự đánh đạt.	Phân công v2 · RET-1	Cao	Đã hoàn thành	S6-G13	FinMind	6	1.25		Đinh Huỳnh Vũ	Fri Nov 27 2026 07:0...~~
+
+~~	S6-WBS76	Sửa lỗi chặn nộp trong module — Huyền	Sửa lỗi và hồi quy	Chỉ nhận lỗi có bước tái hiện. Ghi mã bug, hạn bản sửa, commit và người retest vào Bug\_report. Báo lại nếu vượt quỹ giờ. Đầu ra: Bản sửa có commit và mã bug.	Lỗi chặn nộp có chủ sửa, hạn, commit và người retest độc lập.	Không tự ghi đóng lỗi. Người kiểm thử độc lập kiểm tra lại; chưa sửa xong ghi lỗi còn mở.	Phân công v2 · FIX-2	Cao	Đã hoàn thành	S6-G13	FinMind	6	2		Trần Diệu Huyền	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Tim...~~
+
+~~	S6-WBS77	Retest và hồi quy sau sửa — Huyền	Sửa lỗi và hồi quy	Chạy ngay khi có bản sửa; dành 27–28/11 cho ca lỗi và luồng liên quan. Ghi kết quả trên commit mới, đối chiếu nội dung và bằng chứng. Đầu ra: Kết quả retest, hồi quy và ca chưa chạy.	Lỗi chặn nộp có chủ sửa, hạn, commit và người retest độc lập.	Có người retest khác người sửa. Lỗi chặn nộp còn mở được trình nhóm quyết định, không tự đánh đạt.	Phân công v2 · RET-2	Cao	Đã hoàn thành	S6-G13	FinMind	6	1.25		Trần Diệu Huyền	Fri Nov 27 2026...~~
+
+~~	S6-WBS78	Sửa lỗi chặn nộp trong module — Hưng	Sửa lỗi và hồi quy	Chỉ nhận lỗi có bước tái hiện. Ghi mã bug, hạn bản sửa, commit và người retest vào Bug\_report. Báo lại nếu vượt quỹ giờ. Đầu ra: Bản sửa có commit và mã bug.	Lỗi chặn nộp có chủ sửa, hạn, commit và người retest độc lập.	Không tự ghi đóng lỗi. Người kiểm thử độc lập kiểm tra lại; chưa sửa xong ghi lỗi còn mở.	Phân công v2 · FIX-3	Cao	Đã hoàn thành	S6-G13	FinMind	6	1.5		Thái Quốc Hưng	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Tim...~~
+
+~~	S6-WBS79	Retest và hồi quy sau sửa — Hưng	Sửa lỗi và hồi quy	Chạy ngay khi có bản sửa; dành 27–28/11 cho ca lỗi và luồng liên quan. Ghi kết quả trên commit mới, đối chiếu nội dung và bằng chứng. Đầu ra: Kết quả retest, hồi quy và ca chưa chạy.	Lỗi chặn nộp có chủ sửa, hạn, commit và người retest độc lập.	Có người retest khác người sửa. Lỗi chặn nộp còn mở được trình nhóm quyết định, không tự đánh đạt.	Phân công v2 · RET-3	Cao	Đã hoàn thành	S6-G13	FinMind	6	1		Thái Quốc Hưng	Fri Nov 27 2026 07:0...~~
+
+~~	S6-WBS80	Sửa lỗi chặn nộp trong module — Nhân	Sửa lỗi và hồi quy	Chỉ nhận lỗi có bước tái hiện. Ghi mã bug, hạn bản sửa, commit và người retest vào Bug\_report. Báo lại nếu vượt quỹ giờ. Đầu ra: Bản sửa có commit và mã bug.	Lỗi chặn nộp có chủ sửa, hạn, commit và người retest độc lập.	Không tự ghi đóng lỗi. Người kiểm thử độc lập kiểm tra lại; chưa sửa xong ghi lỗi còn mở.	Phân công v2 · FIX-4	Cao	Đã hoàn thành	S6-G13	FinMind	6	2		Hồ Phạm Đăng Nhân	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Ti...~~
+
+~~	S6-WBS81	Retest và hồi quy sau sửa — Nhân	Sửa lỗi và hồi quy	Chạy ngay khi có bản sửa; dành 27–28/11 cho ca lỗi và luồng liên quan. Ghi kết quả trên commit mới, đối chiếu nội dung và bằng chứng. Đầu ra: Kết quả retest, hồi quy và ca chưa chạy.	Lỗi chặn nộp có chủ sửa, hạn, commit và người retest độc lập.	Có người retest khác người sửa. Lỗi chặn nộp còn mở được trình nhóm quyết định, không tự đánh đạt.	Phân công v2 · RET-4	Cao	Đã hoàn thành	S6-G13	FinMind	6	1.25		Hồ Phạm Đăng Nhân	Fri Nov 27 202...~~
+
+~~	S6-WBS82	Sửa lỗi chặn nộp trong module — Quân	Sửa lỗi và hồi quy	Chỉ nhận lỗi có bước tái hiện. Ghi mã bug, hạn bản sửa, commit và người retest vào Bug\_report. Báo lại nếu vượt quỹ giờ. Đầu ra: Bản sửa có commit và mã bug.	Lỗi chặn nộp có chủ sửa, hạn, commit và người retest độc lập.	Không tự ghi đóng lỗi. Người kiểm thử độc lập kiểm tra lại; chưa sửa xong ghi lỗi còn mở.	Phân công v2 · FIX-5	Cao	Đã hoàn thành	S6-G13	FinMind	6	2		Nguyễn Minh Quân	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Tim...~~
+
+~~	S6-WBS83	Retest và hồi quy sau sửa — Quân	Sửa lỗi và hồi quy	Chạy ngay khi có bản sửa; dành 27–28/11 cho ca lỗi và luồng liên quan. Ghi kết quả trên commit mới, đối chiếu nội dung và bằng chứng. Đầu ra: Kết quả retest, hồi quy và ca chưa chạy.	Lỗi chặn nộp có chủ sửa, hạn, commit và người retest độc lập.	Có người retest khác người sửa. Lỗi chặn nộp còn mở được trình nhóm quyết định, không tự đánh đạt.	Phân công v2 · RET-5	Cao	Đã hoàn thành	S6-G13	FinMind	6	1.5		Nguyễn Minh Quân	Fri Nov 27 2026 ...~~
+
+~~	S6-WBS84	Nghiệm thu tích hợp NEWS và BCTN	Kiểm thử chức năng và tích hợp	Nhân, Vũ, Hưng, Huyền; Quân ghi nhận UI Chạy một nguồn NEWS và một PDF/BCTN từ đầu vào đến duyệt, lưu, graph/vector và Chat. Đối chiếu ID, locator, review, corpus và citation ở từng bước. Phân bổ giờ: Vũ 0,75h, Huyền 0,75h, Hưng 0,75h, Nhân 0,75h, Quân 0,5h. Đầu ra: Hai biên bản luồng thật và receipt/trace.	Có kết quả theo từng ca, commit, nguồn và minh chứng luồng thực.	Nguồn chưa duyệt không thành kết luận chính thức. NE...~~
+
+~~	S6-WBS85	Phân loại lỗi vượt ranh giới module	Sửa lỗi và hồi quy	Chỉ người phát hiện và chủ module liên quan. Mỗi bug chặn nộp phải có chủ sửa, hạn có bản sửa, người retest, hạn retest và commit. Dùng Bug\_report; bản sửa ưu tiên có trong 26–27/11. Phân bổ giờ: Vũ 0,25h, Huyền 0,25h, Hưng 0,25h, Nhân 0,25h, Quân 0,25h. Vũ điều phối phân loại. Mỗi lỗi do chủ module tương ứng sửa. Đầu ra: Danh sách lỗi có một người nhận chính.	Lỗi chặn nộp có chủ sửa, hạn, commit và người retest độc lập.	Không giao...~~
+
+~~	S6-WBS86	Kiểm tra lại sau sửa và giữ riêng ca nghiệm thu	Sửa lỗi và hồi quy	Người sửa và người kiểm thử độc lập. Chạy retest ngay khi có bản sửa; giữ thời gian 27–28/11 cho hồi quy. Quỹ giờ đã tính trong các task RET, không tính lại tại đây. Phân bổ giờ: Vũ 0h, Huyền 0h, Hưng 0h, Nhân 0h, Quân 0h. Đầu ra: Kết quả trước/sau và lỗi còn mở.	Lỗi chặn nộp có chủ sửa, hạn, commit và người retest độc lập.	Không chấm đạt chỉ vì có câu trả lời. Ca đã xem để sửa không được tính là đề giữ riêng.	Phân công...~~
+
+~~	S6-WBS87	Rà gói nộp và xác nhận gửi	Rà gói nộp và xác nhận gửi	Cả 5 người kiểm đủ 15 mục, mở thử file/link và quyền truy cập. Việc soạn/ghép hồ sơ đã giao từ 25/11 và chốt bản review 28/11. Phân bổ giờ: Vũ 0,5h, Huyền 0,5h, Hưng 0,5h, Nhân 0,5h, Quân 0,5h. Đầu ra: Checklist nộp, link truy cập và xác nhận gửi.	Đủ 15 mục bắt buộc, mở được file và có minh chứng đã gửi.	Không còn file thiếu/link hỏng/quyền sai. Ghi rõ ngoại lệ được nhóm chấp nhận và minh chứng nộp.	Phân công v2 · CH-06	Cao	Đã hoàn ...~~
+
+~~								5	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Đã hoàn thành	120	133.5	36 task chi tiết; lịch và phân công đề xuất.~~
+
+~~								6	Mon Nov 23 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Dec 06 2026 07:00:00 GMT+0700 (Indochina Time)	Đã hoàn thành	62.25	264	36 task chi tiết; lịch và phân công đề xuất.~~
+
+~~	Số task	40	Giờ dự kiến	120	Tổng giờ thực tế đã ghi	133.5																							~~
+
+~~	Sprint 5	S5-WBS01.1	S5-G01	1	Tái hiện lỗi hỏi chức vụ và BCTN	Đinh Huỳnh Vũ	Đã hoàn thành	3	6	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Chạy hai câu hỏi trên Web Chat, đối chiếu graph và BCTN trong DB, ghi trace từ router tới truy xuất.	Có hai câu mẫu, dữ liệu đối chiếu và bước chọn sai nguồn hoặc chặn tìm kiếm.	Dữ liệu Sprint 4		3	3												~~
+
+~~	Sprint 5	S5-WBS02.1	S5-G01	1	Tìm điều kiện chặn câu hỏi BCTN	Đinh Huỳnh Vũ	Đã hoàn thành	2	3	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Theo dõi luồng từ nhận câu hỏi đến bộ lọc tài liệu, chỉ ra điều kiện chặn.	Tái hiện bằng một BCTN có trong DB và xác định đúng bước chặn.	S5-WBS01.1				3											~~
+
+~~	Sprint 5	S5-WBS05.2	S5-G03	1	Nối nhánh GRAPH với Neo4j qua adapter hiện có	Đinh Huỳnh Vũ	Đã hoàn thành	3	3	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Dùng graph adapter để lấy quan hệ đã duyệt, chức vụ và nguồn tương ứng.	Câu hỏi chức vụ trả đúng người, chức vụ và bằng chứng.	S5-WBS05.1, graph có dữ liệu đã duyệt					3										~~
+
+~~	Sprint 5	S5-WBS02.3	S5-G01	1	Kiểm thử truy xuất BCTN bằng dữ liệu thật	Đinh Huỳnh Vũ	Đã hoàn thành	2	9	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Thử BCTN có nguồn, sai kỳ, thiếu tài liệu và không có quyền.	Ca có quyền lấy đúng đoạn. Các ca còn lại phản hồi đúng tình trạng.	S5-WBS02.2						3			3	3					~~
+
+~~	Sprint 5	S5-WBS14	S5-G09	2	Hoàn thiện trang Admin quản lý quyền truy cập	Đinh Huỳnh Vũ	Đã hoàn thành	4		Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Bổ sung màn hình danh sách người dùng và vai trò. Nối chức năng cập nhật quyền bằng API hiện có, hiển thị lỗi và yêu cầu xác nhận trước khi đổi quyền.	Admin xem và cập nhật được vai trò hợp lệ. Tài khoản thường bị chặn cả ở UI lẫn API. Có ca kiểm thử quyền và lỗi cập nhật.	Luồng đăng nhập và ...~~
+
+~~	Sprint 5	S5-WBS15	S5-G09	2	Hoàn thiện danh sách theo dõi doanh nghiệp (Watchlist)	Đinh Huỳnh Vũ	Đã hoàn thành	4		Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Cho người dùng thêm hoặc bỏ doanh nghiệp theo mã, xem giá và biến động gần nhất, kỳ BCTC mới nhất và nhận định xu hướng khi có dữ liệu. Gắn liên kết mở chi tiết doanh nghiệp.	Thêm và bỏ mã được, danh sách giữ đúng theo tài khoản sau khi tải lại. Giá, kỳ BCTC và xu hướng khớp mã. Có t...~~
+
+~~	Sprint 5	S5-WBS04.3	S5-G02	1	Tạo và Chạy bộ câu kiểm thử router	Huyền	Đã hoàn thành	3	3	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Chạy bộ test riêng và ghi nhãn, điểm, lý do và nhánh.	Có bảng kỳ vọng và thực tế, gồm câu chức vụ, kết hợp và thiếu dữ kiện. Có bộ kiểm thử bao phủ 90% coverage, và phải đạt từ 90% tỷ lệ thành công thì mới được pass  .	S5-WBS04.2, S5-WBS03.2															~~
+
+~~	Sprint 5	S5-WBS05.3	S5-G03	1	Kiểm thử graph thật, graph rỗng và lỗi kết nối	Huyền	Đã hoàn thành	2	2.5	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Chạy ca có dữ liệu, không có quan hệ và lỗi Neo4j trên luồng Web Chat.	Trace xác nhận gọi graph thật. Chat phân biệt rỗng và lỗi truy xuất.	S5-WBS05.2															~~
+
+~~	Sprint 5	S5-WBS07.1	S5-G05	1	Chốt điều kiện fallback và JSON phân loại	Huyền	Đã hoàn thành	2	2.5	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Quy định điểm thấp, hai nhóm sát nhau hoặc lỗi phân loại. Chốt nhãn cho phép và ngữ cảnh tối thiểu gửi đi.	Có contract phân loại và quy tắc kiểm tra kết quả.	S5-WBS03.1, S5-WBS04.2															~~
+
+~~	Sprint 5	S5-WBS07.3	S5-G05	1	Kiểm thử fallback và trường hợp cả hai bước thất bại	Huyền	Đã hoàn thành	2	2	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Thử AI trả đúng, sai nhãn, timeout và câu rõ ý định.	Ca thất bại hỏi lại. Câu rõ ý định xử lý nội bộ.	S5-WBS07.2															~~
+
+~~	Sprint 5	S5-WBS04.2	S5-G02	1	Đặt ngưỡng tin cậy và quy tắc chọn nhánh	Huyền 	Đã hoàn thành	3	3.5	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Dùng điểm cao nhất, khoảng cách hai nhóm đầu và thông tin công ty/kỳ để chọn nhánh, hỏi lại hoặc báo cần fallback.	Có đầu ra VECTOR, GRAPH, BOTH, ASK\_CLARIFICATION hoặc tín hiệu fallback theo từng ca.	S5-WBS04.1															~~
+
+~~	Sprint 5	S5-WBS02.2	S5-G01	1	Chuẩn hóa loại tài liệu và bộ lọc BCTN	Nguyễn Minh Quân	Đã hoàn thành	5		Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Ánh xạ BCTN, báo cáo thường niên và annual report về cùng loại. Truyền mã công ty và kỳ xuống tìm kiếm.	Ba cách gọi đi cùng bộ lọc và giữ đúng mã công ty, kỳ.	S5-WBS02.1		4													~~
+
+~~	Sprint 5	S5-WBS06.1	S5-G04	1	Dùng cơ chế refresh token chung cho request Chat	Nguyễn Minh Quân	Đã hoàn thành	3	3	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Nối request Chat vào luồng auth chung và thử lại có kiểm soát khi nhận 401.	Phiên hợp lệ tiếp tục dùng được sau refresh.	Có thể làm độc lập			3												~~
+
+~~	Sprint 5	S5-WBS06.2	S5-G04	1	Kiểm tra refresh thất bại và chống gửi trùng	Nguyễn Minh Quân	Đã hoàn thành	3	2	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Thử nhiều request 401, refresh hết hạn và gửi lại tin nhắn.	Không tạo hai tin. Khi refresh hết hạn, yêu cầu đăng nhập lại.	S5-WBS06.1				2											~~
+
+~~	Sprint 5	S5-WBS08.2	S5-G06	1	Lấy chỉ tiêu từ các kỳ BCTC 	Nguyễn Minh Quân	Đã hoàn thành	4	3	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Lấy doanh thu, lợi nhuận, dòng tiền nếu có. Ghi kỳ, đơn vị, ngày công bố nếu có và đoạn nguồn. 	Có số liệu theo kỳ cùng bằng chứng gốc.	Dữ liệu BCTC					3										~~
+
+~~	Sprint 5	S5-WBS01.2	S5-G01	1	Tái hiện lỗi hội thoại và hết hạn token	Nhân	Đã hoàn thành	2	2	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Chạy hội thoại nhiều lượt và gửi tin sau khi access token hết hạn.	Có hai ca tái hiện cùng kết quả thực tế và kỳ vọng.	Web Chat hiện có		2													~~
+
+~~	Sprint 5	S5-WBS03.1	S5-G02	1	Chốt nhãn ý định và ranh giới giữa các nhãn	Nhân	Đã hoàn thành	2	3	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Định nghĩa nhãn số liệu, BCTC/BCTN, News, chức vụ, quan hệ, xu hướng và kết hợp.	Có bảng nhãn và ví dụ phân biệt các ý định dễ nhầm.	—		1	2												~~
+
+~~	Sprint 5	S5-WBS03.2	S5-G02	1	Soạn cụm từ mẫu và bộ câu kiểm thử riêng	Nhân	Đã hoàn thành	4	4	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Viết mẫu có dấu, không dấu, viết tắt và cặp dễ nhầm. Tách câu kiểm thử khỏi thư viện dùng để đối chiếu.	Có bộ mẫu gắn nhãn và bộ test riêng, gồm hỏi chức vụ so với hỏi tin bổ nhiệm.	S5-WBS03.1			1	3											~~
+
+~~	Sprint 5	S5-WBS03.3	S5-G02	1	Vector hóa và lưu phiên bản thư viện	Nhân	Đã hoàn thành	2	3	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Tạo vector cho các câu mẫu và lưu nhãn, phiên bản thư viện và embedding.	Có dữ liệu vector và thông tin phiên bản để tái tạo.	S5-WBS03.2					3										~~
+
+~~	Sprint 5	S5-WBS04.1	S5-G02	1	Đối chiếu vector câu hỏi với thư viện	Nhân	Đã hoàn thành	3	3	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Dùng cùng mô hình embedding để tính độ tương đồng và lấy nhóm ý định gần nhất.	Trả được các nhóm gần nhất và điểm tương đồng.	S5-WBS03.3						3									~~
+
+~~	Sprint 5	S5-WBS09.1	S5-G07	2	Kế thừa công ty, kỳ và chủ đề giữa các lượt	Nhân	Đã hoàn thành	3	5	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Dùng phạm vi hội thoại hiện tại, ưu tiên công ty hoặc kỳ mới nếu người dùng thay đổi.	Câu nối tiếp giữ đúng phạm vi và chuyển phạm vi khi được yêu cầu.	S5-WBS05.1		3	2												~~
+
+~~	Sprint 5	S5-WBS09.2	S5-G07	2	Xử lý liệt kê và giới thiệu tổng quan	Nhân	Đã hoàn thành	3	3	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Liệt kê nội dung đang nói. Tổng quan đúng doanh nghiệp và truy xuất thêm khi cần.	Hai câu mẫu chạy đúng trong phiên nhiều lượt.	S5-WBS09.1			3												~~
+
+~~	Sprint 5	S5-WBS09.3	S5-G07	2	Xử lý tổng hợp nãy giờ	Nhân	Đã hoàn thành	3	3	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Tóm tắt nội dung phiên hiện tại và giữ các nguồn đã dẫn.	Không lẫn nội dung giữa các phiên, nguồn còn đối chiếu được.	S5-WBS09.1				3											~~
+
+~~	Sprint 5	S5-WBS13.2	S5-G09	2	Đánh giá router và fallback trên bộ câu riêng	Nhân	Đã hoàn thành	3	3	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Đo tỷ lệ chọn đúng nhánh, câu hay nhầm, số lần fallback và thời gian phản hồi.	Có kết quả trên cùng bộ câu để đối chiếu.	S5-WBS04.3, S5-WBS07.3				3											~~
+
+~~	Sprint 5	S5-WBS07.2	S5-G05	1	Nối AI bên thứ ba vào bước phân loại	Thái Quốc Hưng	Đã hoàn thành	3	3	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Gọi AI khi cần, giới hạn thời gian, xác thực nhãn và chuyển kết quả về router FinMind. Chuẩn bị bằng phản hồi mẫu.	Nhãn hợp lệ tiếp tục truy xuất trong FinMind. Trace ghi lần gọi.	S5-WBS07.1		3													~~
+
+~~	Sprint 5	S5-WBS08.1	S5-G06	1	Chuẩn bị chuỗi giá theo mã doanh nghiệp	Thái Quốc Hưng	Đã hoàn thành	3	5	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Chốt khoảng giá, lấy ngày đầu/cuối, số phiên và nguồn theo mã.	Có chuỗi giá mẫu và mức biến động truy được nguồn.	Dữ liệu giá hiện có			3		2										~~
+
+~~	Sprint 5	S5-WBS08.3	S5-G06	1	Chuẩn hóa đầu vào cho mô hình xu hướng	Thái Quốc Hưng	Đã hoàn thành	3	6	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Ghép mã, chuẩn hóa đơn vị và chọn kỳ so sánh tương đương. Đánh dấu thiếu dữ liệu.	Có đầu vào theo doanh nghiệp, kỳ, đơn vị và trạng thái đủ dữ liệu.	S5-WBS08.1, S5-WBS08.2				3	1	2									~~
+
+~~	Sprint 5	S5-WBS10.1	S5-G06	2	Tính nhóm tín hiệu giá	Thái Quốc Hưng	Đã hoàn thành	3	6	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Tính biến động theo khoảng đã chốt và đánh dấu thiếu phiên hoặc thiếu giá.	Có tín hiệu giá và dữ liệu dùng để tính.	S5-WBS08.1, S5-WBS08.3									3				3		~~
+
+~~	Sprint 5	S5-WBS11.1	S5-G06	2	Nối ý định xu hướng với mô hình nhận định	Thái Quốc Hưng	Đã hoàn thành	3	3	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Khi nhận diện câu hỏi xu hướng, gọi mô hình với đúng mã và phạm vi. Chuẩn bị bằng kết quả mẫu trước.	Trace xác nhận Chat gọi mô hình đúng đầu vào.	S5-WBS04.2, S5-WBS05.1, S5-WBS10.3 để nghiệm thu thật										3					~~
+
+~~	Sprint 5	S5-WBS11.2	S5-G06	2	Hiển thị nhận định xu hướng trong Chat	Thái Quốc Hưng	Đã hoàn thành	4	4	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Tách diễn biến giá và tình hình tài chính, ghi kỳ, chỉ tiêu, nguồn và phần còn thiếu.	Chat đưa nhận định đúng công ty, kỳ và có nguồn kiểm tra được.	S5-WBS11.1, S5-WBS10.3											3	1			~~
+
+~~	Sprint 5	S5-WBS12.1	S5-G08	2	Định dạng câu trả lời theo yêu cầu	Thái Quốc Hưng	Đã hoàn thành	3	2	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Dùng danh sách cho liệt kê, bảng cho so sánh và tóm tắt cho tổng quan.	Câu trả lời có đúng cấu trúc người dùng yêu cầu.	S5-WBS09.2, S5-WBS09.3 cho ca nối tiếp												2			~~
+
+~~	Sprint 5	S5-WBS10.2	S5-G06	2	Tính nhóm tín hiệu tài chính	Đinh Huỳnh Vũ	Đã hoàn thành	4	3	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Tính thay đổi doanh thu, lợi nhuận và dòng tiền khi có kỳ tương đương.	Có tín hiệu từng chỉ tiêu và nguồn tương ứng.	S5-WBS08.2, S5-WBS08.3									3						~~
+
+~~	Sprint 5	S5-WBS10.3	S5-G06	2	Gộp tín hiệu và trả nhãn xu hướng	Thái Quốc Hưng	Đã hoàn thành	3	3	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Dùng quy tắc chấm điểm giải thích được để gộp tín hiệu giá và tài chính.	Trả đi lên, đi xuống, trái chiều hoặc chưa đủ dữ liệu. Ca trái chiều thể hiện hai tín hiệu riêng.	S5-WBS10.1, S5-WBS10.2										3					~~
+
+~~	Sprint 5	S5-WBS10.4	S5-G06	2	Kiểm thử quy tắc chấm điểm	Đinh Huỳnh Vũ	Đã hoàn thành	2	3	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Thử cùng tăng, cùng giảm, trái chiều và thiếu kỳ.	Mỗi nhãn giải thích được bằng số liệu đầu vào.	S5-WBS10.3											3				~~
+
+~~	Sprint 5	S5-WBS12.2	S5-G08	2	Ghép bằng chứng graph và tài liệu cho BOTH	Nhân	Đã hoàn thành	4	3	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Ghép kết quả theo đúng mã công ty và kỳ, gắn citation sát nhận định.	Cả hai loại bằng chứng được dùng đúng phạm vi và nguồn.	S5-WBS05.2, nhánh Vector hiện có												3			~~
+
+~~	Sprint 5	S5-WBS12.3	S5-G08	2	Xử lý kết quả rỗng, thiếu nguồn và lỗi một nhánh	Huyền 	Đã hoàn thành	3	3	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Chỉ trình bày phần có căn cứ, ghi rõ phần còn thiếu và thử ca fallback thất bại.	Câu trả lời phân biệt rỗng, thiếu bằng chứng và lỗi nhánh.	S5-WBS07.3, S5-WBS12.1, S5-WBS12.2												3			~~
+
+~~	Sprint 5	S5-WBS13.1	S5-G09	2	Chạy hồi quy bốn lỗi Sprint 4 trên Web Chat	Huyền 	Đã hoàn thành	4	3	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Chạy lại ca chức vụ, BCTN, ngữ cảnh và token hết hạn.	Có kết quả pass/fail và trace cho đủ bốn lỗi.	S5-WBS02.3, S5-WBS05.3, S5-WBS06.2, S5-WBS09.2, S5-WBS09.3											3				~~
+
+~~	Sprint 5	S5-WBS13.3	S5-G09	2	Đối chiếu nhận định xu hướng và citation	Nguyễn Minh Quân	Đã hoàn thành	3	3	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Đối chiếu giá và BCTC gốc cho ca đủ dữ liệu, trái chiều và thiếu dữ liệu.	Số liệu, kỳ, nhãn và citation khớp nguồn ở các ca thử.	S5-WBS10.4, S5-WBS11.2, S5-WBS12.2											3				~~
+
+~~	Sprint 5	S5-WBS13.4	S5-G09	2	Chuẩn bị kịch bản demo và tổng hợp lỗi còn lại	Nguyễn Minh Quân	Đã hoàn thành	2	6	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Tập hợp câu hỏi demo, kỳ vọng, kết quả thực tế, trace và lỗi còn mở.	Có kịch bản demo toàn luồng và danh sách lỗi còn mở.	S5-WBS13.1, S5-WBS13.2, S5-WBS13.3												3	3		~~
+
+~~					Tổng giờ theo task			120	133.5																				~~
+
+~~					Giờ đã ghi theo ngày				124							16	17	17	15	11	0	0	9	9	12	12	6	0	0~~
+
+~~					Chênh kế hoạch task − kế hoạch ngày: -30 h. Chênh giờ thực tế theo task − giờ ghi theo ngày: 9,5 h.																								~~
+
+~~Đường theo ngày gồm 40 task ước tính (33 theo nhật ký giờ, 7 theo deadline).												~~
+
+~~Giờ thực tế	133.5	Bắt đầu	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Kết thúc	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Done sau sprint	0					~~
+
+~~Chênh lệch giữa giờ thực tế trên backlog và giờ đã phân theo ngày đến hôm nay: 9,5h.												~~
+
+~~										S5-WBS02.3	Tue Nov 17 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~										S5-WBS14	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: deadline~~
+
+~~										S5-WBS15	Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: deadline~~
+
+~~										S5-WBS04.3	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: deadline~~
+
+~~										S5-WBS05.3	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: deadline~~
+
+~~										S5-WBS07.1	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: deadline~~
+
+~~										S5-WBS07.3	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: deadline~~
+
+~~										S5-WBS04.2	Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: deadline~~
+
+~~										S5-WBS02.2	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~										S5-WBS06.1	Tue Nov 10 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~										S5-WBS06.2	Wed Nov 11 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~										S5-WBS08.2	Thu Nov 12 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~Ưu tiên ngày thực tế ở cột P, rồi ngày cuối có ghi giờ, rồi deadline. Xem nguồn từng task ở cột K–M. Hàng Hiện tại lấy trạng thái từ backlog.										S5-WBS03.2	Wed Nov 11 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~Ngày	Phạm vi (task)	Done theo ngày\*	Done lũy kế\*	Task còn lại\*	Còn lại theo kế hoạch	Giờ thực tế/ngày	Giờ thực tế lũy kế	Done theo kế hoạch		S5-WBS03.3	Thu Nov 12 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~Sun Nov 08 2026 07:00:00 GMT+0700 (Indochina Time)	40		0	40	40			0		S5-WBS04.1	Fri Nov 13 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	40	3	3	37	37.14	16	16	2.86		S5-WBS09.1	Tue Nov 10 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~Tue Nov 10 2026 07:00:00 GMT+0700 (Indochina Time)	40	5	8	32	34.29	17	33	5.71		S5-WBS09.2	Tue Nov 10 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~Wed Nov 11 2026 07:00:00 GMT+0700 (Indochina Time)	40	5	13	27	31.43	17	50	8.57		S5-WBS09.3	Wed Nov 11 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~Thu Nov 12 2026 07:00:00 GMT+0700 (Indochina Time)	40	4	17	23	28.57	15	65	11.43		S5-WBS13.2	Wed Nov 11 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~Fri Nov 13 2026 07:00:00 GMT+0700 (Indochina Time)	40	3	20	20	25.71	11	76	14.29		S5-WBS05.1	Fri Nov 13 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~Sat Nov 14 2026 07:00:00 GMT+0700 (Indochina Time)	40	0	20	20	22.86		76	17.14		S5-WBS07.2	Mon Nov 09 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~Sun Nov 15 2026 07:00:00 GMT+0700 (Indochina Time)	40	5	25	15	20		76	20		S5-WBS08.1	Thu Nov 12 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	40	1	26	14	17.14	9	85	22.86		S5-WBS08.3	Fri Nov 13 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~Tue Nov 17 2026 07:00:00 GMT+0700 (Indochina Time)	40	3	29	11	14.29	9	94	25.71		S5-WBS05.2	Thu Nov 12 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~Wed Nov 18 2026 07:00:00 GMT+0700 (Indochina Time)	40	3	32	8	11.43	12	106	28.57		S5-WBS10.1	Fri Nov 20 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~Thu Nov 19 2026 07:00:00 GMT+0700 (Indochina Time)	40	4	36	4	8.57	12	118	31.43		S5-WBS11.1	Tue Nov 17 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~Fri Nov 20 2026 07:00:00 GMT+0700 (Indochina Time)	40	2	38	2	5.71	6	124	34.29		S5-WBS11.2	Thu Nov 19 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~Sat Nov 21 2026 07:00:00 GMT+0700 (Indochina Time)	40	0	38	2	2.86		124	37.14		S5-WBS12.1	Thu Nov 19 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	40	2	40	0	0		124	40		S5-WBS10.2	Mon Nov 16 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~Hiện tại	40		40	0						S5-WBS10.3	Tue Nov 17 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~										S5-WBS10.4	Wed Nov 18 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~										S5-WBS12.2	Thu Nov 19 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~										S5-WBS12.3	Thu Nov 19 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~										S5-WBS13.1	Wed Nov 18 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~										S5-WBS13.4	Fri Nov 20 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~	Số task	51	Giờ dự kiến	62.25	Tổng giờ thực tế đã ghi	264																							~~
+
+~~	Sprint 6	S6-WBS37	S6-G10	1	Chốt môi trường kiểm thử	Đinh Huỳnh Vũ	Đã hoàn thành	2.5	3	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Cả 5 người Ghi nhánh/commit, corpus/index/graph version, cấu hình model/budget và các dịch vụ cần chạy. Chốt một bản để cả nhóm kiểm tra. Phân bổ giờ: Vũ 0,5h, Huyền 0,5h, Hưng 0,5h, Nhân 0,5h, Quân 0,5h. Đầu ra: Biên bản môi trường và danh sách người xác nhận.	Cùng phiên code và dữ liệu; thay đổi giữa đợt phả...~~
+
+~~	Sprint 6	S6-WBS38	S6-G10	1	Thống nhất đề và cách chấm	Đinh Huỳnh Vũ	Đã hoàn thành	2.5	6	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Cả 5 người Cùng chấm thử 10 ca đại diện. Mỗi người phụ trách chuẩn bị ít nhất 10 câu mới trong phạm vi mình, ghi đáp án và bằng chứng trước khi hỏi Chat; ưu tiên chạy lại lỗi còn mở. Phân bổ giờ: Vũ 0,5h, Huyền 0,5h, Hưng 0,5h, Nhân 0,5h, Quân 0,5h. Huyền xác nhận bộ 80 ca final, danh sách ca cũ/mới, người c...~~
+
+~~	Sprint 6	S6-WBS39	S6-G11	1	Kiểm thử quan hệ chức vụ và quyền Admin	Đinh Huỳnh Vũ	Đã hoàn thành	1	8	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	Đối chiếu người, công ty, chức danh và nguồn. Phân biệt bổ nhiệm/xin từ nhiệm/miễn nhiệm, năm báo cáo/ngày hiệu lực. Bổ sung kiểm Admin đúng và sai quyền. Đầu ra: Excel ca chức vụ kèm đoạn trích và locator.	Tên, quan hệ và thời điểm đúng nguồn. Không suy chức vụ hiện tại từ tài liệu lịch sử. Ca AD...~~
+
+~~	Sprint 6	S6-WBS40	S6-G11	1	Kiểm thử metadata và quyền database	Đinh Huỳnh Vũ	Đã hoàn thành	1	15	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Kiểm tra extraction, document, chunk/locator, graph version, review và quarantine. Dùng tài khoản runtime kiểm tra quyền đọc/ghi; kiểm tra nạp lại không tạo trùng. Đầu ra: Biên bản truy vấn, kiểm tra quyền và chống trùng.	Truy ngược đủ nguồn; PENDING/REJECTED không thành quan hệ chính thức; quyền đún...~~
+
+~~	Sprint 6	S6-WBS41	S6-G11	1	Kiểm thử nhánh Vector của Router	Đinh Huỳnh Vũ	Đã hoàn thành	1	9	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Test VECTOR độc lập, phạm vi công ty/kỳ/nguồn/corpus, bằng chứng và citation. Kiểm tra rỗng, timeout, lỗi adapter và fallback giữ đúng câu hỏi. Đầu ra: Kết quả test adapter và lỗi tích hợp.	Giữ đúng phạm vi và nguồn. Không gọi graph ngoài nhu cầu. Rỗng, lỗi và timeout được phân biệt.	S6-WBS37 (CH-01), S6...~~
+
+~~	Sprint 6	S6-WBS42	S6-G12	1	Hoàn thiện tài liệu 3 task	Đinh Huỳnh Vũ	Đã hoàn thành	0.5	9	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Cập nhật ERD/schema mapping, trạng thái duyệt, quyền truy cập, graph/corpus version và adapter Vector. Đối chiếu tài liệu với code và database thực tế. Đầu ra: Thiết kế database, ảnh ERD và hướng dẫn bàn giao.	Có bảng/field, khóa và liên kết nguồn đúng hiện trạng; có lệnh chạy, minh chứng test và giới hạn cò...~~
+
+~~	Sprint 6	S6-WBS43	S6-G11	1	Kiểm thử chọn tuyến truy xuất	Trần Diệu Huyền	Đã hoàn thành	1	9	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	Test câu đầy đủ thuộc NEWS, BCTN, BCTC và graph; tên viết tắt, cách nói tự nhiên và câu chưa nhận ra chỉ tiêu. Đầu ra: Excel kết quả chọn tuyến và trace.	Không mặc định mọi câu chưa hiểu sang bốn chỉ tiêu BCTC; chọn tuyến có lý do và giữ đúng công ty/nguồn.	S6-WBS37 (CH-01), S6-WBS38 (CH-02)				6							3	...~~
+
+~~	Sprint 6	S6-WBS44	S6-G11	1	Kiểm thử ngữ cảnh hội thoại	Trần Diệu Huyền	Đã hoàn thành	1.25	14	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Test hỏi tiếp cùng chủ đề, đổi mã, đổi nguồn, đổi kỳ và câu đầy đủ không liên quan. Kiểm tra “công ty đó”, “còn VCB”, “chi tiết hơn” và “tổng hợp lại”. Đầu ra: Chuỗi hội thoại có đầu vào và kết quả từng lượt.	Chỉ kế thừa thông tin phù hợp; câu đổi chủ đề không bị giữ công ty, chỉ tiêu hoặc nguồn sai.	S6...~~
+
+~~	Sprint 6	S6-WBS45	S6-G11	1	Kiểm thử fallback và đầu vào mơ hồ	Trần Diệu Huyền	Đã hoàn thành	0.75	11	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Test AI trả sai nhãn/intent, không đủ bằng chứng và timeout. Fallback đổi nơi tìm, giữ nguyên ý hỏi; không lấy câu vô nghĩa để trả lời từ ngữ cảnh cũ. Đầu ra: Danh sách lỗi theo nguyên nhân và ca hồi quy.	Fallback không tự đổi công ty/chỉ tiêu. Câu không đủ nghĩa hỏi rõ, không sinh câu trả lời từ...~~
+
+~~	Sprint 6	S6-WBS46	S6-G12	1	Tài liệu Router và ngữ cảnh	Trần Diệu Huyền	Đã hoàn thành	0.5	2	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Vẽ luồng phân tích câu hỏi, giữ/xóa ngữ cảnh, chọn tuyến, fallback, ngân sách và xử lý lỗi. Gắn ví dụ từ các ca đã đối chiếu. Đầu ra: Sơ đồ luồng và bảng quy tắc/mã lỗi.	Mỗi nhánh có điều kiện, đầu vào/đầu ra và ví dụ; mô tả khớp code tại commit nghiệm thu.	S6-WBS43 (HY-01) đến S6-WBS45 (HY-03)									2	...~~
+
+~~	Sprint 6	S6-WBS47	S6-G11	1	Kiểm thử tên và mã doanh nghiệp	Thái Quốc Hưng	Đã hoàn thành	0.75	9	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	Đối chiếu 10 mã VCB, BID, CTG, MBB, TCB, FPT, CMG, ELC, ITD, ICT; test tên đầy đủ, tên phổ biến, viết tắt và alias. Đầu ra: Bộ ca tên/alias và kết quả ánh xạ ID.	Tên hợp lệ ánh xạ đúng mã. Tên không rõ không tự chuyển sang công ty trong lượt trước.	S6-WBS37 (CH-01), S6-WBS38 (CH-02)									3	6					~~
+
+~~	Sprint 6	S6-WBS48	S6-G11	1	Kiểm thử định danh người	Thái Quốc Hưng	Đã hoàn thành	0.75	12	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Test người trùng tên, thiếu công ty, khác nguồn/năm và người giữ nhiều chức vụ. Kiểm tra canonical ID và định danh theo lần xuất hiện. Đầu ra: Ca trùng tên và quyết định ánh xạ có nguồn.	Không gộp người chỉ vì giống tên; trường hợp chưa xác định được ghi rõ, không tự điền dữ kiện.	S6-WBS37 (CH-01)				6					...~~
+
+~~	Sprint 6	S6-WBS49	S6-G11	1	Đối chiếu contract và fixture	Thái Quốc Hưng	Đã hoàn thành	0.5	6	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Kiểm tra ID, kiểu dữ liệu, trường bắt buộc, tên gốc, span, locator và phiên nguồn. Chuẩn bị mẫu hợp lệ, thiếu trường và mâu thuẫn. Đầu ra: Fixture và bảng mapping contract.	Cùng đầu vào cho cùng ID theo contract; fixture tái lập được và không làm mất tên/đoạn gốc.	S6-WBS47 (HG-01), S6-WBS48 (HG-02)						...~~
+
+~~	Sprint 6	S6-WBS50	S6-G12	1	Tài liệu registry thực thể	Thái Quốc Hưng	Đã hoàn thành	0.5	11	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Cập nhật contract, quy tắc alias/canonical ID, phạm vi gộp và cách xử lý trường hợp mơ hồ. Ghi phiên bản và ví dụ thật đã kiểm tra. Đầu ra: Tài liệu registry và hướng dẫn tích hợp.	Người tích hợp biết trường nào dùng để nối, khi nào được gộp và khi nào cần hỏi/duyệt lại.	S6-WBS47 (HG-01) đến S6-WBS49 (HG-0...~~
+
+~~	Sprint 6	S6-WBS51	S6-G11	1	Kiểm thử thu thập, PDF/OCR và duyệt	Hồ Phạm Đăng Nhân	Đã hoàn thành	0.75	5	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	Kiểm tra bài web, PDF có chữ, ảnh cần OCR, nội dung thiếu và đọc lỗi. Kiểm tra quyết định duyệt được giữ đúng khi đọc lại nguồn. Đầu ra: Biên bản đầu vào, nội dung trích và trạng thái duyệt.	Bài đủ chữ được xử lý đúng; nội dung đọc lỗi không giả là thành công; quyết định duyệt có thể truy vết.	...~~
+
+~~	Sprint 6	S6-WBS52	S6-G11	1	Kiểm thử nạp dữ liệu và corpus	Hồ Phạm Đăng Nhân	Đã hoàn thành	1.25	3	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Theo dõi bài đã duyệt qua chunk, embedding, database và corpus mới. Test chạy lại cùng bài, lỗi giữa chừng, retry và chuyển corpus phục vụ Chat. Đầu ra: Receipt nạp, số tài liệu/chunk và ID corpus.	Bài nạp thành công có trong đúng corpus; retry không nhân đôi; không công bố phiên nạp dở.	S6-WBS51 (N...~~
+
+~~	Sprint 6	S6-WBS53	S6-G11	1	Kiểm thử lịch chạy và phục hồi	Hồ Phạm Đăng Nhân	Đã hoàn thành	0.75	3	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Kiểm tra lịch Việt Nam, tiến trình trên VPS, giới hạn số bài mỗi lượt, lỗi mạng/database và retry. Ghi cấu hình, thời điểm và trạng thái lần chạy. Đầu ra: Log chạy thực tế và checklist phục hồi.	Xác định được lần chạy đã/không hoàn tất; có cách retry an toàn và không báo thành công khi chưa nạp xong...~~
+
+~~	Sprint 6	S6-WBS54	S6-G12	1	Tài liệu vận hành dữ liệu	Hồ Phạm Đăng Nhân	Đã hoàn thành	0.5	3	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Ghi nơi lưu bài/OCR, dữ liệu nào giữ lâu dài, dữ liệu tạm, cách cập nhật corpus, xem log, chạy lại job và khôi phục sau lỗi. Đầu ra: Hướng dẫn pipeline và scheduler.	Lệnh được kiểm chứng; nêu quyền cần có và cách đối chiếu kết quả trên database/corpus; không đưa bí mật vào tài liệu.	S6-WBS51 (NH-01) đến S...~~
+
+~~	Sprint 6	S6-WBS55	S6-G11	1	Kiểm thử Chat và hiển thị nguồn	Nguyễn Minh Quân	Đã hoàn thành	1	3	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Kiểm tra câu trả lời NEWS/BCTN/BCTC, số citation, link PDF đúng trang và link NEWS. Test nguồn thiếu URL, nguồn ứng viên và bằng chứng đã dùng. Đầu ra: Excel lỗi giao diện/nguồn có ảnh và mã phiên.	Nội dung nguồn gắn đúng câu trả lời; phân biệt nguồn ứng viên với nguồn đã trích dẫn; không dựng URL hoặc...~~
+
+~~	Sprint 6	S6-WBS56	S6-G11	1	Kiểm thử thao tác Chat, phiên và Watchlist	Nguyễn Minh Quân	Đã hoàn thành	1	6	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Test gửi/dừng, gửi câu mới sau dừng, mở lại phiên và lỗi đăng nhập. Test Watchlist thêm/bỏ mã, không trùng và tài khoản A không thấy dữ liệu tài khoản B. Thử khi access token hết hạn giữa phiên và kiểm gửi lại sau refresh. Đầu ra: Ca thao tác và lỗi phiên có bước tái hiện.	Dừng không tự hỏi ...~~
+
+~~	Sprint 6	S6-WBS57	S6-G11	1	Đối chiếu UI và ca nhận định xu hướng	Nguyễn Minh Quân	Đã hoàn thành	0.5	6	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Chỉ kiểm khác biệt UI làm mất/sai chức năng cần nộp. Không thiết kế lại toàn bộ UI trong sprint cuối. Chạy TR-01 và TR-02 trong quỹ test UI của Quân; kiểm tín hiệu trái chiều và thiếu dữ liệu. Đầu ra: Danh sách khác biệt quan trọng kèm ảnh và commit.	Có quyết định giữ/đổi/thiếu. Chuyển cải tiến...~~
+
+~~	Sprint 6	S6-WBS58	S6-G12	1	Hướng dẫn sử dụng và kịch bản demo	Nguyễn Minh Quân	Đã hoàn thành	0.5	6	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Viết thao tác người dùng/Admin; chuẩn bị câu hỏi demo có nguồn, trường hợp thiếu dữ liệu và cách đọc citation. Bổ sung ảnh đúng bản nghiệm thu. Đầu ra: Hướng dẫn sử dụng và kịch bản demo.	Mỗi bước chạy được trên bản chốt; giới hạn thật được ghi rõ; không dùng ca đã thất bại làm ví dụ thành công.	S...~~
+
+~~	Sprint 6	S6-WBS59	S6-G12	1	Chốt #1 Final Report Submission (Full)	Thái Quốc Hưng	Đã hoàn thành	3	6	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Ghép gói nộp đầy đủ và kiểm mục lục, tên/phiên bản, danh mục 15 mục và link. Đầu ra: Hồ sơ #1, bản nháp 27/11, bản cuối review 28/11. Người rà: Nguyễn Minh Quân. Mốc rà 28/11, kiểm nộp 29/11.	Đủ thành phần theo checklist chính thức. Tách gói nộp tổng thể với báo cáo khoa học #13.	Hồ sơ #2–#15 đã r...~~
+
+~~	Sprint 6	S6-WBS60	S6-G12	1	Chốt #2 Proposal	Thái Quốc Hưng	Đã hoàn thành	0.75	6	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Đối chiếu mục tiêu, phạm vi và thay đổi so với đề xuất đã có. Đầu ra: Hồ sơ #2, bản nháp 27/11, bản cuối review 28/11. Người rà: Nguyễn Minh Quân. Mốc rà 28/11, kiểm nộp 29/11.	Bản cuối nhất quán với sản phẩm và các giới hạn đã nghiệm thu.	Chủ module bàn giao nội dung					3					3					~~
+
+~~	Sprint 6	S6-WBS61	S6-G12	1	Chốt #3 Project Plan và sprint plan	Đinh Huỳnh Vũ	Đã hoàn thành	1	9	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Cập nhật phân công, giờ, phụ thuộc, lịch sửa/retest và mốc nộp. Thu giờ đã làm 23–24/11 và xác nhận thành viên thứ năm; cân lại nếu vượt 15h/tuần. Đầu ra: Hồ sơ #3, bản nháp 27/11, bản cuối review 28/11. Người rà: Trần Diệu Huyền. Mốc rà 28/11, kiểm nộp 29/11.	Có người chốt, tải giờ và minh chứng tiến...~~
+
+~~	Sprint 6	S6-WBS62	S6-G12	1	Chốt #4 SRS, User Stories và yêu cầu	Trần Diệu Huyền	Đã hoàn thành	1.5	7	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Đối chiếu yêu cầu với chức năng đã có và tiêu chí nghiệm thu. Đầu ra: Hồ sơ #4, bản nháp 27/11, bản cuối review 28/11. Người rà: Thái Quốc Hưng. Mốc rà 28/11, kiểm nộp 29/11.	Có truy vết yêu cầu–ca test; phần thiếu hoặc thay đổi được ghi rõ.	Chủ module bàn giao nội dung					3					2	2				~~
+
+~~	Sprint 6	S6-WBS63	S6-G12	1	Chốt #5 Thiết kế kiến trúc, database và thuật toán	Hồ Phạm Đăng Nhân	Đã hoàn thành	1.5	4	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Ghép kiến trúc, ERD/schema, pipeline, registry và Router từ chủ module. Đầu ra: Hồ sơ #5, bản nháp 27/11, bản cuối review 28/11. Người rà: Đinh Huỳnh Vũ. Mốc rà 28/11, kiểm nộp 29/11.	Sơ đồ/field/thuật toán khớp code và dữ liệu thực tế; phân biệt PostgreSQL, Neo4j và corpus.	Chủ m...~~
+
+~~	Sprint 6	S6-WBS64	S6-G12	1	Chốt #6 UI Design	Trần Diệu Huyền	Đã hoàn thành	0.75	2	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Chốt màn hình của bản nộp và kiểm kê khác biệt UI ảnh hưởng chức năng. Đầu ra: Hồ sơ #6, bản nháp 27/11, bản cuối review 28/11. Người rà: Thái Quốc Hưng. Mốc rà 28/11, kiểm nộp 29/11.	Ảnh đúng commit nộp. Không lấy nhánh rollback frontend cũ làm bản đủ chức năng.	Chủ module bàn giao nội dung													2		~~
+
+~~	Sprint 6	S6-WBS65	S6-G12	2	Chốt #7 Test Plan	Đinh Huỳnh Vũ	Đã hoàn thành	1.25	14	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Chốt môi trường, phạm vi, cách chấm, ca giữ riêng, điều kiện vào/ra và lịch test. Chốt bản làm việc trong ngày 25/11 cùng CH-02 trước khi chạy; cập nhật theo kết quả để review ngày 28/11. Đầu ra: Hồ sơ #7, bản nháp 27/11, bản cuối review 28/11. Người rà: Trần Diệu Huyền. Mốc rà 28/11, kiểm nộp 29/11.	Có kế hoạch Ad...~~
+
+~~	Sprint 6	S6-WBS66	S6-G12	2	Chốt #8 Test Cases và Test Data	Trần Diệu Huyền	Đã hoàn thành	1.25	7	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Chốt mẫu chung và dữ liệu test. Xác nhận mốc 80 ca final Sprint 6, nếu còn áp dụng thì giữ nguyên bộ đánh giá. Chốt bản làm việc trong ngày 25/11 cùng CH-02 trước khi chạy; cập nhật theo kết quả để review ngày 28/11. Đầu ra: Hồ sơ #8, bản nháp 27/11, bản cuối review 28/11. Người rà: Thái Quốc Hưng. M...~~
+
+~~	Sprint 6	S6-WBS67	S6-G12	2	Chốt #9 Test Report và Bug Report	Đinh Huỳnh Vũ	Đã hoàn thành	1.5	8	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Tổng hợp theo nội dung/nguồn và mức lỗi. Ghi chủ lỗi, hạn bản sửa và người retest. Lập khung báo cáo trước khi chạy; cập nhật từ kết quả test, bug và retest. Đầu ra: Hồ sơ #9, bản nháp 27/11, bản cuối review 28/11. Người rà: Trần Diệu Huyền. Mốc rà 28/11, kiểm nộp 29/11.	Phân biệt đạt/chưa đạt/bị chặn...~~
+
+~~	Sprint 6	S6-WBS68	S6-G12	2	Chốt #10 Biên bản họp và minh chứng teamwork	Nguyễn Minh Quân	Đã hoàn thành	0.5	4	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Tập hợp quyết định, người tham gia, phân công và minh chứng phối hợp. Đầu ra: Hồ sơ #10, bản nháp 27/11, bản cuối review 28/11. Người rà: Hồ Phạm Đăng Nhân. Mốc rà 28/11, kiểm nộp 29/11.	Dùng minh chứng thật và đúng thời điểm, không tạo lại sự kiện chưa xảy ra.	Chủ module bàn giao nội du...~~
+
+~~	Sprint 6	S6-WBS69	S6-G12	2	Chốt #11 Code Standards và chuẩn đã áp dụng	Hồ Phạm Đăng Nhân	Đã hoàn thành	0.75	5	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Mô tả chuẩn thực tế về code, test, API/contract, dữ liệu, bí mật và Git. Đầu ra: Hồ sơ #11, bản nháp 27/11, bản cuối review 28/11. Người rà: Đinh Huỳnh Vũ. Mốc rà 28/11, kiểm nộp 29/11.	Có dẫn chứng trong repository; không liệt kê chuẩn chưa áp dụng như đã đạt.	Chủ module bàn giao nội d...~~
+
+~~	Sprint 6	S6-WBS70	S6-G12	2	Chốt #12 Reflection và 360 Peer Evaluation	Nguyễn Minh Quân	Đã hoàn thành	0.5	15	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Thu phần đánh giá do từng thành viên tự viết; kiểm đủ mẫu và người nộp. Đầu ra: Hồ sơ #12, bản nháp 27/11, bản cuối review 28/11. Người rà: Hồ Phạm Đăng Nhân. Mốc rà 28/11, kiểm nộp 29/11.	Đủ phần cá nhân theo mẫu. Mỗi người tự xác nhận nội dung; không viết hộ đánh giá để giả hoàn tất.	Ch...~~
+
+~~	Sprint 6	S6-WBS71	S6-G12	2	Chốt #13 Technical Report dạng báo cáo khoa học	Thái Quốc Hưng	Đã hoàn thành	2.25	5	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Ghép bài báo kỹ thuật từ phần của từng chủ module: vấn đề, phương pháp, đánh giá, giới hạn và nguồn tham khảo. Đầu ra: Hồ sơ #13, bản nháp 27/11, bản cuối review 28/11. Người rà: Nguyễn Minh Quân. Mốc rà 28/11, kiểm nộp 29/11.	Kết quả/số liệu có minh chứng. Định dạng theo yêu cầu giảng...~~
+
+~~	Sprint 6	S6-WBS72	S6-G12	2	Chốt #14 Source Code	Hồ Phạm Đăng Nhân	Đã hoàn thành	0.5	13	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Chốt branch/commit/tag, hướng dẫn chạy, phụ thuộc và cấu hình mẫu. Đầu ra: Hồ sơ #14, bản nháp 27/11, bản cuối review 28/11. Người rà: Đinh Huỳnh Vũ. Mốc rà 28/11, kiểm nộp 29/11.	Clone/cài/build được trong điều kiện đã ghi; không kèm mật khẩu/key hoặc dữ liệu riêng.	Chủ module bàn giao nội dung								2			3	...~~
+
+~~	Sprint 6	S6-WBS73	S6-G12	1	Chốt #15 Tài liệu và slides sau chỉnh sửa	Nguyễn Minh Quân	Đã hoàn thành	1.5		Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Tổng hợp góp ý, cập nhật slides và kịch bản demo; đối chiếu số liệu với báo cáo cuối. Đầu ra: Hồ sơ #15, bản nháp 27/11, bản cuối review 28/11. Người rà: Hồ Phạm Đăng Nhân. Mốc rà 28/11, kiểm nộp 29/11.	Nội dung/ảnh cùng bản nộp; link mở được và quyền truy cập đúng.	Chủ module bàn giao nội d...~~
+
+~~	Sprint 6	S6-WBS74	S6-G13	1	Sửa lỗi chặn nộp trong module — Vũ	Đinh Huỳnh Vũ	Đã hoàn thành	2		Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Chỉ nhận lỗi có bước tái hiện. Ghi mã bug, hạn bản sửa, commit và người retest vào Bug\_report. Báo lại nếu vượt quỹ giờ. Đầu ra: Bản sửa có commit và mã bug.	Không tự ghi đóng lỗi. Người kiểm thử độc lập kiểm tra lại; chưa sửa xong ghi lỗi còn mở.	S6-WBS85 và bug đã tái hiện được.															~~
+
+~~	Sprint 6	S6-WBS75	S6-G13	1	Retest và hồi quy sau sửa — Vũ	Đinh Huỳnh Vũ	Đã hoàn thành	1.25		Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Chạy ngay khi có bản sửa; dành 27–28/11 cho ca lỗi và luồng liên quan. Ghi kết quả trên commit mới, đối chiếu nội dung và bằng chứng. Đầu ra: Kết quả retest, hồi quy và ca chưa chạy.	Có người retest khác người sửa. Lỗi chặn nộp còn mở được trình nhóm quyết định, không tự đánh đạt.	Bản sửa có commit và có...~~
+
+~~	Sprint 6	S6-WBS76	S6-G13	1	Sửa lỗi chặn nộp trong module — Huyền	Trần Diệu Huyền	Đã hoàn thành	2		Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Chỉ nhận lỗi có bước tái hiện. Ghi mã bug, hạn bản sửa, commit và người retest vào Bug\_report. Báo lại nếu vượt quỹ giờ. Đầu ra: Bản sửa có commit và mã bug.	Không tự ghi đóng lỗi. Người kiểm thử độc lập kiểm tra lại; chưa sửa xong ghi lỗi còn mở.	S6-WBS85 và bug đã tái hiện được.															~~
+
+~~	Sprint 6	S6-WBS77	S6-G13	1	Retest và hồi quy sau sửa — Huyền	Trần Diệu Huyền	Đã hoàn thành	1.25		Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Chạy ngay khi có bản sửa; dành 27–28/11 cho ca lỗi và luồng liên quan. Ghi kết quả trên commit mới, đối chiếu nội dung và bằng chứng. Đầu ra: Kết quả retest, hồi quy và ca chưa chạy.	Có người retest khác người sửa. Lỗi chặn nộp còn mở được trình nhóm quyết định, không tự đánh đạt.	Bản sửa có commit ...~~
+
+~~	Sprint 6	S6-WBS78	S6-G13	1	Sửa lỗi chặn nộp trong module — Hưng	Thái Quốc Hưng	Đã hoàn thành	1.5		Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Chỉ nhận lỗi có bước tái hiện. Ghi mã bug, hạn bản sửa, commit và người retest vào Bug\_report. Báo lại nếu vượt quỹ giờ. Đầu ra: Bản sửa có commit và mã bug.	Không tự ghi đóng lỗi. Người kiểm thử độc lập kiểm tra lại; chưa sửa xong ghi lỗi còn mở.	S6-WBS85 và bug đã tái hiện được.															~~
+
+~~	Sprint 6	S6-WBS79	S6-G13	1	Retest và hồi quy sau sửa — Hưng	Thái Quốc Hưng	Đã hoàn thành	1		Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Chạy ngay khi có bản sửa; dành 27–28/11 cho ca lỗi và luồng liên quan. Ghi kết quả trên commit mới, đối chiếu nội dung và bằng chứng. Đầu ra: Kết quả retest, hồi quy và ca chưa chạy.	Có người retest khác người sửa. Lỗi chặn nộp còn mở được trình nhóm quyết định, không tự đánh đạt.	Bản sửa có commit và có...~~
+
+~~	Sprint 6	S6-WBS80	S6-G13	1	Sửa lỗi chặn nộp trong module — Nhân	Hồ Phạm Đăng Nhân	Đã hoàn thành	2		Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Chỉ nhận lỗi có bước tái hiện. Ghi mã bug, hạn bản sửa, commit và người retest vào Bug\_report. Báo lại nếu vượt quỹ giờ. Đầu ra: Bản sửa có commit và mã bug.	Không tự ghi đóng lỗi. Người kiểm thử độc lập kiểm tra lại; chưa sửa xong ghi lỗi còn mở.	S6-WBS85 và bug đã tái hiện được.															~~
+
+~~	Sprint 6	S6-WBS81	S6-G13	1	Retest và hồi quy sau sửa — Nhân	Hồ Phạm Đăng Nhân	Đã hoàn thành	1.25		Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Chạy ngay khi có bản sửa; dành 27–28/11 cho ca lỗi và luồng liên quan. Ghi kết quả trên commit mới, đối chiếu nội dung và bằng chứng. Đầu ra: Kết quả retest, hồi quy và ca chưa chạy.	Có người retest khác người sửa. Lỗi chặn nộp còn mở được trình nhóm quyết định, không tự đánh đạt.	Bản sửa có commit...~~
+
+~~	Sprint 6	S6-WBS82	S6-G13	1	Sửa lỗi chặn nộp trong module — Quân	Nguyễn Minh Quân	Đã hoàn thành	2		Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Chỉ nhận lỗi có bước tái hiện. Ghi mã bug, hạn bản sửa, commit và người retest vào Bug\_report. Báo lại nếu vượt quỹ giờ. Đầu ra: Bản sửa có commit và mã bug.	Không tự ghi đóng lỗi. Người kiểm thử độc lập kiểm tra lại; chưa sửa xong ghi lỗi còn mở.	S6-WBS85 và bug đã tái hiện được.															~~
+
+~~	Sprint 6	S6-WBS83	S6-G13	1	Retest và hồi quy sau sửa — Quân	Nguyễn Minh Quân	Đã hoàn thành	1.5		Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Chạy ngay khi có bản sửa; dành 27–28/11 cho ca lỗi và luồng liên quan. Ghi kết quả trên commit mới, đối chiếu nội dung và bằng chứng. Đầu ra: Kết quả retest, hồi quy và ca chưa chạy.	Có người retest khác người sửa. Lỗi chặn nộp còn mở được trình nhóm quyết định, không tự đánh đạt.	Bản sửa có commit v...~~
+
+~~	Sprint 6	S6-WBS84	S6-G11	1	Nghiệm thu tích hợp NEWS và BCTN	Hồ Phạm Đăng Nhân	Đã hoàn thành	3.5		Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Nhân, Vũ, Hưng, Huyền; Quân ghi nhận UI Chạy một nguồn NEWS và một PDF/BCTN từ đầu vào đến duyệt, lưu, graph/vector và Chat. Đối chiếu ID, locator, review, corpus và citation ở từng bước. Phân bổ giờ: Vũ 0,75h, Huyền 0,75h, Hưng 0,75h, Nhân 0,75h, Quân 0,5h. Đầu ra: Hai biên bản luồng thật và receip...~~
+
+~~	Sprint 6	S6-WBS85	S6-G13	1	Phân loại lỗi vượt ranh giới module	Đinh Huỳnh Vũ	Đã hoàn thành	1.25		Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Chỉ người phát hiện và chủ module liên quan. Mỗi bug chặn nộp phải có chủ sửa, hạn có bản sửa, người retest, hạn retest và commit. Dùng Bug\_report; bản sửa ưu tiên có trong 26–27/11. Phân bổ giờ: Vũ 0,25h, Huyền 0,25h, Hưng 0,25h, Nhân 0,25h, Quân 0,25h. Vũ điều phối phân loại. Mỗi lỗi do chủ module...~~
+
+~~	Sprint 6	S6-WBS86	S6-G13	1	Kiểm tra lại sau sửa và giữ riêng ca nghiệm thu	Đinh Huỳnh Vũ	Đã hoàn thành	0		Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Người sửa và người kiểm thử độc lập. Chạy retest ngay khi có bản sửa; giữ thời gian 27–28/11 cho hồi quy. Quỹ giờ đã tính trong các task RET, không tính lại tại đây. Phân bổ giờ: Vũ 0h, Huyền 0h, Hưng 0h, Nhân 0h, Quân 0h. Đầu ra: Kết quả trước/sau và lỗi còn mở.	Không chấm đạt chỉ vì có câ...~~
+
+~~	Sprint 6	S6-WBS87	S6-G14	1	Rà gói nộp và xác nhận gửi	Đinh Huỳnh Vũ	Đã hoàn thành	2.5		Sun Nov 29 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Nov 29 2026 07:00:00 GMT+0700 (Indochina Time)	Cả 5 người kiểm đủ 15 mục, mở thử file/link và quyền truy cập. Việc soạn/ghép hồ sơ đã giao từ 25/11 và chốt bản review 28/11. Phân bổ giờ: Vũ 0,5h, Huyền 0,5h, Hưng 0,5h, Nhân 0,5h, Quân 0,5h. Đầu ra: Checklist nộp, link truy cập và xác nhận gửi.	Không còn file thiếu/link hỏng/quyền sai. Ghi rõ ngoại lệ được...~~
+
+~~					Tổng giờ theo task			62.25	264																				~~
+
+~~					Giờ đã ghi theo ngày				264							6	7	43	33	31	0	2	43	29	37	12	21	0	0~~
+
+~~Đường theo ngày gồm 51 task ước tính (36 theo nhật ký giờ, 15 theo deadline).												~~
+
+~~Giờ thực tế	264	Bắt đầu	Mon Nov 23 2026 07:00:00 GMT+0700 (Indochina Time)	Kết thúc	Sun Dec 06 2026 07:00:00 GMT+0700 (Indochina Time)	Done sau sprint	0					~~
+
+~~										S6-WBS38	Wed Dec 02 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~										S6-WBS39	Mon Nov 30 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~										S6-WBS40	Fri Dec 04 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~										S6-WBS41	Mon Nov 30 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~										S6-WBS42	Wed Dec 02 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~										S6-WBS43	Wed Dec 02 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~										S6-WBS44	Fri Dec 04 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~										S6-WBS45	Tue Dec 01 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~										S6-WBS46	Mon Nov 30 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~										S6-WBS47	Tue Dec 01 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~										S6-WBS48	Wed Dec 02 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~										S6-WBS49	Tue Dec 01 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~										S6-WBS50	Wed Dec 02 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~										S6-WBS51	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~										S6-WBS52	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~Ưu tiên ngày thực tế ở cột P, rồi ngày cuối có ghi giờ, rồi deadline. Xem nguồn từng task ở cột K–M. Hàng Hiện tại lấy trạng thái từ backlog.										S6-WBS53	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~Ngày	Phạm vi (task)	Done theo ngày\*	Done lũy kế\*	Task còn lại\*	Còn lại theo kế hoạch	Giờ thực tế/ngày	Giờ thực tế lũy kế	Done theo kế hoạch		S6-WBS54	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~Sun Nov 22 2026 07:00:00 GMT+0700 (Indochina Time)	51		0	51	51			0		S6-WBS55	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~Mon Nov 23 2026 07:00:00 GMT+0700 (Indochina Time)	51	1	1	50	47.36	6	6	3.64		S6-WBS56	Mon Nov 30 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~Tue Nov 24 2026 07:00:00 GMT+0700 (Indochina Time)	51	0	1	50	43.71	7	13	7.29		S6-WBS57	Tue Dec 01 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	51	2	3	48	40.07	43	56	10.93		S6-WBS58	Wed Dec 02 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	51	1	4	47	36.43	33	89	14.57		S6-WBS59	Tue Dec 01 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	51	8	12	39	32.79	31	120	18.21		S6-WBS60	Tue Dec 01 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	51	8	20	31	29.14		120	21.86		S6-WBS61	Tue Dec 01 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~Sun Nov 29 2026 07:00:00 GMT+0700 (Indochina Time)	51	1	21	30	25.5	2	122	25.5		S6-WBS62	Wed Dec 02 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~Mon Nov 30 2026 07:00:00 GMT+0700 (Indochina Time)	51	4	25	26	21.86	43	165	29.14		S6-WBS63	Thu Dec 03 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~Tue Dec 01 2026 07:00:00 GMT+0700 (Indochina Time)	51	7	32	19	18.21	29	194	32.79		S6-WBS64	Fri Dec 04 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~Wed Dec 02 2026 07:00:00 GMT+0700 (Indochina Time)	51	8	40	11	14.57	37	231	36.43		S6-WBS65	Fri Dec 04 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~Thu Dec 03 2026 07:00:00 GMT+0700 (Indochina Time)	51	2	42	9	10.93	12	243	40.07		S6-WBS66	Fri Dec 04 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~Fri Dec 04 2026 07:00:00 GMT+0700 (Indochina Time)	51	9	51	0	7.29	21	264	43.71		S6-WBS67	Fri Dec 04 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~Sat Dec 05 2026 07:00:00 GMT+0700 (Indochina Time)	51	0	51	0	3.64		264	47.36		S6-WBS68	Fri Dec 04 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~Sun Dec 06 2026 07:00:00 GMT+0700 (Indochina Time)	51	0	51	0	0		264	51		S6-WBS69	Fri Dec 04 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~Hiện tại	51		51	0						S6-WBS70	Thu Dec 03 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~										S6-WBS71	Wed Dec 02 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~										S6-WBS72	Fri Dec 04 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: nhật ký giờ~~
+
+~~										S6-WBS73	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: deadline~~
+
+~~										S6-WBS74	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: deadline~~
+
+~~										S6-WBS75	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: deadline~~
+
+~~										S6-WBS76	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: deadline~~
+
+~~										S6-WBS77	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: deadline~~
+
+~~										S6-WBS78	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: deadline~~
+
+~~										S6-WBS79	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: deadline~~
+
+~~										S6-WBS80	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: deadline~~
+
+~~										S6-WBS81	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: deadline~~
+
+~~										S6-WBS82	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: deadline~~
+
+~~										S6-WBS83	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: deadline~~
+
+~~										S6-WBS84	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: deadline~~
+
+~~										S6-WBS85	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: deadline~~
+
+~~										S6-WBS86	Sat Nov 28 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: deadline~~
+
+~~										S6-WBS87	Sun Nov 29 2026 07:00:00 GMT+0700 (Indochina Time)	Ước tính: deadline~~
+
 ## 2026-12-05 22:57 - SUA NOI DUNG
 
 - **Người đăng:** yu382005@gmail.com
