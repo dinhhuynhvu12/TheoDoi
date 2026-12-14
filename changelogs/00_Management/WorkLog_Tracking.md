@@ -1,5 +1,57 @@
 ## 2026-10-21 21:24 - TAO MOI
 
+## 2026-12-14 21:27 - SUA NOI DUNG
+
+- **Người đăng:** yu382005@gmail.com
+- **Tên / vị trí:** `00_Management/WorkLog_Tracking`
+- **Ngày và giờ:** 2026-12-14 21:27
+
+**Nội dung (phần thay đổi được đánh dấu: ~~xóa~~ · cũ → mới · thêm được in đậm):**
+
+🟢 **	S6-WBS52	Kiểm thử nạp dữ liệu và corpus	Kiểm thử chức năng và tích hợp	Theo dõi bài đã duyệt qua chunk, embedding, database và corpus mới. Test chạy lại cùng bài, lỗi giữa chừng, retry và chuyển corpus phục vụ Chat. Đầu ra: Receipt nạp, số tài liệu/chunk và ID corpus.	Có kết quả theo từng ca, commit, nguồn và minh chứng luồng thực.	Bài nạp thành công có trong đúng corpus; retry không nhân đôi; không công bố phiên nạp dở.	Phân công v2 · NH-02	Cao	Đã hoàn thành	S6-G11	FinMind	6	7	6	Hồ Phạm Đăng N...**
+
+🟢 **	S6-WBS73	Chốt #15 Tài liệu và slides sau chỉnh sửa	Hoàn thiện hồ sơ	Tổng hợp góp ý, cập nhật slides và kịch bản demo; đối chiếu số liệu với báo cáo cuối. Đầu ra: Hồ sơ #15, bản nháp 27/11, bản cuối review 28/11. Người rà: Hồ Phạm Đăng Nhân. Mốc rà 28/11, kiểm nộp 29/11.	Có đủ hồ sơ, đúng bản nộp, có người rà và truy được minh chứng.	Nội dung/ảnh cùng bản nộp; link mở được và quyền truy cập đúng.	Phân công v2 · HS-15	Cao	Đã hoàn thành	S6-G12	FinMind	6	5	6	Nguyễn Minh Quân	Wed Nov 25 2026 07:00:0...**
+
+🟢 **	S6-WBS74	Sửa lỗi chặn nộp trong module — Vũ	Sửa lỗi và hồi quy	Chỉ nhận lỗi có bước tái hiện. Ghi mã bug, hạn bản sửa, commit và người retest vào Bug\_report. Báo lại nếu vượt quỹ giờ. Đầu ra: Bản sửa có commit và mã bug.	Lỗi chặn nộp có chủ sửa, hạn, commit và người retest độc lập.	Không tự ghi đóng lỗi. Người kiểm thử độc lập kiểm tra lại; chưa sửa xong ghi lỗi còn mở.	Phân công v2 · FIX-1	Cao	Đã hoàn thành	S6-G13	FinMind	6	4	5	Đinh Huỳnh Vũ	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	F...**
+
+🟢 **	S6-WBS75	Retest và hồi quy sau sửa — Vũ	Sửa lỗi và hồi quy	Chạy ngay khi có bản sửa; dành 27–28/11 cho ca lỗi và luồng liên quan. Ghi kết quả trên commit mới, đối chiếu nội dung và bằng chứng. Đầu ra: Kết quả retest, hồi quy và ca chưa chạy.	Lỗi chặn nộp có chủ sửa, hạn, commit và người retest độc lập.	Có người retest khác người sửa. Lỗi chặn nộp còn mở được trình nhóm quyết định, không tự đánh đạt.	Phân công v2 · RET-1	Cao	Đã hoàn thành	S6-G13	FinMind	6	5	4	Đinh Huỳnh Vũ	Fri Nov 27 2026 07:00:...**
+
+🟢 **	S6-WBS87	Rà gói nộp và xác nhận gửi	Rà gói nộp và xác nhận gửi	Cả 5 người kiểm đủ 15 mục, mở thử file/link và quyền truy cập. Việc soạn/ghép hồ sơ đã giao từ 25/11 và chốt bản review 28/11. Phân bổ giờ: Vũ 0,5h, Huyền 0,5h, Hưng 0,5h, Nhân 0,5h, Quân 0,5h. Đầu ra: Checklist nộp, link truy cập và xác nhận gửi.	Đủ 15 mục bắt buộc, mở được file và có minh chứng đã gửi.	Không còn file thiếu/link hỏng/quyền sai. Ghi rõ ngoại lệ được nhóm chấp nhận và minh chứng nộp.	Phân công v2 · CH-06	Cao	Đã hoàn ...**
+
+🟢 **								6	Mon Nov 23 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Dec 06 2026 07:00:00 GMT+0700 (Indochina Time)	Đã hoàn thành	218.5	245	36 task chi tiết; lịch và phân công đề xuất.**
+
+🟢 **	Số task	51	Giờ dự kiến	218.5	Tổng giờ thực tế đã ghi	245																							**
+
+🟢 **	Sprint 6	S6-WBS52	S6-G11	1	Kiểm thử nạp dữ liệu và corpus	Hồ Phạm Đăng Nhân	Đã hoàn thành	7	6	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Theo dõi bài đã duyệt qua chunk, embedding, database và corpus mới. Test chạy lại cùng bài, lỗi giữa chừng, retry và chuyển corpus phục vụ Chat. Đầu ra: Receipt nạp, số tài liệu/chunk và ID corpus.	Bài nạp thành công có trong đúng corpus; retry không nhân đôi; không công bố phiên nạp dở.	S6-WBS51 (NH-0...**
+
+🟢 **					Tổng giờ theo task			218.5	245																				**
+
+🟢 **					Giờ kế hoạch theo ngày đến hạn			218.5								0	0	5	16	76	117.5	4	0	0	0	0	0	0	0**
+
+🟢 **Phạm vi (task)	51	Done hiện tại	51	Giờ dự kiến	218.5	Done thiếu ngày	51					**
+
+~~	S6-WBS52	Kiểm thử nạp dữ liệu và corpus	Kiểm thử chức năng và tích hợp	Theo dõi bài đã duyệt qua chunk, embedding, database và corpus mới. Test chạy lại cùng bài, lỗi giữa chừng, retry và chuyển corpus phục vụ Chat. Đầu ra: Receipt nạp, số tài liệu/chunk và ID corpus.	Có kết quả theo từng ca, commit, nguồn và minh chứng luồng thực.	Bài nạp thành công có trong đúng corpus; retry không nhân đôi; không công bố phiên nạp dở.	Phân công v2 · NH-02	Cao	Đã hoàn thành	S6-G11	FinMind	6	3	6	Hồ Phạm Đăng N...~~
+
+~~	S6-WBS73	Chốt #15 Tài liệu và slides sau chỉnh sửa	Hoàn thiện hồ sơ	Tổng hợp góp ý, cập nhật slides và kịch bản demo; đối chiếu số liệu với báo cáo cuối. Đầu ra: Hồ sơ #15, bản nháp 27/11, bản cuối review 28/11. Người rà: Hồ Phạm Đăng Nhân. Mốc rà 28/11, kiểm nộp 29/11.	Có đủ hồ sơ, đúng bản nộp, có người rà và truy được minh chứng.	Nội dung/ảnh cùng bản nộp; link mở được và quyền truy cập đúng.	Phân công v2 · HS-15	Cao	Đã hoàn thành	S6-G12	FinMind	6	1.5	6	Nguyễn Minh Quân	Wed Nov 25 2026 07:00...~~
+
+~~	S6-WBS74	Sửa lỗi chặn nộp trong module — Vũ	Sửa lỗi và hồi quy	Chỉ nhận lỗi có bước tái hiện. Ghi mã bug, hạn bản sửa, commit và người retest vào Bug\_report. Báo lại nếu vượt quỹ giờ. Đầu ra: Bản sửa có commit và mã bug.	Lỗi chặn nộp có chủ sửa, hạn, commit và người retest độc lập.	Không tự ghi đóng lỗi. Người kiểm thử độc lập kiểm tra lại; chưa sửa xong ghi lỗi còn mở.	Phân công v2 · FIX-1	Cao	Đã hoàn thành	S6-G13	FinMind	6	2	5	Đinh Huỳnh Vũ	Thu Nov 26 2026 07:00:00 GMT+0700 (Indochina Time)	F...~~
+
+~~	S6-WBS75	Retest và hồi quy sau sửa — Vũ	Sửa lỗi và hồi quy	Chạy ngay khi có bản sửa; dành 27–28/11 cho ca lỗi và luồng liên quan. Ghi kết quả trên commit mới, đối chiếu nội dung và bằng chứng. Đầu ra: Kết quả retest, hồi quy và ca chưa chạy.	Lỗi chặn nộp có chủ sửa, hạn, commit và người retest độc lập.	Có người retest khác người sửa. Lỗi chặn nộp còn mở được trình nhóm quyết định, không tự đánh đạt.	Phân công v2 · RET-1	Cao	Đã hoàn thành	S6-G13	FinMind	6	1.25	4	Đinh Huỳnh Vũ	Fri Nov 27 2026 07:...~~
+
+~~	S6-WBS87	Rà gói nộp và xác nhận gửi	Rà gói nộp và xác nhận gửi	Cả 5 người kiểm đủ 15 mục, mở thử file/link và quyền truy cập. Việc soạn/ghép hồ sơ đã giao từ 25/11 và chốt bản review 28/11. Phân bổ giờ: Vũ 0,5h, Huyền 0,5h, Hưng 0,5h, Nhân 0,5h, Quân 0,5h. Đầu ra: Checklist nộp, link truy cập và xác nhận gửi.	Đủ 15 mục bắt buộc, mở được file và có minh chứng đã gửi.	Không còn file thiếu/link hỏng/quyền sai. Ghi rõ ngoại lệ được nhóm chấp nhận và minh chứng nộp.	Phân công v2 · CH-06	Cao	Đã hoàn ...~~
+
+~~								6	Mon Nov 23 2026 07:00:00 GMT+0700 (Indochina Time)	Sun Dec 06 2026 07:00:00 GMT+0700 (Indochina Time)	Đã hoàn thành	207.5	245	36 task chi tiết; lịch và phân công đề xuất.~~
+
+~~	Số task	51	Giờ dự kiến	214.5	Tổng giờ thực tế đã ghi	245																							~~
+
+~~	Sprint 6	S6-WBS52	S6-G11	1	Kiểm thử nạp dữ liệu và corpus	Hồ Phạm Đăng Nhân	Đã hoàn thành	3	6	Wed Nov 25 2026 07:00:00 GMT+0700 (Indochina Time)	Fri Nov 27 2026 07:00:00 GMT+0700 (Indochina Time)	Theo dõi bài đã duyệt qua chunk, embedding, database và corpus mới. Test chạy lại cùng bài, lỗi giữa chừng, retry và chuyển corpus phục vụ Chat. Đầu ra: Receipt nạp, số tài liệu/chunk và ID corpus.	Bài nạp thành công có trong đúng corpus; retry không nhân đôi; không công bố phiên nạp dở.	S6-WBS51 (NH-0...~~
+
+~~					Tổng giờ theo task			214.5	245																				~~
+
+~~					Giờ kế hoạch theo ngày đến hạn			214.5								0	0	5	16	72	117.5	4	0	0	0	0	0	0	0~~
+
+~~Phạm vi (task)	51	Done hiện tại	51	Giờ dự kiến	214.5	Done thiếu ngày	51					~~
+
 ## 2026-12-14 21:23 - SUA NOI DUNG
 
 - **Người đăng:** yu382005@gmail.com
